@@ -2664,9 +2664,9 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Superman</title>
     <desc lang="pt">Superman embarca em uma jornada para reconciliar sua herança kryptoniana com sua criação humana.</desc>
   </programme>
-  <programme start="20261205220200 -0300" stop="20261206001600 -0300" channel="TNT HD">
+  <programme start="20261205220000 -0300" stop="20261206001600 -0300" channel="TNT HD">
     <title lang="pt">O Protetor 2</title>
-    <desc lang="pt">Um especialista em artes marciais tenta fugir após ser acusado de um crime que ele não cometeu. Enquanto procurava por um elefante roubado que está ligado ao assassinato, ele foi convidado para lutar.</desc>
+    <desc lang="pt">Robert McCall é um agente Black Ops aposentado da CIA que decide embarcar em uma missão implacável depois do assassinato de sua grande amiga.</desc>
   </programme>
   <programme start="20261205221500 -0300" stop="20261206010000 -0300" channel="RECORD Manaus">
     <title lang="pt">Super Tela: O Grande Roubo</title>
@@ -2839,10 +2839,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261205230000 -0300" stop="20261206003900 -0300" channel="rede-brasil">
     <title lang="pt">O MISTERIO DA FÉ</title>
     <category lang="pt">Filmes</category>
-  </programme>
-  <programme start="20261205231100 -0300" stop="20261206000400 -0300" channel="GNT HD">
-    <title lang="pt">Avisa Lá Que Eu Vou - Guiratinga - MT</title>
-    <desc lang="pt">Em Guiratinga, Paulo surpreende Ataíde Arcoverde com Patrícia Pinho, joga sinuca com a campeã local, descobre o Bloco dos Caretas e reúne amigos de infância de Ataíde.</desc>
   </programme>
   <programme start="20261205231500 -0300" stop="20261206010000 -0300" channel="RECORD - Sao Paulo">
     <title lang="pt">Super Tela: Arkansas - Rei do Crime</title>
@@ -3128,6 +3124,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261205235000 -0300" stop="20261206001500 -0300" channel="FOOD NETWORK HD">
     <title lang="pt">Sabores da América com Michael Symon - Carne Suína</title>
     <desc lang="pt">Em Las Vegas, Michael Symon encara uma torre de costelas suculentas e um trio de peito bovino, carne de porco e linguiça. No Kansas, ele prova um hambúrguer com barriga de porco, bacon e prosciutto.</desc>
+  </programme>
+  <programme start="20261205235000 -0300" stop="20261206005300 -0300" channel="GNT HD">
+    <title lang="pt">Bem Juntinhos - Adição</title>
+    <desc lang="pt">Pra falar de excessos, liberdade, exageros e superação, Fernanda e Rodrigo recebem o comentarista esportivo Walter Casagrande, o poeta Fabrício Carpinejar e a psiquiatra Analice Gigliotti,</desc>
   </programme>
   <programme start="20261205235000 -0300" stop="20261206002500 -0300" channel="HBO Signature">
     <title lang="pt">Oobah Butler: Trapaças por um Futuro Melhor - Vinho</title>
@@ -3564,10 +3564,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">100% Lobo: O Livro de Hath - Sobre Repolhos e Reis</title>
     <desc lang="pt">Hath faz uma amizade improvável com Winslow para reverter um encanto lançado por Ruel. Junto com as outras crianças, Ruel é derrubado, o livro volta à segurança e a vila comemora o aniversário de Freddy.</desc>
   </programme>
-  <programme start="20261206000400 -0300" stop="20261206010600 -0300" channel="GNT HD">
-    <title lang="pt">Bem Juntinhos - Adição</title>
-    <desc lang="pt">Pra falar de excessos, liberdade, exageros e superação, Fernanda e Rodrigo recebem o comentarista esportivo Walter Casagrande, o poeta Fabrício Carpinejar e a psiquiatra Analice Gigliotti,</desc>
-  </programme>
   <programme start="20261206000400 -0300" stop="20261206000500 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Cortes Do Music - Cortes Do Music - Doc Incrivel Roots - Junior Moraes</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
@@ -3768,7 +3764,7 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Ideias Para Mudar O Mundo - Economias Alternativas</title>
     <desc lang="pt">Solidário, colaborativo, verde, circular e plural são alguns tipos de modelos de negócio e relações de trabalho que caracterizam as economias alternativas.</desc>
   </programme>
-  <programme start="20261206001600 -0300" stop="20261206020600 -0300" channel="TNT HD">
+  <programme start="20261206001600 -0300" stop="20261206020700 -0300" channel="TNT HD">
     <title lang="pt">A Múmia (2017)</title>
     <desc lang="pt">Uma antiga rainha egípcia desperta de sua cripta nos dias atuais, trazendo uma malevolência acumulada por milênios e terrores que desafiam a humanidade.</desc>
   </programme>
@@ -4343,6 +4339,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Miraculous - As Aventuras de Ladybug - Sr. Pombo 72</title>
     <desc lang="pt">Enquanto Marinette foca em sua missão como heroína e desiste dos seus romances, M. Pigeon é akumatizado mais uma vez e agora ele pode transformar pessoas em pombos do mal!</desc>
   </programme>
+  <programme start="20261206005300 -0300" stop="20261206010700 -0300" channel="GNT HD">
+    <title lang="pt">Momento Que História É Essa, Porchat? - Sheron Menezzes + Deborah Evelyn + Jards Macalé</title>
+    <desc lang="pt">Sheron Menezzes, Deborah Evelyn e Jards Macalé são os convidados da roda. Na plateia, um útero que viajou longe e um flerte que acabou em grande família.</desc>
+  </programme>
   <programme start="20261206005301 -0300" stop="20261206010000 -0300" channel="DumDum">
     <title lang="pt">Flash, O Aventureiro - Jacaré</title>
     <desc lang="pt">Uma dupla do barulho que gosta de visitar lugares diferentes. De um lado, uma mulher que entende da rotina animal e desvenda muitos segredos.</desc>
@@ -4688,10 +4688,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206010500 -0300" stop="20261206012500 -0300" channel="TRAVEL BOX">
     <title lang="pt">Travel Shots - Travel Shot - Bella Viagem Poço de Caldas</title>
     <desc lang="pt">O Travel shots viaja pelo Brasil e Mundo trazendo curiosidades e novidades pra vocês.</desc>
-  </programme>
-  <programme start="20261206010600 -0300" stop="20261206010700 -0300" channel="GNT HD">
-    <title lang="pt">Momento Que História É Essa, Porchat? - Sheron Menezzes + Deborah Evelyn + Jards Macalé</title>
-    <desc lang="pt">Sheron Menezzes, Deborah Evelyn e Jards Macalé são os convidados da roda. Na plateia, um útero que viajou longe e um flerte que acabou em grande família.</desc>
   </programme>
   <programme start="20261206010605 -0300" stop="20261206011707 -0300" channel="LMC+HD">
     <title lang="pt">Anamaria Cozinha</title>
@@ -5888,10 +5884,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Sukha</title>
     <desc lang="pt">Um espaço diário dedicado ao conhecimento e ao bem-estar. Um programa que aborda a cultura e a saúde com uma visão ampla e divertida, com humor, novos formatos, debates e arte ao vivo.</desc>
   </programme>
-  <programme start="20261206020600 -0300" stop="20261206050600 -0300" channel="TNT HD">
-    <title lang="pt">Alexandre</title>
-    <desc lang="pt">A poderosa história de "Alexandre o Grande", que no quarto século antes de Cristo havia conquistado noventa por cento do "Mundo Conhecido" até então. Mesmo tendo enfrentado grandes exércitos ele nunca p...</desc>
-  </programme>
   <programme start="20261206020600 -0300" stop="20261206021700 -0300" channel="rede-brasil">
     <title lang="pt">LEVER</title>
     <category lang="pt">Infomercial</category>
@@ -5903,6 +5895,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206020700 -0300" stop="20261206023400 -0300" channel="OFF HD">
     <title lang="pt">Guató: Uma Remada No Tempo - O Militar</title>
     <desc lang="pt">Lena, Américo e Edinho entram na mata com o militar Gian para construir um abrigo Guató. Por ser uma região única no mundo os militares precisaram aprender técnicas indígenas.</desc>
+  </programme>
+  <programme start="20261206020700 -0300" stop="20261206045500 -0300" channel="TNT HD">
+    <title lang="pt">Alexandre</title>
+    <desc lang="pt">A poderosa história de "Alexandre o Grande", que no quarto século antes de Cristo havia conquistado noventa por cento do "Mundo Conhecido" até então. Mesmo tendo enfrentado grandes exércitos ele nunca p...</desc>
   </programme>
   <programme start="20261206020700 -0300" stop="20261206021300 -0300" channel="TRAVEL BOX">
     <title lang="pt">Top 5 Travel</title>
@@ -8962,6 +8958,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">O Clube das Mulheres de Negócios</title>
     <desc lang="pt">Em um mundo onde as mulheres ocupam as principais posições de poder, dois jornalistas visitam um clube de campo. Quando três onças fogem, um jogo de mentiras e ataques pode fazer tudo acabar mal.</desc>
   </programme>
+  <programme start="20261206045500 -0300" stop="20261206053000 -0300" channel="TNT HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
+  </programme>
   <programme start="20261206045600 -0300" stop="20261206050300 -0300" channel="CARTOONITO">
     <title lang="pt">Grizzy e os Lemmings - Esconde-esconde</title>
     <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal.</desc>
@@ -9320,10 +9320,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206050600 -0300" stop="20261206055100 -0300" channel="Globoplay Novelas">
     <title lang="pt">Maria Mercedes - Capítulo 42</title>
     <desc lang="pt">Jorge Luis viaja para Guadalajara e conhece Fabiola. Enquanto isso, María Mercedes acolhe Candy em um momento difícil e enfrenta um novo conflito com Guillermo.</desc>
-  </programme>
-  <programme start="20261206050600 -0300" stop="20261206070800 -0300" channel="TNT HD">
-    <title lang="pt">Os Especialistas</title>
-    <desc lang="pt">Baseado em uma história real, o filme conta a história de Danny, um ex-agente britânico, ele tem uma última missão: ajudar a salvar seu parceiro, Hunter, que está nas mãos do perigoso Spike, um de seus grandes in...</desc>
   </programme>
   <programme start="20261206050611 -0300" stop="20261206051010 -0300" channel="LMC+HD">
     <title lang="pt">Os Salmos</title>
@@ -9705,6 +9701,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Jantar O Quê?</title>
     <desc lang="pt">Quando chega a noite, bate aquela vontade de desfrutar um momento gostoso, nesta hora, uma mesma dúvida nasce em muitos corações e estômagos diferentes: jantar o quê?</desc>
   </programme>
+  <programme start="20261206053000 -0300" stop="20261206054000 -0300" channel="TNT HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
+  </programme>
   <programme start="20261206053000 -0300" stop="20261206053300 -0300" channel="TRAVEL BOX">
     <title lang="pt">Travel Shots - Caminhos de Pedra Vinicola Salva Tiesirena</title>
     <desc lang="pt">O Travel shots viaja pelo Brasil e Mundo trazendo curiosidades e novidades pra vocês</desc>
@@ -9872,6 +9872,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Music Drops - Music Drops - Carverna Discos</title>
     <desc lang="pt">Luiz Fernando Molinari vai até a Santa Ifigênia, uma das regiões comerciais mais tradicionais do centro de São Paulo, famosa pelo comércio popular de eletrônicos.</desc>
   </programme>
+  <programme start="20261206054000 -0300" stop="20261206054800 -0300" channel="TNT HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
+  </programme>
   <programme start="20261206054044 -0300" stop="20261206054421 -0300" channel="LMC+HD">
     <title lang="pt">Os Salmos</title>
     <desc lang="pt">Em meio ao ritmo acelerado da vida, Os Salmos convida você a uma pausa profunda para reconectar corpo, mente e espírito. Através de imagens inspiradoras  paisagens serenas, momentos de contemplação e beleza natural  somos ...</desc>
@@ -9983,6 +9987,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206054800 -0300" stop="20261206060000 -0300" channel="LBV">
     <title lang="pt">O Assunto é Jesus!</title>
     <desc lang="pt">Um programa da Academia Jesus, o Cristo Ecumênico. Reúne a família e estuda temas atuais, demonstrando a extraordinária contribuição do Divino Mestre para as diversas áreas do saber espiritual-humano.</desc>
+  </programme>
+  <programme start="20261206054800 -0300" stop="20261206060000 -0300" channel="TNT HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
   </programme>
   <programme start="20261206054935 -0300" stop="20261206055134 -0300" channel="LMC+HD">
     <title lang="pt">Os Salmos</title>
@@ -10559,6 +10567,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206060000 -0300" stop="20261206062600 -0300" channel="TLC HD">
     <title lang="pt">Eu Não Sabia que Estava Grávida - Bebê na Parada</title>
     <desc lang="pt">Histórias impressionantes de mulheres que engravidaram e carregaram seus bebês até o momento do parto sem saber que estavam grávidas.</desc>
+  </programme>
+  <programme start="20261206060000 -0300" stop="20261206063400 -0300" channel="TNT HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
   </programme>
   <programme start="20261206060000 -0300" stop="20261206064600 -0300" channel="TNT NOVELAS">
     <title lang="pt">Reis</title>
@@ -11208,6 +11220,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Chaves</title>
     <desc lang="pt">Seu Madruga manda Chiquinha levar um jornal para Dona Clotilde. Para isso, ela terá de entrar na casa da "bruxa". Com medo, ela pede que Quico e Chaves a acompanhem.</desc>
   </programme>
+  <programme start="20261206063400 -0300" stop="20261206064800 -0300" channel="TNT HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
+  </programme>
   <programme start="20261206063500 -0300" stop="20261206070000 -0300" channel="AMC HD">
     <title lang="pt">Making The Movies</title>
     <desc lang="pt">Making the Movies diz tudo o que há para saber sobre como os filmes ganham vida. Com todas as coisas interessantes… técnicas legais, temas envolventes e todas as tendências de produção de Hollywood.</desc>
@@ -11480,6 +11496,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">7 Piscinas Incríveis - Refúgios para Casais</title>
     <desc lang="pt">Coquetéis servidos em um barco, a maior festa numa piscina no México e a maior piscina para adultos do Havaí: venha mergulhar nas melhores piscinas de resorts do planeta.</desc>
   </programme>
+  <programme start="20261206064800 -0300" stop="20261206065100 -0300" channel="TNT HD">
+    <title lang="pt">TNT Buzz</title>
+    <desc lang="pt">TNT Buzz, o seu ponto de encontro sobre o melhor do mundo do entretenimento.  Aqui vamos opinar, falar bem, falar mal, e dar risada do mundo pop e resumir todo o barulho que o mundo do entretenimento faz.</desc>
+  </programme>
   <programme start="20261206064900 -0300" stop="20261206070000 -0300" channel="GLOOB HD">
     <title lang="pt">Alvinnn!!! E Os Esquilos - O Guarda-costas</title>
     <desc lang="pt">Quando Alvin vê cada celebridade com seu próprio guarda-costas pessoal, ele decide treinar Theodore para o trabalho.</desc>
@@ -11524,6 +11544,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Ai, Ai, Ai do Sexo - Perda de Memória</title>
     <desc lang="pt">Um médico precisa lidar com bonecos para salvar o pênis de um paciente; um homem sofre uma perda súbita de memória depois de fazer sexo; uma noite romântica em casa acaba mal para um casal.</desc>
   </programme>
+  <programme start="20261206065100 -0300" stop="20261206065300 -0300" channel="TNT HD">
+    <title lang="pt">TNT Buzz</title>
+    <desc lang="pt">TNT Buzz, o seu ponto de encontro sobre o melhor do mundo do entretenimento.  Aqui vamos opinar, falar bem, falar mal, e dar risada do mundo pop e resumir todo o barulho que o mundo do entretenimento faz.</desc>
+  </programme>
   <programme start="20261206065252 -0300" stop="20261206070005 -0300" channel="DumDum">
     <title lang="pt">Flash, O Aventureiro - Elefante</title>
     <desc lang="pt">Uma dupla do barulho que gosta de visitar lugares diferentes. De um lado, uma mulher que entende da rotina animal e desvenda muitos segredos.</desc>
@@ -11531,6 +11555,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206065300 -0300" stop="20261206070000 -0300" channel="FRANCE 24 HD">
     <title lang="pt">En 5 Minutos</title>
     <desc lang="pt">Em um mundo complexo atormentado pela desinformação, In 5 Minutes é uma ferramenta para a compreensão profunda e, em poucas palavras, das questões que moldam as notícias do mundo.</desc>
+  </programme>
+  <programme start="20261206065300 -0300" stop="20261206082600 -0300" channel="TNT HD">
+    <title lang="pt">Premonição</title>
+    <desc lang="pt">Alex e sua turma vão para Paris. Ele pressente que o avião vai explodir e é levado para fora da aeronave com mais seis pessoas onde assistem a explosão prevista.</desc>
   </programme>
   <programme start="20261206065300 -0300" stop="20261206065700 -0300" channel="TRAVEL BOX">
     <title lang="pt">Travel Shots - Serra Gaúcha</title>
@@ -12032,10 +12060,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206070800 -0300" stop="20261206071600 -0300" channel="CARTOONITO">
     <title lang="pt">Lucas A Aranha - Não Pisca</title>
     <desc lang="pt">Weebiscuit sempre vence Dimples na brincadeira de olhar sem desviar o olhar.</desc>
-  </programme>
-  <programme start="20261206070800 -0300" stop="20261206093800 -0300" channel="TNT HD">
-    <title lang="pt">Shazam!</title>
-    <desc lang="pt">O universo cinematográfico da DC nos apresenta Billy Batson, um jovem órfão que, graças a um misterioso feiticeiro, se torna um super-herói dizendo "Shazam!"</desc>
   </programme>
   <programme start="20261206070800 -0300" stop="20261206073000 -0300" channel="rede-brasil">
     <title lang="pt">Popeye</title>
@@ -13512,6 +13536,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206082600 -0300" stop="20261206082900 -0300" channel="MULTISHOW HD">
     <title lang="pt">Tvz Gospel</title>
     <desc lang="pt">KLEBER LUCAS - ELE DISSE</desc>
+  </programme>
+  <programme start="20261206082600 -0300" stop="20261206104700 -0300" channel="TNT HD">
+    <title lang="pt">Shazam!</title>
+    <desc lang="pt">O universo cinematográfico da DC nos apresenta Billy Batson, um jovem órfão que, graças a um misterioso feiticeiro, se torna um super-herói dizendo "Shazam!"</desc>
   </programme>
   <programme start="20261206082800 -0300" stop="20261206085800 -0300" channel="CBI">
     <title lang="pt">Vigília da Alma</title>
@@ -15132,10 +15160,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Máquinas do Tempo - Delorean Ignorado</title>
     <desc lang="pt">Rutledge e George testam ao máximo suas habilidades em restaurar carros ao tentar ressuscitar um Delorean 1981 que ficou submergido durante o furacão Sandy.</desc>
   </programme>
-  <programme start="20261206093800 -0300" stop="20261206100400 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia O Inverno</title>
-    <desc lang="pt">Quando Chris, por distração, aparece na escola em um "dia com neve", ele e o Diretor Edwards ficam juntos até os pais de Chris chegarem.</desc>
-  </programme>
   <programme start="20261206094000 -0300" stop="20261206100500 -0300" channel="A&amp;E">
     <title lang="pt">Guerra No Trânsito - Perseguição Implacável</title>
     <desc lang="pt">Em Phoenix, um motorista é atropelado após uma discussão. Em Nova Jersey, um homem ameaça pessoas com um taco de beisebol. Em Seattle, um motorista usa um martelo.</desc>
@@ -15736,10 +15760,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Les Mini-héros De La Forêt</title>
     <desc lang="pt">Sinopse não disponível.</desc>
   </programme>
-  <programme start="20261206100400 -0300" stop="20261206103000 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Roubar Correntes</title>
-    <desc lang="pt">Quando Chris frustra os planos de Malvo de roubar um cordão de ouro de Vanessa, Malvo dá a Chris um dia para trazer outro cordão em troca ou ele sofrerá as consequências.</desc>
-  </programme>
   <programme start="20261206100500 -0300" stop="20261206103000 -0300" channel="A&amp;E">
     <title lang="pt">Quem dá Mais? - Peças E Pizzas</title>
     <desc lang="pt">O "rei de Montebello" tenta ficar com um tesouro valioso. Por sua vez, Rene fareja uma oportunidade e está disposto a passar por cima de todos para obtê-la.</desc>
@@ -16156,10 +16176,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Jantar O Quê?</title>
     <desc lang="pt">Quando chega a noite, bate aquela vontade de desfrutar um momento gostoso, nesta hora, uma mesma dúvida nasce em muitos corações e estômagos diferentes: jantar o quê?</desc>
   </programme>
-  <programme start="20261206103000 -0300" stop="20261206105600 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Matar Aula</title>
-    <desc lang="pt">Já que a professora Morello não trabalharia naquele dia, Chris e Greg decidem matar aula e assistir ao filme Os Caça-Fantasmas. Os garotos acham que está tudo sob controle até encontrarem a sra. Morello no cinema.</desc>
-  </programme>
   <programme start="20261206103000 -0300" stop="20261206110000 -0300" channel="TRAVEL BOX">
     <title lang="pt">Além Do Destino</title>
     <desc lang="pt">O Além do Destino chega em Santa Catarina e visita a Colônia Nova Itália, em São João Batista, localizada no norte do Estado.</desc>
@@ -16365,6 +16381,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">O Verão Que Mudou A Minha Vida</title>
     <desc lang="pt">Um triângulo amoroso entre uma garota e dois irmãos. Uma história sobre o primeiro amor, o primeiro desgosto e a magia daquele verão perfeito.</desc>
   </programme>
+  <programme start="20261206104700 -0300" stop="20261206111100 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia O Inverno</title>
+    <desc lang="pt">Quando Chris, por distração, aparece na escola em um "dia com neve", ele e o Diretor Edwards ficam juntos até os pais de Chris chegarem.</desc>
+  </programme>
   <programme start="20261206104705 -0300" stop="20261206105845 -0300" channel="DumDum">
     <title lang="pt">O Show da Luna!</title>
     <desc lang="pt">Sinopse não disponível.</desc>
@@ -16464,10 +16484,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206105600 -0300" stop="20261206105847 -0300" channel="LMC+HD">
     <title lang="pt">Aventuras Na História</title>
     <desc lang="pt">Aventuras na História homenageia o estilista que entrou para a história como um "escultor" da moda.</desc>
-  </programme>
-  <programme start="20261206105600 -0300" stop="20261206112200 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Beisebol</title>
-    <desc lang="pt">Chris fica numa situação difícil quando precisa escolher entre um jogo de basquete com seu pai e Drew ou ir ao cinema com Tasha.</desc>
   </programme>
   <programme start="20261206105800 -0300" stop="20261206110100 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Little Angel - Está Quente ou Frio na Praia Joãozinho?</title>
@@ -16915,6 +16931,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Lucas A Aranha - Adeus, Querida Prancha</title>
     <desc lang="pt">Segue as aventuras de uma pequena aranha saltitante, bondosa e muito fofinha que vive numa casa enorme. Essa criatura alegre e questionadora nos convida a acompanhá-la enquanto explora e conhece melhor esse mundo gigante.</desc>
   </programme>
+  <programme start="20261206111100 -0300" stop="20261206113500 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Roubar Correntes</title>
+    <desc lang="pt">Quando Chris frustra os planos de Malvo de roubar um cordão de ouro de Vanessa, Malvo dá a Chris um dia para trazer outro cordão em troca ou ele sofrerá as consequências.</desc>
+  </programme>
   <programme start="20261206111100 -0300" stop="20261206112200 -0300" channel="TV5 MONDE">
     <title lang="pt">Les Gardes Chimères</title>
     <desc lang="pt">Sinopse não disponível.</desc>
@@ -17074,10 +17094,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206112200 -0300" stop="20261206120300 -0300" channel="HGTV HD">
     <title lang="pt">Por Que Diacho Comprei Essa Casa? - O Conflito das Décadas</title>
     <desc lang="pt">Um casal se apaixonou pelo ar nostálgico de sua casa, mas a mistura de estilos e falta de modernidade está causando remorso. Kim trabalha para trazer a casa para o século 21, mas ainda mantendo o charme peculiar.</desc>
-  </programme>
-  <programme start="20261206112200 -0300" stop="20261206114800 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Ovos</title>
-    <desc lang="pt">Para uma aula sobre as responsabilidades que os pais devem ter, Chris e Greg recebem um ovo cada um para cuidarem como se fossem seus próprios filhos, mas a tarefa se mostra bastante difícil.</desc>
   </programme>
   <programme start="20261206112200 -0300" stop="20261206114400 -0300" channel="TV5 MONDE">
     <title lang="pt">Les Aventures Fantastiques De Sacré-coeur</title>
@@ -17279,6 +17295,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Playboy: Fama e Morte - A Coelhinha e Charles Manson</title>
     <desc lang="pt">A bela atriz Victoria Vetri se torna Coelhinha do Ano da Playboy em 1968. Um ano depois, os seguidores de Charles Manson assassinam brutalmente sua amiga, Sharon Tate. O crime desencadeia uma série de eventos trágicos.</desc>
   </programme>
+  <programme start="20261206113500 -0300" stop="20261206115800 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Matar Aula</title>
+    <desc lang="pt">Já que a professora Morello não trabalharia naquele dia, Chris e Greg decidem matar aula e assistir ao filme Os Caça-Fantasmas. Os garotos acham que está tudo sob controle até encontrarem a sra. Morello no cinema.</desc>
+  </programme>
   <programme start="20261206113500 -0300" stop="20261206114500 -0300" channel="TV RA TIM BUM">
     <title lang="pt">Os Óculos Mágicos de Charlotte - Final de Semana com Boloda Vovó</title>
     <desc lang="pt">Eu tinha uma vida bem comum, igual a de todas as crianças da minha idade. Até que um dia perdi um dente e coloquei debaixo do travesseiro para que a fada do dente viesse buscar.</desc>
@@ -17423,10 +17443,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Mensagem da Ave, Maria!</title>
     <desc lang="pt">Momento tradicional de preces e súplicas a Maria, Mãe de Jesus, com mensagens na voz do saudoso Fundador da LBV, Alziro Zarur. Traz fé e esperança aos corações, promovendo a Fraternidade Ecumênica.</desc>
   </programme>
-  <programme start="20261206114800 -0300" stop="20261206121400 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia O Substituto</title>
-    <desc lang="pt">O professor substituto inferniza a vida de Chris ao exigir mais dele do que dos seus colegas de turma. Tonya percebe que sempre pode conseguir o que quer acusando Drew de bater nela.</desc>
-  </programme>
   <programme start="20261206114900 -0300" stop="20261206115600 -0300" channel="CARTOONITO">
     <title lang="pt">Mundo Bita Imagine-se - Quando Pinta A Harmonia</title>
     <desc lang="pt">No Mundo Bita, Pipa e Pepe estão no estúdio de Pingo e não chegam a uma conclusão sobre qual ritmo escolher. No Planeta Terra, Tito escondeu a caneta azul. No Mundo da Imaginação, o céu perdeu o azul.</desc>
@@ -17510,6 +17526,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206115800 -0300" stop="20261206132300 -0300" channel="MEZZO HD">
     <title lang="pt">Modigliani Quartet - Mozart, Ravel, Beethoven</title>
     <desc lang="pt">Quarteto Modigliani, Iddo Bar-Shai: Schubert, Mozart, Ravel. Quarteto Modigliani, Iddo Bar-Shai (piano).</desc>
+  </programme>
+  <programme start="20261206115800 -0300" stop="20261206122100 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Beisebol</title>
+    <desc lang="pt">Chris fica numa situação difícil quando precisa escolher entre um jogo de basquete com seu pai e Drew ou ir ao cinema com Tasha.</desc>
   </programme>
   <programme start="20261206115900 -0300" stop="20261206120000 -0300" channel="FRANCE 24 HD">
     <title lang="pt">Tiempo Mundo</title>
@@ -18050,10 +18070,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Turma do Gato Galáctico</title>
     <desc lang="pt">A Turma Do Gato Galáctico aprende sobre as profissões e mostra a importância delas para a a sociedade.</desc>
   </programme>
-  <programme start="20261206121400 -0300" stop="20261206124000 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia DJ's</title>
-    <desc lang="pt">Quando o DJ do bairro é preso no meio de uma festa, Chris fica no lugar dele e mostra que faz enorme sucesso com o público.</desc>
-  </programme>
   <programme start="20261206121500 -0300" stop="20261206130100 -0300" channel="ANIMAL PLANET HD">
     <title lang="pt">Sobrevivendo ao Rio Sem Fim - O Pequeno Aprendiz</title>
     <desc lang="pt">Buck treina um novo capitão de barcos a jato: seu filho de oito anos, Dax. Aubrey cuida de uma égua prenhe durante um parto de risco. A manobra de um piloto de avião para deixar a correspondência acaba mal.</desc>
@@ -18121,6 +18137,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206122100 -0300" stop="20261206124300 -0300" channel="TLC HD">
     <title lang="pt">Segredos do Meu Corpo - Emily</title>
     <desc lang="pt">Emily, uma garota de 25 anos e mãe de quatro filhos, não tem dentes. Uma grave fobia de dentista fez com que seus dentes se estragassem a ponto de serem totalmente extraídos. A boca desdentada de Emily arruinou sua vida.</desc>
+  </programme>
+  <programme start="20261206122100 -0300" stop="20261206124500 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Ovos</title>
+    <desc lang="pt">Para uma aula sobre as responsabilidades que os pais devem ter, Chris e Greg recebem um ovo cada um para cuidarem como se fossem seus próprios filhos, mas a tarefa se mostra bastante difícil.</desc>
   </programme>
   <programme start="20261206122200 -0300" stop="20261206122900 -0300" channel="CARTOONITO">
     <title lang="pt">Mundo Bita: Imagine-se - Sentir e Falar: Como É Bom Se Expressar</title>
@@ -18429,10 +18449,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Lendas Olímpicas - Jackie Silva</title>
     <desc lang="pt">Não perca Olympic Channel, um programa que aborda o mundo olímpico.</desc>
   </programme>
-  <programme start="20261206124000 -0300" stop="20261206130600 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Os Inspetores</title>
-    <desc lang="pt">Com a intenção de ganhar mais respeito dos seus colegas de turma e fazer com que Caruso pare de tratá-lo como um saco de pancadas, Chris se candidata para ser inspetor nos corredores da escola.</desc>
-  </programme>
   <programme start="20261206124000 -0300" stop="20261206124500 -0300" channel="TV RA TIM BUM">
     <title lang="pt">Paramigos Imparáveis - O pilar dos Paramigos</title>
     <desc lang="pt">Dona Tella acredita que os pilares da Acrópole, em Atenas, ficarão ótimos em sua próxima festa. Turi e Geeky viajam para a Grécia, contando com uma ajuda tecnológica para a missão.</desc>
@@ -18504,6 +18520,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206124500 -0300" stop="20261206134500 -0300" channel="LIFETIME">
     <title lang="pt">Amor No Natal - O Melhor Natal</title>
     <desc lang="pt">Sinopse não disponível.</desc>
+  </programme>
+  <programme start="20261206124500 -0300" stop="20261206130700 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia O Substituto</title>
+    <desc lang="pt">O professor substituto inferniza a vida de Chris ao exigir mais dele do que dos seus colegas de turma. Tonya percebe que sempre pode conseguir o que quer acusando Drew de bater nela.</desc>
   </programme>
   <programme start="20261206124500 -0300" stop="20261206125000 -0300" channel="TV RA TIM BUM">
     <title lang="pt">O Mago Das Formas - Animais Da Savana</title>
@@ -18979,10 +18999,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Pocoyo - Bobagens</title>
     <desc lang="pt">Pocoyo é uma série para crianças e seus pais que conta a história de um menino que descobre o mundo à sua volta. Tudo é novo para ele e há muitas surpresas e oportunidades para brincar e aprender.</desc>
   </programme>
-  <programme start="20261206130600 -0300" stop="20261206133200 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia O Inverno</title>
-    <desc lang="pt">Quando Chris, por distração, aparece na escola em um "dia com neve", ele e o Diretor Edwards ficam juntos até os pais de Chris chegarem.</desc>
-  </programme>
   <programme start="20261206130600 -0300" stop="20261206132600 -0300" channel="rede-brasil">
     <title lang="pt">CURTA: OS 3 PATETAS |</title>
     <category lang="pt">Series</category>
@@ -18990,6 +19006,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206130700 -0300" stop="20261206133000 -0300" channel="GLOOB HD">
     <title lang="pt">Miraculous - As Aventuras de Ladybug - A Desenhista</title>
     <desc lang="pt">Enquanto Marinette luta contra seu instinto controlador, Ladybug e a sua equipe enfrentam uma vilã cheia de imaginação.</desc>
+  </programme>
+  <programme start="20261206130700 -0300" stop="20261206133000 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia DJ's</title>
+    <desc lang="pt">Quando o DJ do bairro é preso no meio de uma festa, Chris fica no lugar dele e mostra que faz enorme sucesso com o público.</desc>
   </programme>
   <programme start="20261206130806 -0300" stop="20261206131222 -0300" channel="DumDum">
     <title lang="pt">Um Mundo Animal - O Canguru E a Austrália</title>
@@ -19375,6 +19395,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Quantum</title>
     <desc lang="pt">Estratégia empresarial, gestão e desenvolvimento de negócios. A cada programa, Walter Longo e Vivianne Brafmann apresentam insights para empresários e empreendedores, abordando temas como liderança, inovação e de...</desc>
   </programme>
+  <programme start="20261206133000 -0300" stop="20261206135400 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Os Inspetores</title>
+    <desc lang="pt">Com a intenção de ganhar mais respeito dos seus colegas de turma e fazer com que Caruso pare de tratá-lo como um saco de pancadas, Chris se candidata para ser inspetor nos corredores da escola.</desc>
+  </programme>
   <programme start="20261206133000 -0300" stop="20261206140000 -0300" channel="TRAVEL BOX">
     <title lang="pt">Viagem Que Segue</title>
     <desc lang="pt">O casal sai de Caraíva e segue para Trancoso, começando com uma introdução ao charme do destino.Se hospedam na Pousada Rio da Barra, um refúgio tranquilo com vista espetacular, e aproveitam umacaminhada pela Praia Rio da B...</desc>
@@ -19449,10 +19473,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206133200 -0300" stop="20261206140300 -0300" channel="GNT HD">
     <title lang="pt">Diogo Na Cozinha - Marcelo D2 e Mart'nália</title>
     <desc lang="pt">Marcelo D2 e Mart'nália visitam o amigo de velha data e adicionam o tempero do rap e do samba em dois pratos clássicos da culinária portuguesa: Bacalhau à Brás e Baba de Camelo.</desc>
-  </programme>
-  <programme start="20261206133200 -0300" stop="20261206135800 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Roubar Correntes</title>
-    <desc lang="pt">Quando Chris frustra os planos de Malvo de roubar um cordão de ouro de Vanessa, Malvo dá a Chris um dia para trazer outro cordão em troca ou ele sofrerá as consequências.</desc>
   </programme>
   <programme start="20261206133300 -0300" stop="20261206134100 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">Turma da Mônica - Coelho por Um Dia</title>
@@ -19650,6 +19670,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Miraculous - As Aventuras de Ladybug - Papaicop</title>
     <desc lang="pt">Marinette planejou uma noite romântica com Adrien, mas esqueceu que já tinha marcado um encontro no cinema com as amigas. Será que ela vai conseguir conciliar tudo?</desc>
   </programme>
+  <programme start="20261206135400 -0300" stop="20261206141700 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia O Inverno</title>
+    <desc lang="pt">Quando Chris, por distração, aparece na escola em um "dia com neve", ele e o Diretor Edwards ficam juntos até os pais de Chris chegarem.</desc>
+  </programme>
   <programme start="20261206135500 -0300" stop="20261206141700 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">Winx Club - A Magia Está de Volta - Bruxa ou Fada?</title>
     <desc lang="pt">Bloom precisa fazer um teste para descobrir se é uma fada ou uma bruxa. As Trix manipulam suas dúvidas, mas as Winx a ajudam a acreditar em si mesma.</desc>
@@ -19665,10 +19689,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206135800 -0300" stop="20261206140900 -0300" channel="CARTOON HD">
     <title lang="pt">Irmão do Jorel - Não Diga Não Para Meu Sonho</title>
     <desc lang="pt">Irmão do Jorel é o filho caçula de uma excêntrica família de acumuladores presa nos anos 80. Ele enfrenta os obstáculos da vida num ritmo alucinante.</desc>
-  </programme>
-  <programme start="20261206135800 -0300" stop="20261206142400 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Matar Aula</title>
-    <desc lang="pt">Já que a professora Morello não trabalharia naquele dia, Chris e Greg decidem matar aula e assistir ao filme Os Caça-Fantasmas. Os garotos acham que está tudo sob controle até encontrarem a sra. Morello no cinema.</desc>
   </programme>
   <programme start="20261206135800 -0300" stop="20261206144600 -0300" channel="TNT NOVELAS">
     <title lang="pt">Iludida</title>
@@ -20143,6 +20163,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Polly Pocket - Aventura na Baía Mágica Parte 6</title>
     <desc lang="pt">No mundo secreto da Baía Mágica, Polly competirá pelo papel de Protetora e desbloqueará novos níveis de magia.</desc>
   </programme>
+  <programme start="20261206141700 -0300" stop="20261206144100 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Roubar Correntes</title>
+    <desc lang="pt">Quando Chris frustra os planos de Malvo de roubar um cordão de ouro de Vanessa, Malvo dá a Chris um dia para trazer outro cordão em troca ou ele sofrerá as consequências.</desc>
+  </programme>
   <programme start="20261206141751 -0300" stop="20261206141943 -0300" channel="DumDum">
     <title lang="pt">Vamos Falar Sobre Valores - A Fraternidade</title>
     <desc lang="pt">Neste episódio, vovô nino e o pequeno gael irão falar sobre a preservança.</desc>
@@ -20190,10 +20214,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206142400 -0300" stop="20261206144800 -0300" channel="DISCOVERY WORLD HD">
     <title lang="pt">7 Piscinas Incríveis - Piscinas Vips</title>
     <desc lang="pt">Venha mergulhar nas melhores piscinas VIP do planeta. Conheça um dos melhores lugares para relaxar à beira da piscina em Miami, uma experiência digna de um astro de rock e uma piscina para a família inteira.</desc>
-  </programme>
-  <programme start="20261206142400 -0300" stop="20261206145000 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Beisebol</title>
-    <desc lang="pt">Chris fica numa situação difícil quando precisa escolher entre um jogo de basquete com seu pai e Drew ou ir ao cinema com Tasha.</desc>
   </programme>
   <programme start="20261206142500 -0300" stop="20261206151500 -0300" channel="UNIVERSAL TV HD">
     <title lang="pt">Law &amp; Order: Svu - Afugentando Demônios</title>
@@ -20486,6 +20506,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Construtores de Impérios - México: a Conquista Espanhola</title>
     <desc lang="pt">A conquista espanhola estabeleceu 300 anos de domínio colonial e fez do México o maior produtor mundial de prata.</desc>
   </programme>
+  <programme start="20261206144100 -0300" stop="20261206150400 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Matar Aula</title>
+    <desc lang="pt">Já que a professora Morello não trabalharia naquele dia, Chris e Greg decidem matar aula e assistir ao filme Os Caça-Fantasmas. Os garotos acham que está tudo sob controle até encontrarem a sra. Morello no cinema.</desc>
+  </programme>
   <programme start="20261206144400 -0300" stop="20261206154100 -0300" channel="BIS HD">
     <title lang="pt">Multishow Ao Vivo - Dois Amigos, Um Século De Música - Caetano …</title>
     <desc lang="pt">Gravação do show da turnê comemorativa de 50 anos de carreira dos cantores Caetano Veloso e Gilberto Gil diretamente de São Paulo.</desc>
@@ -20557,10 +20581,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206145000 -0300" stop="20261206150500 -0300" channel="FUEL TV HD">
     <title lang="pt">Snowbound 2</title>
     <desc lang="pt">Snowbound reúne conteúdos curtos, diferentes e emocionantes, fornecidos pelas melhores marcas do sector.</desc>
-  </programme>
-  <programme start="20261206145000 -0300" stop="20261206165500 -0300" channel="TNT HD">
-    <title lang="pt">Barbie</title>
-    <desc lang="pt">Viver na Terra da Barbie é ser um ser perfeito em um lugar perfeito. A menos que você tenha uma crise existencial completa. Ou que você seja um Ken.</desc>
   </programme>
   <programme start="20261206145100 -0300" stop="20261206150200 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">Meio-irmãos, Meio-heróis - Caça ao Topetão</title>
@@ -20959,6 +20979,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Les Nouveaux Boss</title>
     <desc lang="pt">Sinopse não disponível.</desc>
   </programme>
+  <programme start="20261206150400 -0300" stop="20261206152900 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Beisebol</title>
+    <desc lang="pt">Chris fica numa situação difícil quando precisa escolher entre um jogo de basquete com seu pai e Drew ou ir ao cinema com Tasha.</desc>
+  </programme>
   <programme start="20261206150453 -0300" stop="20261206151012 -0300" channel="DumDum">
     <title lang="pt">Amizade Sem Diferença - Videoclipe "comendo Sozinho"</title>
     <desc lang="pt">O quarto de gabu está uma bagunça, e vovô panda tem sugere uma brincadeira para arrumá-lo: basquete de brinquedos.</desc>
@@ -21202,6 +21226,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206152900 -0300" stop="20261206153000 -0300" channel="FRANCE 24 HD">
     <title lang="pt">Tiempo Mundo</title>
     <desc lang="pt">Acompanhe a previsão do tempo pelo mundo.</desc>
+  </programme>
+  <programme start="20261206152900 -0300" stop="20261206173100 -0300" channel="TNT HD">
+    <title lang="pt">Barbie</title>
+    <desc lang="pt">Viver na Terra da Barbie é ser um ser perfeito em um lugar perfeito. A menos que você tenha uma crise existencial completa. Ou que você seja um Ken.</desc>
   </programme>
   <programme start="20261206153000 -0300" stop="20261206160000 -0300" channel="BAND NEWS">
     <title lang="pt">Seus Filhos</title>
@@ -21889,7 +21917,7 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206160000 -0300" stop="20261206170000 -0300" channel="univesp">
     <title lang="pt">Programação Univesp TV</title>
   </programme>
-  <programme start="20261206160100 -0300" stop="20261206170100 -0300" channel="GNT HD">
+  <programme start="20261206160100 -0300" stop="20261206164800 -0300" channel="GNT HD">
     <title lang="pt">Chef De Alto Nível. - Episódio 14</title>
     <desc lang="pt">Fase Individual. Um episódio com emoção e surpresas. Os cozinheiros escolhem as proteínas sem saber o que estão pegando: só descobrem na hora de cozinhar! Uma pessoa é eliminada.</desc>
   </programme>
@@ -22416,6 +22444,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">O Poder dos Alimentos - Compulsões</title>
     <desc lang="pt">Neste episódio, Mark Garrison e Dan Pashman falam sobre os alimentos que comemos compulsivamente. Eles entrevistam o Dr. Gene-Jack Wang, que usa imagens sofisticadas do cérebro.</desc>
   </programme>
+  <programme start="20261206164800 -0300" stop="20261206171800 -0300" channel="GNT HD">
+    <title lang="pt">Cozinha De Alto Nível - Mesa De Bar</title>
+    <desc lang="pt">Na mesa de bar, Jefferson Rueda e Alex Atala fazem os melhores petisco; junto com Renata Vanzetto, recebem Belo, Dudu Nobre e Gabriela Loran. Vai ser uma festa saborosa!</desc>
+  </programme>
   <programme start="20261206164800 -0300" stop="20261206183900 -0300" channel="HBO Xtreme">
     <title lang="pt">Guerra Civil</title>
     <desc lang="pt">Em um futuro distópico, quatro jornalistas percorrem os Estados Unidos durante um conflito nacional. Enquanto tentam sobreviver, eles têm como objetivo chegar à Casa Branca para entrevistar o presidente.</desc>
@@ -22491,10 +22523,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206165500 -0300" stop="20261206183000 -0300" channel="TELECINE FUN">
     <title lang="pt">Corrida Maluca - Velozes e Divertidos</title>
     <desc lang="pt">Zhi é um jovem que sonha em se tornar um grande piloto. Quando faz uma aposta com Vainglorious, o grande campeão, ele tem a chance de mostrar suas habilidades para salvar a vila em que mora.</desc>
-  </programme>
-  <programme start="20261206165500 -0300" stop="20261206195100 -0300" channel="TNT HD">
-    <title lang="pt">Aquaman 2: O Reino Perdido</title>
-    <desc lang="pt">Quando um poder ancestral é liberado pelo Arraia Negra, o Aquaman deve forjar uma aliança incômoda com seu meio-irmão Orm para proteger Atlântida e o resto do mundo de uma devastação irreversível.</desc>
   </programme>
   <programme start="20261206165500 -0300" stop="20261206175000 -0300" channel="TVE INTERNATIONAL">
     <title lang="pt">Telediario 2ª Edición</title>
@@ -22728,10 +22756,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Blue Lock - Soccers Zero</title>
     <desc lang="pt">O primeiro jogo no Prédio 5 é entre o Time X e o Time Z, e terá duração de 45 minutos. O jogo começa e Bachira passa a bola para Isagi. No entanto, um instante depois, Raichi toma a bola dele.</desc>
   </programme>
-  <programme start="20261206170100 -0300" stop="20261206173100 -0300" channel="GNT HD">
-    <title lang="pt">Cozinha De Alto Nível - Mesa De Bar</title>
-    <desc lang="pt">Na mesa de bar, Jefferson Rueda e Alex Atala fazem os melhores petisco; junto com Renata Vanzetto, recebem Belo, Dudu Nobre e Gabriela Loran. Vai ser uma festa saborosa!</desc>
-  </programme>
   <programme start="20261206170200 -0300" stop="20261206170900 -0300" channel="CARTOONITO">
     <title lang="pt">Grizzy e os Lemmings - Inteligência Artificial, Burrice Natural</title>
     <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal.</desc>
@@ -22907,6 +22931,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206171705 -0300" stop="20261206172023 -0300" channel="DumDum">
     <title lang="pt">Herói do Bairro - A Abelha Perdida</title>
     <desc lang="pt">Neste episódio, chico, o herói do bairro, vai resolver o mistério do jardim da livraria de seu domingos, que foi destruído.</desc>
+  </programme>
+  <programme start="20261206171800 -0300" stop="20261206180600 -0300" channel="GNT HD">
+    <title lang="pt">Cozinha Prática Com Rita Lobo - Escondidinho de carne e polenta com abóbora</title>
+    <desc lang="pt">Rita Lobo prepara em tempo real um escondidinho de carne e polenta com abóbora, com direito a versão vegetariana com lentilha e sorvete de iogurte com goiabada pra sobremesa.</desc>
   </programme>
   <programme start="20261206172000 -0300" stop="20261206174000 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Pipas - A busca pelo gigante cantante</title>
@@ -23143,9 +23171,9 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206173000 -0300" stop="20261206180000 -0300" channel="canal-saude">
     <title lang="pt">Ligado em SaÃºde : Apneia do Sono</title>
   </programme>
-  <programme start="20261206173100 -0300" stop="20261206180600 -0300" channel="GNT HD">
-    <title lang="pt">Cozinha Prática Com Rita Lobo - Escondidinho de carne e polenta com abóbora</title>
-    <desc lang="pt">Rita Lobo prepara em tempo real um escondidinho de carne e polenta com abóbora, com direito a versão vegetariana com lentilha e sorvete de iogurte com goiabada pra sobremesa.</desc>
+  <programme start="20261206173100 -0300" stop="20261206194000 -0300" channel="TNT HD">
+    <title lang="pt">Aquaman 2: O Reino Perdido</title>
+    <desc lang="pt">Quando um poder ancestral é liberado pelo Arraia Negra, o Aquaman deve forjar uma aliança incômoda com seu meio-irmão Orm para proteger Atlântida e o resto do mundo de uma devastação irreversível.</desc>
   </programme>
   <programme start="20261206173200 -0300" stop="20261206175700 -0300" channel="Modo Viagem">
     <title lang="pt">Hotéis Incríveis - Hotel Fasano São Paulo, Villa Sapê Pousada e Capim do Mato Pousada &amp; Spa by L'Occitane</title>
@@ -25281,6 +25309,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Trato Feito - Indiana Jones Por Um Dia</title>
     <desc lang="pt">Rick e Corey não querem parecer bobos quando um vendedor entra na loja com um relógio de parede do Mr. T.</desc>
   </programme>
+  <programme start="20261206194000 -0300" stop="20261206220000 -0300" channel="TNT HD">
+    <title lang="pt">Shazam! Fúria dos Deuses</title>
+    <desc lang="pt">Basta para o adolescente órfão Billy Batson gritar uma palavra com poderes especias que recebeu de um antigo mago, para que o jovem se transforme no super-herói adulto Shazam.</desc>
+  </programme>
   <programme start="20261206194054 -0300" stop="20261206194447 -0300" channel="LMC+HD">
     <title lang="pt">2 Minutos De História</title>
     <desc lang="pt">Uma pílula diária de cultura para o seu dia! Em cada episódio, o programa descomplica grandes eventos históricos, invenções revolucionárias e figuras marcantes de forma leve, visual e direta ao ponto. O passado c...</desc>
@@ -25397,10 +25429,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Viaje al Centro de La Tele</title>
     <desc lang="pt">Uma nova incursão no Arquivo da RTVE através do olhar desconstrutivo do programa dirigido por Pedro Santos, comentado por Santiago Segura e com grafismos de Forges.</desc>
   </programme>
-  <programme start="20261206195100 -0300" stop="20261206220600 -0300" channel="TNT HD">
-    <title lang="pt">Shazam! Fúria dos Deuses</title>
-    <desc lang="pt">Basta para o adolescente órfão Billy Batson gritar uma palavra com poderes especias que recebeu de um antigo mago, para que o jovem se transforme no super-herói adulto Shazam.</desc>
-  </programme>
   <programme start="20261206195200 -0300" stop="20261206195900 -0300" channel="CARTOONITO">
     <title lang="pt">Cuquín - Videogame</title>
     <desc lang="pt">Clementina quer que Ghost faça um circuito de obstáculos. Ela empurra Ghost o tempo todo. mas ele não quer passar pelo aro. Clementina se imagina em uma pista de obstáculos de videogame.</desc>
@@ -25429,7 +25457,7 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Preview No Fun</title>
     <desc lang="pt">Sinopse não disponível.</desc>
   </programme>
-  <programme start="20261206195700 -0300" stop="20261206215000 -0300" channel="rede-brasil">
+  <programme start="20261206195700 -0300" stop="20261206214500 -0300" channel="rede-brasil">
     <title lang="pt">ESQUECERAM DE NOS</title>
     <category lang="pt">Filmes</category>
   </programme>
@@ -27193,6 +27221,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Top Ranking</title>
     <desc lang="pt">No Top Ranking você fica por dentro dos maiores fatos e curiosidades do universo game. Apresentado por Marcio Jamela?, o Top Ranking ?é o seu programa semanal de informação e diversão para você que adora uma lista.</desc>
   </programme>
+  <programme start="20261206214500 -0300" stop="20261206215000 -0300" channel="rede-brasil">
+    <title lang="pt">LEVER</title>
+    <category lang="pt">Outros</category>
+  </programme>
   <programme start="20261206214506 -0300" stop="20261206215204 -0300" channel="DumDum">
     <title lang="pt">Flash, O Aventureiro - Flamingo</title>
     <desc lang="pt">Uma dupla do barulho que gosta de visitar lugares diferentes. De um lado, uma mulher que entende da rotina animal e desvenda muitos segredos.</desc>
@@ -27609,6 +27641,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Especial Amores Épicos: A Bela E A Fera (2014)</title>
     <desc lang="pt">Bela é filha de um comerciante falido. Um dia, seu pai encontra o castelo de uma Fera e é aprisionado. Para salvar a vida dele, Bela se oferece para ficar em seu lugar.</desc>
   </programme>
+  <programme start="20261206220000 -0300" stop="20261206234900 -0300" channel="TNT HD">
+    <title lang="pt">A Múmia (2017)</title>
+    <desc lang="pt">Uma antiga rainha egípcia desperta de sua cripta nos dias atuais, trazendo uma malevolência acumulada por milênios e terrores que desafiam a humanidade.</desc>
+  </programme>
   <programme start="20261206220000 -0300" stop="20261207000000 -0300" channel="TRACE BRASIL HD">
     <title lang="pt">Gospel Vibes</title>
     <desc lang="pt">Trace Brasil programa durante uma hora o melhor do universo gospel. Assista os maiores clássicos e as novidades do momento.</desc>
@@ -27749,10 +27785,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206220556 -0300" stop="20261206221510 -0300" channel="DumDum">
     <title lang="pt">Flash, O Aventureiro - Tigre Branco</title>
     <desc lang="pt">Uma dupla do barulho que gosta de visitar lugares diferentes. De um lado, uma mulher que entende da rotina animal e desvenda muitos segredos.</desc>
-  </programme>
-  <programme start="20261206220600 -0300" stop="20261206235800 -0300" channel="TNT HD">
-    <title lang="pt">A Múmia (2017)</title>
-    <desc lang="pt">Uma antiga rainha egípcia desperta de sua cripta nos dias atuais, trazendo uma malevolência acumulada por milênios e terrores que desafiam a humanidade.</desc>
   </programme>
   <programme start="20261206220700 -0300" stop="20261206223700 -0300" channel="GNT HD">
     <title lang="pt">Em Família Com Eliana: Pode Entrar - Solange Almeida e Família</title>
@@ -29212,6 +29244,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Agente Binky Ao Resgate! - A Fuga do Laboratório do Gordon</title>
     <desc lang="pt">No dia em que Freddy se tornará um agente oficial, as coisas saem do controle quando Gordon acaba prendendo todos no laboratório. Eles correm contra o tempo para interpretar enigmas e descobrir a senha esquecida por Gordon.</desc>
   </programme>
+  <programme start="20261206234900 -0300" stop="20261207013600 -0300" channel="TNT HD">
+    <title lang="pt">Tango &amp; Cash - Os Vingadores</title>
+    <desc lang="pt">Tango e Cash são tiras do departamento de narcóticos de Los Angeles. Um adora se vestir bem. O outro, em compensação, não prima pela elegância. Mas a rivalidade entre eles vai muito além das roupas.</desc>
+  </programme>
   <programme start="20261206234955 -0300" stop="20261207000005 -0300" channel="DumDum">
     <title lang="pt">Ciranda de Histórias</title>
     <desc lang="pt">Em ciranda de histórias, cada episódio é uma nova aventura literária! Contos mágicos e personagens encantados despertam a curiosidade, a imaginação e o amor pelos livros. Aqui, ler é brincar e sonhar!</desc>
@@ -29259,10 +29295,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261206235800 -0300" stop="20261207004600 -0300" channel="GNT HD">
     <title lang="pt">Admiráveis Conselheiras - Leila Pereira</title>
     <desc lang="pt">Astrid encontra Leila Pereira, a presidente do Palmeiras, que revela seus desafios, prazeres e compartilha segredos para se impor com firmeza e leveza.</desc>
-  </programme>
-  <programme start="20261206235800 -0300" stop="20261207014600 -0300" channel="TNT HD">
-    <title lang="pt">Tango &amp; Cash - Os Vingadores</title>
-    <desc lang="pt">Tango e Cash são tiras do departamento de narcóticos de Los Angeles. Um adora se vestir bem. O outro, em compensação, não prima pela elegância. Mas a rivalidade entre eles vai muito além das roupas.</desc>
   </programme>
   <programme start="20261206235849 -0300" stop="20261207003244 -0300" channel="LMC+HD">
     <title lang="pt">Edm - David Guetta - Ultra Music Festival</title>
@@ -31065,7 +31097,7 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Mya Go - Vamos ao Cinema</title>
     <desc lang="pt">O dia está chuvoso e Mya Go decide ir ao cinema com a Vovó Go, mas parece que Tina Screen misturou todos os rolos de filme. Mya tem uma ideia para resolver esse problema.</desc>
   </programme>
-  <programme start="20261207013000 -0300" stop="20261207023000 -0300" channel="GNT HD">
+  <programme start="20261207013000 -0300" stop="20261207022400 -0300" channel="GNT HD">
     <title lang="pt">Chef De Alto Nível. - Episódio 13</title>
     <desc lang="pt">Fase Individual. O desafio dos cozinheiros é fazer da cerveja o ingrediente de destaque de pratos de alto nível. Quem se der mal encara a eliminação. Uma pessoa sai do jogo.</desc>
   </programme>
@@ -31205,6 +31237,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Performances Do Music - Performances Do Music - Music Box 10 Anos Rs - Duca Leindecker - Dia Especial</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
   </programme>
+  <programme start="20261207013600 -0300" stop="20261207040900 -0300" channel="TNT HD">
+    <title lang="pt">Tróia</title>
+    <desc lang="pt">Tróia volta às telas numa das maiores produções de 2004. Os lendários Aquiles, Paris, Helena e o príncipe Hector viverão a maior aventura de suas vidas.</desc>
+  </programme>
   <programme start="20261207013700 -0300" stop="20261207013800 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Cortes Do Music - Cortes Do Music - Doc Chico Gomes - Hilde Brando Brasil</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
@@ -31328,10 +31364,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207014600 -0300" stop="20261207020000 -0300" channel="FRANCE 24 HD">
     <title lang="pt">Escala En Paris</title>
     <desc lang="pt">Um encontro semanal com personalidades das artes, ciência, política e esportes. Mais do que uma escala, uma ponte entre Paris e a América Latina.</desc>
-  </programme>
-  <programme start="20261207014600 -0300" stop="20261207042600 -0300" channel="TNT HD">
-    <title lang="pt">Tróia</title>
-    <desc lang="pt">Tróia volta às telas numa das maiores produções de 2004. Os lendários Aquiles, Paris, Helena e o príncipe Hector viverão a maior aventura de suas vidas.</desc>
   </programme>
   <programme start="20261207014700 -0300" stop="20261207014800 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Performances Do Music - Performances Do Music - Porão Do Rock 2023 - Dead Fish - Você</title>
@@ -32060,6 +32092,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Vende-se Pântano - A Primeira Casa</title>
     <desc lang="pt">Josh se formou na faculdade, conseguiu seu primeiro emprego e agora procura sua primeira casa. Ele caça patos e pesca, e quer um lugar onde possa praticar seus hobbies.</desc>
   </programme>
+  <programme start="20261207022400 -0300" stop="20261207031400 -0300" channel="GNT HD">
+    <title lang="pt">Chef De Alto Nível. - Episódio 14</title>
+    <desc lang="pt">Fase Individual. Um episódio com emoção e surpresas. Os cozinheiros escolhem as proteínas sem saber o que estão pegando: só descobrem na hora de cozinhar! Uma pessoa é eliminada.</desc>
+  </programme>
   <programme start="20261207022400 -0300" stop="20261207042000 -0300" channel="HBO Family">
     <title lang="pt">Jack, O Caçador De Gigantes</title>
     <desc lang="pt">O camponês Jack e a princesa Isabelle cresceram ouvindo histórias sobre gigantes, seres sedentos por sangue que vivem entre o céu e a terra.</desc>
@@ -32203,10 +32239,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207023000 -0300" stop="20261207024000 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Alice &amp; Lewis - A Mudança da Rainha</title>
     <desc lang="pt">Alice acidentalmente polui o lago do País das Maravilhas, jogando um produto fedorento na água. Com o cheiro insuportável, a Rainha decide se mudar para a casa de Lewis.</desc>
-  </programme>
-  <programme start="20261207023000 -0300" stop="20261207032900 -0300" channel="GNT HD">
-    <title lang="pt">Chef De Alto Nível. - Episódio 14</title>
-    <desc lang="pt">Fase Individual. Um episódio com emoção e surpresas. Os cozinheiros escolhem as proteínas sem saber o que estão pegando: só descobrem na hora de cozinhar! Uma pessoa é eliminada.</desc>
   </programme>
   <programme start="20261207023000 -0300" stop="20261207031500 -0300" channel="MARKKET HD">
     <title lang="pt">Somos Curatas</title>
@@ -33030,6 +33062,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Performances Do Music - Performances Do Music - Mv Bill E Kmila Cdd E Hamilton De Holanda - Marginal Menestrel</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
   </programme>
+  <programme start="20261207031400 -0300" stop="20261207041100 -0300" channel="GNT HD">
+    <title lang="pt">Que Seja Doce - As Frutas do Brasil</title>
+    <desc lang="pt">Para representar as cores e sabores das diversas frutas do nosso país, os confeiteiros preparam deliciosas sobremesas com frutas típicas das suas regiões.</desc>
+  </programme>
   <programme start="20261207031400 -0300" stop="20261207031600 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Cortes Do Music - Cortes Do Music - Hip Hop Brasil Temporada 9 - Tio Fresh</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
@@ -33229,10 +33265,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207032800 -0300" stop="20261207041400 -0300" channel="TNT NOVELAS">
     <title lang="pt">Força de Mulher</title>
     <desc lang="pt">Sirin surpreende todos com sua visita a Bahar no hospital, e Piril teme perder seu esposo.</desc>
-  </programme>
-  <programme start="20261207032900 -0300" stop="20261207042500 -0300" channel="GNT HD">
-    <title lang="pt">Que Seja Doce - As Frutas do Brasil</title>
-    <desc lang="pt">Para representar as cores e sabores das diversas frutas do nosso país, os confeiteiros preparam deliciosas sobremesas com frutas típicas das suas regiões.</desc>
   </programme>
   <programme start="20261207032900 -0300" stop="20261207033900 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Music Drops - Music Drops - Carverna Discos</title>
@@ -34113,6 +34145,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Ruas Mundo Afora - Austrália - Cairns - Grande Barreira de Coral</title>
     <desc lang="pt">No primeiro episódio de Cairns, Rodrigo Ruas navega até a Grande Barreira de Coral, onde faz um passeio de barco com mergulho e ainda sobrevoa a região de helicóptero.</desc>
   </programme>
+  <programme start="20261207040900 -0300" stop="20261207055000 -0300" channel="TNT HD">
+    <title lang="pt">Golpe Duplo</title>
+    <desc lang="pt">Nicky, um trapaceiro profissional, é escolhido como vítima por uma iniciante na profissão, Jess. Ele se deixa levar pelo golpe para desmascará-la no momento certo.</desc>
+  </programme>
   <programme start="20261207040945 -0300" stop="20261207041251 -0300" channel="LMC+HD">
     <title lang="pt">Os Salmos</title>
     <desc lang="pt">Em meio ao ritmo acelerado da vida, Os Salmos convida você a uma pausa profunda para reconectar corpo, mente e espírito. Através de imagens inspiradoras  paisagens serenas, momentos de contemplação e beleza natural  somos ...</desc>
@@ -34172,6 +34208,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207041000 -0300" stop="20261207042000 -0300" channel="WOOHOO HD">
     <title lang="pt">X1 Improváveis</title>
     <desc lang="pt">Quem leva a melhor num embate entre Dollynho e Mario? Num X1 entre Pikachu e um vira lata caramelo quem ganha? O X1 Improváveis vai te responder, com conhecimento de causa, essas e outras perguntas.</desc>
+  </programme>
+  <programme start="20261207041100 -0300" stop="20261207045600 -0300" channel="GNT HD">
+    <title lang="pt">Dog House Brasil - Um Amigo Para Toda Hora</title>
+    <desc lang="pt">Letícia busca um cão para marcar o recomeço de sua vida. A família de Márcia, Jô e Rafael quer um pet festeiro. A jovem Thata sonha em encontrar um companheiro alegre e divertido.</desc>
   </programme>
   <programme start="20261207041200 -0300" stop="20261207060000 -0300" channel="HISTORY 2">
     <title lang="pt">A História do Mundo em 2 Horas</title>
@@ -34321,10 +34361,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">En Foco</title>
     <desc lang="pt">Reportagens aprofundadas sobre um tema específico feitas por nossos correspondentes em todo o mundo.</desc>
   </programme>
-  <programme start="20261207042500 -0300" stop="20261207051100 -0300" channel="GNT HD">
-    <title lang="pt">Dog House Brasil - Um Amigo Para Toda Hora</title>
-    <desc lang="pt">Letícia busca um cão para marcar o recomeço de sua vida. A família de Márcia, Jô e Rafael quer um pet festeiro. A jovem Thata sonha em encontrar um companheiro alegre e divertido.</desc>
-  </programme>
   <programme start="20261207042500 -0300" stop="20261207050100 -0300" channel="Globoplay Novelas">
     <title lang="pt">Final Feliz - Final Feliz</title>
     <desc lang="pt">Débora recebe alta do hospital. Ana Maria decide investir em Paulo. Maria Luiza dá uma notícia chocante para as filhas. Sinhá conta sua história para Olegário. Suzy é surpreendida.</desc>
@@ -34352,10 +34388,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207042600 -0300" stop="20261207051300 -0300" channel="ANIMAL PLANET HD">
     <title lang="pt">Patrulheiros da Natureza - Cascavel À Vista</title>
     <desc lang="pt">Em Jasper, Boone atende a uma ocorrência com uma cascavel venenosa. Guardas ambientais investigam a caça ilegal de gansos na região de Texas Panhandle. A equipe investiga um pescador que excedeu a cota permitida.</desc>
-  </programme>
-  <programme start="20261207042600 -0300" stop="20261207060000 -0300" channel="TNT HD">
-    <title lang="pt">Golpe Duplo</title>
-    <desc lang="pt">Nicky, um trapaceiro profissional, é escolhido como vítima por uma iniciante na profissão, Jess. Ele se deixa levar pelo golpe para desmascará-la no momento certo.</desc>
   </programme>
   <programme start="20261207042700 -0300" stop="20261207051100 -0300" channel="ID HD">
     <title lang="pt">Famílias Psicopatas - Quem Matou Cathy?</title>
@@ -34753,6 +34785,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Chrisley Knows Best - Uma Peça Na Manjedoura</title>
     <desc lang="pt">Todd e Julie dirigem a peça do presépio da comunidade enquanto tentam ensinar a Chloe e Grayson o verdadeiro significado do Natal.</desc>
   </programme>
+  <programme start="20261207045600 -0300" stop="20261207051200 -0300" channel="GNT HD">
+    <title lang="pt">Pode Entrar - Casa Da Thalita Carvalho</title>
+    <desc lang="pt">Thalita Carvalho abre as portas do seu apartamento no Rio de Janeiro para mostrar sua sala no estilo urban jungle, o quarto com objetos afetivos e o seu laboratório de "Faça Você Mesmo" no escritório.</desc>
+  </programme>
   <programme start="20261207045600 -0300" stop="20261207045700 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Performances Do Music - Performances Do Music - Porão Do Rock 2023 - Luisa E Os Alquimistas - Garota Ligeira</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
@@ -35126,10 +35162,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207051100 -0300" stop="20261207051800 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Vovó Tatá - Luz, Câmera e Ação</title>
     <desc lang="pt">Juca, Keka, Box, Vovó Tatá e os amigos do Brinca-Mundo fazem um vídeo surpresapara Jane e Pedro. As ideias crianças são ignoradas, até Vovó Tatá mostrar quecrianças têm voz e vez.</desc>
-  </programme>
-  <programme start="20261207051100 -0300" stop="20261207051200 -0300" channel="GNT HD">
-    <title lang="pt">Pode Entrar - Casa Da Thalita Carvalho</title>
-    <desc lang="pt">Thalita Carvalho abre as portas do seu apartamento no Rio de Janeiro para mostrar sua sala no estilo urban jungle, o quarto com objetos afetivos e o seu laboratório de "Faça Você Mesmo" no escritório.</desc>
   </programme>
   <programme start="20261207051100 -0300" stop="20261207053600 -0300" channel="ID HD">
     <title lang="pt">Sinais de um Psicopata - Sinais de Psicopatia</title>
@@ -35695,6 +35727,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Snowbound 2</title>
     <desc lang="pt">Snowbound reúne conteúdos curtos, diferentes e emocionantes, fornecidos pelas melhores marcas do sector.</desc>
   </programme>
+  <programme start="20261207055000 -0300" stop="20261207060000 -0300" channel="TNT HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
+  </programme>
   <programme start="20261207055100 -0300" stop="20261207060000 -0300" channel="CARTOONITO">
     <title lang="pt">Grizzy e os Lemmings - Pulseiras Mágicas</title>
     <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal.</desc>
@@ -36187,9 +36223,9 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">A Pequena Grande Família</title>
     <desc lang="pt">Os anões, Matt e Amy Roloff, podem ter apenas 1 metro e 20 de altura, mas estão decididos a transformar o mundo. Pais de quatro filhos de 6 a 14 anos, eles lutam emocional e financeiramente.</desc>
   </programme>
-  <programme start="20261207060000 -0300" stop="20261207064000 -0300" channel="TNT HD">
-    <title lang="pt">Queima de Arquivo</title>
-    <desc lang="pt">Agente Secreto "apaga" identidade de testemunhas que colaboram com o governo, para protegê-las de represálias. Em sua nova missão, ele deve proteger a executiva que vem colaborando com o FBI.</desc>
+  <programme start="20261207060000 -0300" stop="20261207063600 -0300" channel="TNT HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
   </programme>
   <programme start="20261207060000 -0300" stop="20261207064900 -0300" channel="TNT NOVELAS">
     <title lang="pt">Iludida</title>
@@ -36810,6 +36846,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Qualidade &amp; Vida</title>
     <desc lang="pt">Uma  aula de yoga para fazer em casa, técnicas de relaxamento e exercicios que proporcionarão novas posturas e bem-estar</desc>
   </programme>
+  <programme start="20261207063600 -0300" stop="20261207071300 -0300" channel="TNT HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
+  </programme>
   <programme start="20261207063700 -0300" stop="20261207065400 -0300" channel="CANÇÃO NOVA HD">
     <title lang="pt">A Bíblia no Meu Dia a Dia</title>
     <desc lang="pt">A proposta do programa é levar as pessoas ao contato com a Palavra de Deus de forma a estimulá-las a fazerem o seu estudo bíblico diariamente.</desc>
@@ -36845,10 +36885,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207064000 -0300" stop="20261207065000 -0300" channel="REDE VIDA">
     <title lang="pt">Encontro Com Cristo</title>
     <desc lang="pt">Um dos grandes pregadores e escritores da atualidade, o Padre Alberto Gambarini apresenta o "Encontro com  Cristo". O telespectador pode acompanhar a palavra do Padre Alberto Gambarini, acompanhando seu programa na REDEVIDA.</desc>
-  </programme>
-  <programme start="20261207064000 -0300" stop="20261207093000 -0300" channel="TNT HD">
-    <title lang="pt">Alexandre</title>
-    <desc lang="pt">A poderosa história de "Alexandre o Grande", que no quarto século antes de Cristo havia conquistado noventa por cento do "Mundo Conhecido" até então. Mesmo tendo enfrentado grandes exércitos ele nunca p...</desc>
   </programme>
   <programme start="20261207064000 -0300" stop="20261207072200 -0300" channel="TNT SERIES HD">
     <title lang="pt">Law &amp; Order SVU - Rockabye</title>
@@ -37575,6 +37611,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Little Angel - Vamos Explorar a Natureza com o Joãozinho</title>
     <desc lang="pt">O bebê Joãozinho e o Papai se certificam de preparar tudo de que precisam antes de se aventurarem.</desc>
   </programme>
+  <programme start="20261207071300 -0300" stop="20261207074700 -0300" channel="TNT HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
+  </programme>
   <programme start="20261207071400 -0300" stop="20261207072900 -0300" channel="TV BRASIL">
     <title lang="pt">Playpolis - A Primeira Brincadeira</title>
     <desc lang="pt">Teteu e sua mãe Juju exploram um mundo fantástico, unindo ludicidade e resolução de mistérios.</desc>
@@ -38113,6 +38153,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207074700 -0300" stop="20261207092100 -0300" channel="MEZZO HD">
     <title lang="pt">Czech Philharmonic, Yuja Wang, Semyon Bychkov - Smolka, Rachmaninov, Janácek</title>
     <desc lang="pt">"Filarmônica Checa, Semyon Bychkov (maestro)Coro da Filarmônica de Praga, Lukás Vasilek (mestre do coro)Evelina Dobraceva (soprano), Lucie Hilscherová (alto), Ales Briscein (tenor), Boris Prýgl (baixo).</desc>
+  </programme>
+  <programme start="20261207074700 -0300" stop="20261207104000 -0300" channel="TNT HD">
+    <title lang="pt">Alexandre</title>
+    <desc lang="pt">A poderosa história de "Alexandre o Grande", que no quarto século antes de Cristo havia conquistado noventa por cento do "Mundo Conhecido" até então. Mesmo tendo enfrentado grandes exércitos ele nunca p...</desc>
   </programme>
   <programme start="20261207075000 -0300" stop="20261207080000 -0300" channel="Canal Educacao">
     <title lang="pt">Aninha, A Infância de Cora Coralina</title>
@@ -40173,10 +40217,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Real Time - Ao Vivo</title>
     <desc lang="pt">A manhã de jornalismo de negócios mais completa do Brasil. O programa combina agilidade e rigor na apuração com quadros variados que abordam temas como medicina, esportes e comportamento.</desc>
   </programme>
-  <programme start="20261207093000 -0300" stop="20261207100000 -0300" channel="TNT HD">
-    <title lang="pt">Um Maluco no Pedaço - A Força do Amor</title>
-    <desc lang="pt">Enquanto  Will e  Lisa estão em um encontro, um cara começa a incomodá-los.  Lisa toma uma atitude e usa técnicas de autodefesa para se livrar dele.  Will fica envergonhado e faz aulas de Taekwondo.</desc>
-  </programme>
   <programme start="20261207093000 -0300" stop="20261207100000 -0300" channel="TRIP BRASIL CHANNEL">
     <title lang="pt">Adventurar</title>
     <desc lang="pt">Leva o espectador a explorar o mundo dos esportes de aventura, conectando-os com a natureza e histórias inspiradoras de superação.</desc>
@@ -40348,7 +40388,7 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">O Mundo Maravilhosamente Estranho de Gumball - A Desinscrita</title>
     <desc lang="pt">Quando Gumball e Darwin percebem que Sarah não é mais a fã número um deles, tentam recuperar sua atenção por todos os meios possíveis.</desc>
   </programme>
-  <programme start="20261207093900 -0300" stop="20261207103000 -0300" channel="GNT HD">
+  <programme start="20261207093900 -0300" stop="20261207103700 -0300" channel="GNT HD">
     <title lang="pt">Mais Cor, Por Favor! - Cantinho Ateliê</title>
     <desc lang="pt">Vania trabalha com papelaria personalizada em um cantinho bem apertado, debaixo da escada da sala.</desc>
   </programme>
@@ -40820,10 +40860,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">O Melhor Prato</title>
     <desc lang="pt">Receitas fáceis para o dia dia e dicas de como deixar sua comida de casa com gosto de comida de restaurante.</desc>
   </programme>
-  <programme start="20261207100000 -0300" stop="20261207103000 -0300" channel="TNT HD">
-    <title lang="pt">Um Maluco no Pedaço - Bobo, Eu!</title>
-    <desc lang="pt">Will, tentando impressionar Lisa, tira uma foto de Jay Leno e tenta vendê-la para um tablóide. Porém, o Will não sabe que o editor trabalha para uma revista de fofocas e acaba sendo processado pelo próprio Jay Leno.</desc>
-  </programme>
   <programme start="20261207100000 -0300" stop="20261207103000 -0300" channel="TRIP BRASIL CHANNEL">
     <title lang="pt">A Gente Mora No Mar</title>
     <desc lang="pt">Edu, Giovanna e Penélope formam uma família que vive de ensinar os segredos dos esportes de mar e vento em Jericoacoara.</desc>
@@ -41241,10 +41277,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Cocomelon - Pães docinhos</title>
     <desc lang="pt">Assar pãezinhos não pode ser muito difícil, né? Descubra enquanto você canta esta clássica música infantil!</desc>
   </programme>
-  <programme start="20261207103000 -0300" stop="20261207105900 -0300" channel="GNT HD">
-    <title lang="pt">Morar - Morar Em Belo Horizonte</title>
-    <desc lang="pt">Neste episódio, o Morar em Belo Horizonte visita casas e apartamentos da cidade fundada há menos de 200 anos.</desc>
-  </programme>
   <programme start="20261207103000 -0300" stop="20261207110000 -0300" channel="PRIME BOX BRAZIL">
     <title lang="pt">Trago a Pessoa Amada - Episódio 6</title>
     <desc lang="pt">Maurício agradece a Boião pela lealdade e o clima entre eles esquenta. Joelson invade a mansão de Alencar para tirar satisfação com Odete.</desc>
@@ -41276,10 +41308,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207103000 -0300" stop="20261207110000 -0300" channel="Sabor &amp; Arte">
     <title lang="pt">Experimente</title>
     <desc lang="pt">Cecilia Padilha é administradora com MBA pela Swiss Business School, e depois de 15 anos no mercado financeiro foi trabalhar em sua paixão, a gastronomia! Participou da primeira edição do reality show MasterChef Brasi.</desc>
-  </programme>
-  <programme start="20261207103000 -0300" stop="20261207110000 -0300" channel="TNT HD">
-    <title lang="pt">Um Maluco no Pedaço - Pulando a Cerca</title>
-    <desc lang="pt">O Will percebe que está apaixonado pela Lisa quando ele sai com outra mulher. Susan Powter se torna a treinadora particular da família Banks.</desc>
   </programme>
   <programme start="20261207103000 -0300" stop="20261207110000 -0300" channel="TRIP BRASIL CHANNEL">
     <title lang="pt">Adventurar</title>
@@ -41420,6 +41448,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Cocomelon - Maria tinha um cordeirinho</title>
     <desc lang="pt">Cante esta rima clássica sobre Maria e seu cordeiro favorito.</desc>
   </programme>
+  <programme start="20261207103700 -0300" stop="20261207110700 -0300" channel="GNT HD">
+    <title lang="pt">Morar - Morar Em Belo Horizonte</title>
+    <desc lang="pt">Neste episódio, o Morar em Belo Horizonte visita casas e apartamentos da cidade fundada há menos de 200 anos.</desc>
+  </programme>
   <programme start="20261207103800 -0300" stop="20261207110300 -0300" channel="WARNER CHANNEL">
     <title lang="pt">2 Broke Girls - And the Ten Inches</title>
     <desc lang="pt">Quando Max e Caroline precisam de mais espaço para seu balcão de sobremesas reformado, eles estão dispostos a fazer qualquer coisa para convencer Angie, a dona impetuosa da pizzaria ao lado, a alugar seu escritório para eles.</desc>
@@ -41459,6 +41491,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207104000 -0300" stop="20261207104600 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Leo, O Guarda Da Floresta - Virando Caranguejos</title>
     <desc lang="pt">A exploração de Zari em um manguezal leva à descoberta de Caranguejo Ferradura de Mangue virados de cabeça para baixo. Depois, os Guardas encontram vários outros também virados.</desc>
+  </programme>
+  <programme start="20261207104000 -0300" stop="20261207110500 -0300" channel="TNT HD">
+    <title lang="pt">Um Maluco no Pedaço - A Força do Amor</title>
+    <desc lang="pt">Enquanto  Will e  Lisa estão em um encontro, um cara começa a incomodá-los.  Lisa toma uma atitude e usa técnicas de autodefesa para se livrar dele.  Will fica envergonhado e faz aulas de Taekwondo.</desc>
   </programme>
   <programme start="20261207104000 -0300" stop="20261207104500 -0300" channel="TV RA TIM BUM">
     <title lang="pt">Cocoricó na Cidade - Os Antepassados</title>
@@ -41684,10 +41720,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Tiempo Mundo</title>
     <desc lang="pt">Acompanhe a previsão do tempo pelo mundo.</desc>
   </programme>
-  <programme start="20261207105900 -0300" stop="20261207113200 -0300" channel="GNT HD">
-    <title lang="pt">Superbonita - Aumenta o Volume</title>
-    <desc lang="pt">Toda mulher está no mundo para ser grande e fazer a diferença. Então, ocupe o seu espaço, alargue o seu universo, aumente o seu volume! É tempo de tirar a exuberância da gaveta e colocar ela na roda.</desc>
-  </programme>
   <programme start="20261207105900 -0300" stop="20261207111200 -0300" channel="TV BRASIL">
     <title lang="pt">Ninhos em Movimento</title>
     <desc lang="pt">Histórias de crianças migrantes que vivem em diferentes regiões do Brasil. Por meio de brincadeiras, elas mostram sua cultura, suas comidas favoritas e revelam o que é mais legal em ser criança.</desc>
@@ -41864,10 +41896,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Dose Dupla</title>
     <desc lang="pt">Cada episódio trará reflexões bem-humoradas, informação e quadros interativos. Além das entrevistas, haverá monólogos de abertura, nos quais o apresentador comenta episódios curiosos da gastronomia mund...</desc>
   </programme>
-  <programme start="20261207110000 -0300" stop="20261207113000 -0300" channel="TNT HD">
-    <title lang="pt">Um Maluco no Pedaço - Mesmo Jogo, Próxima Temporada</title>
-    <desc lang="pt">Will vai conhecer o pai da Lisa e quer dar uma boa primeira impressão.</desc>
-  </programme>
   <programme start="20261207110000 -0300" stop="20261207120000 -0300" channel="TRACE BRASIL HD">
     <title lang="pt">Focus</title>
     <desc lang="pt">Focus é o programa que você não quer perder! De musicas de amor à musicas da badala. Trace brazuca dedica 60 minutos para os maiores sucessos do seu artista favorito.</desc>
@@ -41970,6 +41998,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Chaves</title>
     <desc lang="pt">Para fugir de Dona Florinda, Seu Madruga resolve se esconder na escolinha do Professor Girafales, dizendo que está com muita vontade de voltar a estudar.</desc>
   </programme>
+  <programme start="20261207110500 -0300" stop="20261207113000 -0300" channel="TNT HD">
+    <title lang="pt">Um Maluco no Pedaço - Bobo, Eu!</title>
+    <desc lang="pt">Will, tentando impressionar Lisa, tira uma foto de Jay Leno e tenta vendê-la para um tablóide. Porém, o Will não sabe que o editor trabalha para uma revista de fofocas e acaba sendo processado pelo próprio Jay Leno.</desc>
+  </programme>
   <programme start="20261207110500 -0300" stop="20261207120000 -0300" channel="TRAVEL BOX">
     <title lang="pt">Travel.doc - Uma Jornada da Nascente à Foz Do Rio Tiete</title>
     <desc lang="pt">Uma Jornada da Nascente à Foz do Rio Tietê é um longa-metragem documental, cujas gravações atravessam todo estado de São Paulo, acompanhando o percurso de um dos mais importantes rios do mundo, o Rio Tietê.</desc>
@@ -41989,6 +42021,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207110700 -0300" stop="20261207112000 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Vamos Brincar - Uma Coisa Especial</title>
     <desc lang="pt">A Turma mostra seus bens mais especiais! E Mônica fica chateada: já mostrou o Sansão e não tem nada de novo. O que ela não imagina é que seus bens mais preciosos são seus amigos.</desc>
+  </programme>
+  <programme start="20261207110700 -0300" stop="20261207113800 -0300" channel="GNT HD">
+    <title lang="pt">Superbonita - Aumenta o Volume</title>
+    <desc lang="pt">Toda mulher está no mundo para ser grande e fazer a diferença. Então, ocupe o seu espaço, alargue o seu universo, aumente o seu volume! É tempo de tirar a exuberância da gaveta e colocar ela na roda.</desc>
   </programme>
   <programme start="20261207110800 -0300" stop="20261207111700 -0300" channel="CARTOONITO">
     <title lang="pt">Lucas A Aranha - A Vista Do Tanque</title>
@@ -42358,9 +42394,9 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Dose Dupla</title>
     <desc lang="pt">Cada episódio trará reflexões bem-humoradas, informação e quadros interativos. Além das entrevistas, haverá monólogos de abertura, nos quais o apresentador comenta episódios curiosos da gastronomia mund...</desc>
   </programme>
-  <programme start="20261207113000 -0300" stop="20261207115600 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Apostar</title>
-    <desc lang="pt">Chris torna-se o analista de apostas favorito de Bed-Stuy depois que Doc descobre que ele tem um talento natural para prever o resultado de um jogo.</desc>
+  <programme start="20261207113000 -0300" stop="20261207115500 -0300" channel="TNT HD">
+    <title lang="pt">Um Maluco no Pedaço - Pulando a Cerca</title>
+    <desc lang="pt">O Will percebe que está apaixonado pela Lisa quando ele sai com outra mulher. Susan Powter se torna a treinadora particular da família Banks.</desc>
   </programme>
   <programme start="20261207113000 -0300" stop="20261207120000 -0300" channel="TRIP BRASIL CHANNEL">
     <title lang="pt">Anda Comigo Que Você Brilha - Maceió/AL - Centro Histórico e Praias do Centro</title>
@@ -42445,10 +42481,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Patati Patatá - Carrossel</title>
     <desc lang="pt">Patati estava tranquilamente comendo sua gostosa pipoca, quando de repente encontra uma galinha, na verdade uma bela galinha dançante. Mas patatá acaba não vendo e a galinha se diverte.</desc>
   </programme>
-  <programme start="20261207113200 -0300" stop="20261207123000 -0300" channel="GNT HD">
-    <title lang="pt">Chef De Alto Nível. - Episódio 14</title>
-    <desc lang="pt">Fase Individual. Um episódio com emoção e surpresas. Os cozinheiros escolhem as proteínas sem saber o que estão pegando: só descobrem na hora de cozinhar! Uma pessoa é eliminada.</desc>
-  </programme>
   <programme start="20261207113200 -0300" stop="20261207115900 -0300" channel="MULTISHOW HD">
     <title lang="pt">Chapolin</title>
     <desc lang="pt">Florinda não quer que tirem fotos de sua cachorrinha Condessa. Para isso, ela pede que o Chapolin seja seu guarda-costas. O Dr. Chapatin acaba trocando as radiografias de um paciente.</desc>
@@ -42504,6 +42536,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207113800 -0300" stop="20261207114400 -0300" channel="CARTOONITO">
     <title lang="pt">Cuquín - Arte no Parque</title>
     <desc lang="pt">Clementina está com fome e quer uma brilhante maçã vermelha, mas não é hora de lanche! Ela é imagina a maçã em um pódio, em uma galeria de arte. Mas quando ela e seus amigos tentam pegá-la, o segur...</desc>
+  </programme>
+  <programme start="20261207113800 -0300" stop="20261207123000 -0300" channel="GNT HD">
+    <title lang="pt">Chef De Alto Nível. - Episódio 14</title>
+    <desc lang="pt">Fase Individual. Um episódio com emoção e surpresas. Os cozinheiros escolhem as proteínas sem saber o que estão pegando: só descobrem na hora de cozinhar! Uma pessoa é eliminada.</desc>
   </programme>
   <programme start="20261207113900 -0300" stop="20261207114035 -0300" channel="DumDum">
     <title lang="pt">Patati Patatá - Alecrim</title>
@@ -42753,6 +42789,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">C.S.I - Assume Nothing</title>
     <desc lang="pt">Quando a equipe do CSI é chamada até o hotel Sphere para investigar um duplo homicídio, eles procuram alguma pista nas fitas de segurança para tentar encontrar o responsável pelas mortes.</desc>
   </programme>
+  <programme start="20261207115500 -0300" stop="20261207121800 -0300" channel="TNT HD">
+    <title lang="pt">Um Maluco no Pedaço - Mesmo Jogo, Próxima Temporada</title>
+    <desc lang="pt">Will vai conhecer o pai da Lisa e quer dar uma boa primeira impressão.</desc>
+  </programme>
   <programme start="20261207115500 -0300" stop="20261207120000 -0300" channel="TV APARECIDA HD">
     <title lang="pt">Mensagem de Fé</title>
     <desc lang="pt">Dom Orlando Brandes, Arcebispo de Aparecida, faz um momento de reflexão da Palavra de Deus junto da imagem de Nossa Senhora Aparecida.</desc>
@@ -42764,10 +42804,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207115600 -0300" stop="20261207120000 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Little Angel - Joãozinho Aproveita um Dia na Praia com Cuidado</title>
     <desc lang="pt">Joãozinho quase esquece de passar filtro solar e pôr as boias, até que o salva-vidas o ajuda.</desc>
-  </programme>
-  <programme start="20261207115600 -0300" stop="20261207122200 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Piadas Sujas</title>
-    <desc lang="pt">Chris testa algumas piadas sujas com seus colegas e descobre que fazer as pessoas rirem é a chave de popularidade, mas seu professor tem uma opinião diferente da situação.</desc>
   </programme>
   <programme start="20261207115600 -0300" stop="20261207120900 -0300" channel="TV BRASIL">
     <title lang="pt">Iuri &amp; Udi</title>
@@ -43350,6 +43386,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Diabólicos - A Face Oculta do Amor - Lobo em Pele de Cordeiro</title>
     <desc lang="pt">Depois de perder o marido num trágico acidente, Cindy McKay é presa e alega que precisou infringir a lei para pagar suas dívidas. Mas a polícia descobre que ela cometeu uma série de crimes, incluindo fraudes e assassinato.</desc>
   </programme>
+  <programme start="20261207121800 -0300" stop="20261207123900 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Apostar</title>
+    <desc lang="pt">Chris torna-se o analista de apostas favorito de Bed-Stuy depois que Doc descobre que ele tem um talento natural para prever o resultado de um jogo.</desc>
+  </programme>
   <programme start="20261207121837 -0300" stop="20261207123001 -0300" channel="LMC+HD">
     <title lang="pt">Foco</title>
     <desc lang="pt">Nem mesmo o sistema de canais de Amsterdã confundiu o Chef Massimo, que encontrou seu caminho até o renomado Chef Onno Kokmeijer, que é um chef multi-estrelas Michelin. Os bifes estão no auge enquanto Massimo explora as muitas del</desc>
@@ -43377,10 +43417,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207122000 -0300" stop="20261207131000 -0300" channel="USA HD">
     <title lang="pt">The Rookie - O Juramento</title>
     <desc lang="pt">Quando uma criança é encontrada em uma cena de crime, John e Bailey devem decidir o que fazer com ela. Enquanto isso, Tim desaparece deixando Lucy sem notícias.</desc>
-  </programme>
-  <programme start="20261207122200 -0300" stop="20261207124800 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Matemática</title>
-    <desc lang="pt">Com a turma inteira de Chris contando com seus conhecimentos sobre álgebra para uma olimpíada da matemática, Rochelle assume a responsabilidade de ser a tutora de Chris.</desc>
   </programme>
   <programme start="20261207122300 -0300" stop="20261207125000 -0300" channel="Modo Viagem">
     <title lang="pt">Brasil Visto De Cima - Interior Do RS</title>
@@ -43629,6 +43665,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">D.P.A. - Detetives Do Prédio Azul - Quem Pegou Minha Prancha?</title>
     <desc lang="pt">Roque perde sua prancha antes do campeonato e os Detetives descobrem o ladrão. Madame Persília tenta ganhar as eleições e Theobaldo falha em fechar o portal mágico.</desc>
   </programme>
+  <programme start="20261207123900 -0300" stop="20261207130200 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Piadas Sujas</title>
+    <desc lang="pt">Chris testa algumas piadas sujas com seus colegas e descobre que fazer as pessoas rirem é a chave de popularidade, mas seu professor tem uma opinião diferente da situação.</desc>
+  </programme>
   <programme start="20261207124000 -0300" stop="20261207125000 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Alice &amp; Lewis - País das Maravilhas de Ponta-Cabeça</title>
     <desc lang="pt">A Rainha manda capturar Inverso para que seus potes vazios de geleia fiquem cheios e seus bolinhos fiquem grandes. Mas ela usa as cartas erradas!</desc>
@@ -43752,10 +43792,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207124800 -0300" stop="20261207131000 -0300" channel="HGTV HD">
     <title lang="pt">Reforma Relâmpago: Banheiros - Cafeteira e Mármore de Carrara</title>
     <desc lang="pt">Um banheiro antigo ganha uma charmosa cafeteira, bancadas de mármore de Carrara e um chuveiro de vapor.</desc>
-  </programme>
-  <programme start="20261207124800 -0300" stop="20261207131400 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia O Último Dia</title>
-    <desc lang="pt">Com o fim do ano escolar se aproximando, Chris decide se vingar de Caruso para fazê-lo pagar pela sua vida infernal nos últimos dois anos.</desc>
   </programme>
   <programme start="20261207124833 -0300" stop="20261207125110 -0300" channel="DumDum">
     <title lang="pt">Malu Na Cidade Das Emoções - Música da Euforia</title>
@@ -44203,6 +44239,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Diabólicos - A Face Oculta do Amor - Terror na Noite</title>
     <desc lang="pt">Uma família sai para dar um passeio noturno em La Mirada, Califórnia, mas enfrenta um pesadelo mortal. A investigação acaba num beco sem saída - e a verdade levará anos para vir à tona.</desc>
   </programme>
+  <programme start="20261207130200 -0300" stop="20261207132500 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia Matemática</title>
+    <desc lang="pt">Com a turma inteira de Chris contando com seus conhecimentos sobre álgebra para uma olimpíada da matemática, Rochelle assume a responsabilidade de ser a tutora de Chris.</desc>
+  </programme>
   <programme start="20261207130300 -0300" stop="20261207130846 -0300" channel="DumDum">
     <title lang="pt">O Incrível Mundo da Imaginação - Videoclipe "o Portal Do Sol"</title>
     <desc lang="pt">A pequena mila viaja até o mundo da imaginação para visitar uma casa na montanha.</desc>
@@ -44294,10 +44334,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207131400 -0300" stop="20261207141400 -0300" channel="Globoplay Novelas">
     <title lang="pt">Belíssima - Belíssima</title>
     <desc lang="pt">Taís pega o CD com as fotos de Suzi e denuncia Rogério. Murat pega Pascoal fugindo pela janela de Safira e acusa-o de ladrão. André arruma as malas de Érica e manda ela embora.</desc>
-  </programme>
-  <programme start="20261207131400 -0300" stop="20261207134000 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia O Presidente Da Turma</title>
-    <desc lang="pt">Com a esperança de ter uma vida melhor na Escola Corleone, Chris decide concorrer ao cargo de Presidente da Turma e pede que Greg seja seu vice.</desc>
   </programme>
   <programme start="20261207131500 -0300" stop="20261207151000 -0300" channel="AMC HD">
     <title lang="pt">Rocky Balboa</title>
@@ -44453,6 +44489,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207132500 -0300" stop="20261207140900 -0300" channel="TLC HD">
     <title lang="pt">Uma Mulher de Peso - Mais Seguros Em Casa</title>
     <desc lang="pt">Isolada em casa devido à pandemia de covid-19, Whitney luta com seus sentimentos em relação a Chase. Será que este casal em quarentena chegará a um acordo sobre sua situação ou a pandemia vai distanciá-los a...</desc>
+  </programme>
+  <programme start="20261207132500 -0300" stop="20261207134700 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia O Último Dia</title>
+    <desc lang="pt">Com o fim do ano escolar se aproximando, Chris decide se vingar de Caruso para fazê-lo pagar pela sua vida infernal nos últimos dois anos.</desc>
   </programme>
   <programme start="20261207132500 -0300" stop="20261207144500 -0300" channel="TV ASA BRANCA">
     <title lang="pt">Jornal Hoje</title>
@@ -44785,10 +44825,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Mya Go - Voando</title>
     <desc lang="pt">Com o aeroporto fechado, a Família Go convida Eddie para almoçar. Mya Go sabe como animá-lo. Ela só precisa é de alguns passageiros, tripulação, cabine e, claro, um bom piloto.</desc>
   </programme>
-  <programme start="20261207134000 -0300" stop="20261207154200 -0300" channel="TNT HD">
-    <title lang="pt">Miss Simpatia</title>
-    <desc lang="pt">Agente do FBI, sem nenhuma delicadeza e feminilidade, terá de passar pelo mico de participar de um concurso de beleza para prender um criminoso.</desc>
-  </programme>
   <programme start="20261207134000 -0300" stop="20261207134500 -0300" channel="TV JANGADEIRO">
     <title lang="pt">Loteria dos Sonhos</title>
     <desc lang="pt">Loteria.</desc>
@@ -44944,6 +44980,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207134700 -0300" stop="20261207141800 -0300" channel="Modo Viagem">
     <title lang="pt">Mundo Visto De Cima - Estados Unidos - Montana</title>
     <desc lang="pt">Mundo Visto de Cima nos oferece um ponto de vista diferente do nosso planeta. Em cada episódio, um lugar diferente, cada um com uma história para contar e uma bela paisagem para ser apreciada.</desc>
+  </programme>
+  <programme start="20261207134700 -0300" stop="20261207141200 -0300" channel="TNT HD">
+    <title lang="pt">Todo Mundo Odeia O Chris - Todo Mundo Odeia O Presidente Da Turma</title>
+    <desc lang="pt">Com a esperança de ter uma vida melhor na Escola Corleone, Chris decide concorrer ao cargo de Presidente da Turma e pede que Greg seja seu vice.</desc>
   </programme>
   <programme start="20261207134802 -0300" stop="20261207135034 -0300" channel="LMC+HD">
     <title lang="pt">Aventuras Na História</title>
@@ -45465,6 +45505,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207141200 -0300" stop="20261207160500 -0300" channel="SPACE HD">
     <title lang="pt">Ameaça Subterrânea</title>
     <desc lang="pt">A morte de um colega leva o agente ambiental Jack a uma pequena cidade do Kentucky. Disfarçado, Jack logo descobre que toneladas de lixo tóxico estão sendo despejadas em minas de carvão abandonadas da região pondo todos em...</desc>
+  </programme>
+  <programme start="20261207141200 -0300" stop="20261207160900 -0300" channel="TNT HD">
+    <title lang="pt">Miss Simpatia</title>
+    <desc lang="pt">Agente do FBI, sem nenhuma delicadeza e feminilidade, terá de passar pelo mico de participar de um concurso de beleza para prender um criminoso.</desc>
   </programme>
   <programme start="20261207141252 -0300" stop="20261207141447 -0300" channel="LMC+HD">
     <title lang="pt">Recreio - As Melhores Piadas</title>
@@ -47202,10 +47246,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Peppa Pig - Competição de Animais de Estimação/ Teia de Aranha/ A Noite Barulhenta/ O Poço dos Desejos/ O Show de Natal do Senhor Batata</title>
     <desc lang="pt">Todo mundo leva seus bichinhos para uma competição de animais de estimação na escola. /Mamãe Porquinho encontra uma aranha na casa e pede para Papai Porquinho se livrar dela...</desc>
   </programme>
-  <programme start="20261207154200 -0300" stop="20261207175000 -0300" channel="TNT HD">
-    <title lang="pt">Miss Simpatia 2: Armada e Poderosa</title>
-    <desc lang="pt">Após impedir uma ameaça terrorista em um concurso de miss, Gracie Hart se torna uma celebridade. Agora, Gracie terá que ir a Las Vegas para participar do maior concurso do país e  resolver um caso de sequestro.</desc>
-  </programme>
   <programme start="20261207154400 -0300" stop="20261207161300 -0300" channel="Modo Viagem">
     <title lang="pt">Destino Certo - Feiras E Mercados</title>
     <desc lang="pt">O Destino Certo andou pelas feiras e mercados que melhor representam o seu país,  simbolizando a cultura através do artesanato, culinária, música e outras tantas peculiaridades.</desc>
@@ -47642,6 +47682,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207160800 -0300" stop="20261207161700 -0300" channel="CARTOONITO">
     <title lang="pt">Lu E Seus Amigos - Te Peguei!</title>
     <desc lang="pt">Declan deixa Lu e Barnaby chateados quando não brinca seguindo as regras.</desc>
+  </programme>
+  <programme start="20261207160900 -0300" stop="20261207180500 -0300" channel="TNT HD">
+    <title lang="pt">Miss Simpatia 2: Armada e Poderosa</title>
+    <desc lang="pt">Após impedir uma ameaça terrorista em um concurso de miss, Gracie Hart se torna uma celebridade. Agora, Gracie terá que ir a Las Vegas para participar do maior concurso do país e  resolver um caso de sequestro.</desc>
   </programme>
   <programme start="20261207161000 -0300" stop="20261207170000 -0300" channel="A&amp;E">
     <title lang="pt">As Primeiras 48 Horas: Minutos Críticos - Sem Testemunhas</title>
@@ -49261,10 +49305,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Preso com o Papai Noel</title>
     <desc lang="pt">A chance de Avery Quinn de ser âncora do noticiário entra em conflito quando um intruso vestido de Papai Noel, Chris, insiste que é filho do bom velhinho em sua primeira missão de Natal.</desc>
   </programme>
-  <programme start="20261207175000 -0300" stop="20261207192800 -0300" channel="TNT HD">
-    <title lang="pt">Cada um tem a Gêmea que Merece</title>
-    <desc lang="pt">Jack, um publicitário de sucesso com uma linda família enlouquece com a visita de sua irmã gêmea, Jill, no dia de Ação de Graças. As coisas saem ainda mais de controle quando Jill decide ficar mais tempo.</desc>
-  </programme>
   <programme start="20261207175000 -0300" stop="20261207180000 -0300" channel="TV RA TIM BUM">
     <title lang="pt">Patrulha do Futuro - Trabalho Decente e Crescimento Econômico</title>
     <desc lang="pt">A série de animação conta histórias e aventuras dessa turminha de amigos conhecidos no bairro como Patrulha do Futuro.</desc>
@@ -49785,6 +49825,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207180500 -0300" stop="20261207190000 -0300" channel="REDE GOSPEL">
     <title lang="pt">Celebração da Família</title>
     <desc lang="pt">Receba o conforto e se alimente da palavra de Deus transmitida ao vivo do Renascer Hall sede Internacional, é Culto de Celebração da Família. Venha nessa jornada cristã ter comunhão com Jesus.</desc>
+  </programme>
+  <programme start="20261207180500 -0300" stop="20261207194200 -0300" channel="TNT HD">
+    <title lang="pt">Cada um tem a Gêmea que Merece</title>
+    <desc lang="pt">Jack, um publicitário de sucesso com uma linda família enlouquece com a visita de sua irmã gêmea, Jill, no dia de Ação de Graças. As coisas saem ainda mais de controle quando Jill decide ficar mais tempo.</desc>
   </programme>
   <programme start="20261207180600 -0300" stop="20261207200900 -0300" channel="CINEMAX HD">
     <title lang="pt">Harry Potter e as Relíquias da Morte: Parte 2</title>
@@ -51075,49 +51119,33 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Tina Curiosa - Como Nascem As Estrelas?</title>
     <desc lang="pt">Professor Caco Vai Explicar Para Tina Porque Piscamos.</desc>
   </programme>
-  <programme start="20261207192400 -0300" stop="20261207193600 -0300" channel="DISCOVERY KIDS HD">
-    <title lang="pt">O Show da Luna! - Quatro Estações</title>
-    <desc lang="pt">Luna, Júpiter e Cláudio começam a se perguntar por que não há quatro estações em Antares e por que há quatro estações no planeta Terra.</desc>
+  <programme start="20261207192400 -0300" stop="20261211000000 -0300" channel="DISCOVERY KIDS HD">
+    <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261207192500 -0300" stop="20261207212000 -0300" channel="EUROCHANNEL HD">
-    <title lang="pt">Amor no Paraíso</title>
-    <desc lang="pt">Convidada pelo filho para uma viagem ao Caribe, uma mãe solteira fica surpresa ao ver que, na verdade, era um retiro para encontros, onde novas conexões surgem e o amor a pega de surpresa.</desc>
+  <programme start="20261207192500 -0300" stop="20261211000000 -0300" channel="EUROCHANNEL HD">
+    <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261207192500 -0300" stop="20261207210000 -0300" channel="STUDIO UNIVERSAL HD">
-    <title lang="pt">Natal Entre Amigas</title>
-    <desc lang="pt">De volta à cidade para as festas de fim de ano, as melhores amigas Naomi e Liz reencontram Chris Silver, sua antiga paixão do ensino médio, dando início a um complicado triângulo amoroso que as faz</desc>
+  <programme start="20261207192500 -0300" stop="20261211000000 -0300" channel="STUDIO UNIVERSAL HD">
+    <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261207192500 -0300" stop="20261207202000 -0300" channel="TV5 - AC">
     <title lang="pt">Show da Fé</title>
     <desc lang="pt">Programa religioso comandado pelo Missionário R.R. Soares.</desc>
   </programme>
-  <programme start="20261207192500 -0300" stop="20261207201000 -0300" channel="UNIVERSAL PREMIERE HD">
-    <title lang="pt">Señorita 89 - Luisa</title>
-    <desc lang="pt">A viúva de Valenzuela aparece na televisão para pedir ajuda. A Encantada recebe uma banda mexicana que escolhe cinco garotas para seu videoclipe. Em uma festa com eles, Jocelyn foge para procurar sua irmã e Mirko a persegue.</desc>
+  <programme start="20261207192500 -0300" stop="20261211000000 -0300" channel="UNIVERSAL PREMIERE HD">
+    <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261207192532 -0300" stop="20261207192819 -0300" channel="DumDum">
-    <title lang="pt">Tina Curiosa - Por Que Bocejamos Quando Estamos Com Sono?</title>
-    <desc lang="pt">Professor Caco Vai Explicar Para Tina Porque Piscamos.</desc>
+  <programme start="20261207192532 -0300" stop="20261211000000 -0300" channel="DumDum">
+    <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261207192600 -0300" stop="20261207193800 -0300" channel="CARTOON HD">
-    <title lang="pt">Clarêncio, o Otimista - Cabelêncio</title>
-    <desc lang="pt">Clarêncio vai ajudar sua mãe no salão de cabeleireiro. Mas, quando uma cliente mal-educada é arrogante com Mary e o resto da equipe, Clarêncio a presenteia com um corte de cabelo inesquecível.</desc>
+  <programme start="20261207192600 -0300" stop="20261211000000 -0300" channel="CARTOON HD">
+    <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261207192600 -0300" stop="20261207193300 -0300" channel="GLOOB HD">
-    <title lang="pt">Vlog Da Berê - Efeito Roxo</title>
-    <desc lang="pt">Mila chega até a farmácia Filomilus com um sintoma bem estranho: quando espirra, os objetos ao seu redor ficam roxos.</desc>
+  <programme start="20261207192600 -0300" stop="20261211000000 -0300" channel="GLOOB HD">
+    <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261207192800 -0300" stop="20261207193800 -0300" channel="TNT HD">
-    <title lang="pt">Buzum - Você Por Aqui</title>
-    <desc lang="pt">Buzum é uma série de ficção inspirada nas incríveis histórias (sur)reais que ocorrem constantemente nos surpreendentes transportes públicos das metrópoles brasileiras.</desc>
-  </programme>
-  <programme start="20261207192819 -0300" stop="20261207193052 -0300" channel="DumDum">
-    <title lang="pt">Tina Curiosa - Porque Temos Meleca?</title>
-    <desc lang="pt">Professor Caco Vai Explicar Para Tina Porque Piscamos.</desc>
-  </programme>
-  <programme start="20261207192900 -0300" stop="20261207194100 -0300" channel="CARTOONITO">
-    <title lang="pt">Perninha em Obras - O Supermercado da Senhorita Prissy</title>
-    <desc lang="pt">Miss Prissy contrata a turma de Perninha em Obras para construir uma mercearia para Looneyburg.</desc>
+  <programme start="20261207192900 -0300" stop="20261211000000 -0300" channel="CARTOONITO">
+    <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261207193000 -0300" stop="20261211000000 -0300" channel="A&amp;E">
     <title lang="pt">Programação indisponível</title>
@@ -51283,31 +51311,16 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207193000 -0300" stop="20261207195000 -0300" channel="canal-saude">
     <title lang="pt">Boletim CiÃªncia : Estudo Destaca Alternativa nÃ£o Hormonal para Sintomas da Menopausa</title>
   </programme>
-  <programme start="20261207193052 -0300" stop="20261211000000 -0300" channel="DumDum">
-    <title lang="pt">Programação indisponível</title>
-  </programme>
   <programme start="20261207193100 -0300" stop="20261211000000 -0300" channel="Globoplay Novelas">
     <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261207193300 -0300" stop="20261211000000 -0300" channel="GLOOB HD">
-    <title lang="pt">Programação indisponível</title>
-  </programme>
   <programme start="20261207193300 -0300" stop="20261211000000 -0300" channel="OFF HD">
-    <title lang="pt">Programação indisponível</title>
-  </programme>
-  <programme start="20261207193600 -0300" stop="20261211000000 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261207193600 -0300" stop="20261211000000 -0300" channel="DISCOVERY WORLD HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261207193600 -0300" stop="20261211000000 -0300" channel="SPACE HD">
-    <title lang="pt">Programação indisponível</title>
-  </programme>
-  <programme start="20261207193800 -0300" stop="20261211000000 -0300" channel="CARTOON HD">
-    <title lang="pt">Programação indisponível</title>
-  </programme>
-  <programme start="20261207193800 -0300" stop="20261211000000 -0300" channel="TNT HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261207193900 -0300" stop="20261211000000 -0300" channel="Adult Swim HD">
@@ -51397,10 +51410,10 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Por Você</title>
     <desc lang="pt">Bela deduz que foi Vanessa quem trouxe Aroldo de volta. Aroldo minimiza o diagnóstico de Samuca. Bela e Lia acolhem Samuca, que acredita não ser amado pelo pai.</desc>
   </programme>
-  <programme start="20261207194100 -0300" stop="20261211000000 -0300" channel="CARTOONITO">
+  <programme start="20261207194100 -0300" stop="20261211000000 -0300" channel="ID HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261207194100 -0300" stop="20261211000000 -0300" channel="ID HD">
+  <programme start="20261207194200 -0300" stop="20261211000000 -0300" channel="TNT HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261207194400 -0300" stop="20261211000000 -0300" channel="GNT HD">
@@ -51699,9 +51712,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207201000 -0300" stop="20261211000000 -0300" channel="TELECINE PIPOCA">
     <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261207201000 -0300" stop="20261211000000 -0300" channel="UNIVERSAL PREMIERE HD">
-    <title lang="pt">Programação indisponível</title>
-  </programme>
   <programme start="20261207201200 -0300" stop="20261211000000 -0300" channel="WARNER CHANNEL">
     <title lang="pt">Programação indisponível</title>
   </programme>
@@ -51996,9 +52006,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
     <title lang="pt">Iludida</title>
     <desc lang="pt">A trama acompanha a médica Asya, que tem sua vida perfeita virada de cabeça para baixo após descobrir a traição do marido, Volkan.</desc>
   </programme>
-  <programme start="20261207210000 -0300" stop="20261211000000 -0300" channel="STUDIO UNIVERSAL HD">
-    <title lang="pt">Programação indisponível</title>
-  </programme>
   <programme start="20261207210000 -0300" stop="20261211000000 -0300" channel="SportyNet + 1">
     <title lang="pt">Programação indisponível</title>
   </programme>
@@ -52043,9 +52050,6 @@ Nesta edição do programa Os Altmans, Breno e Tom Altman analisam as consequên
   <programme start="20261207212000 -0300" stop="20261207230000 -0300" channel="BAND Amazonas">
     <title lang="pt">Planeta Selvagem</title>
     <desc lang="pt">Uma experiência nas mais perigosas e selvagens paisagens do nosso planeta.</desc>
-  </programme>
-  <programme start="20261207212000 -0300" stop="20261211000000 -0300" channel="EUROCHANNEL HD">
-    <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261207212500 -0300" stop="20261207222000 -0300" channel="BAND Alagoas">
     <title lang="pt">Show da Fé</title>
