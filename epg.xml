@@ -50729,9 +50729,8 @@ que a sociedade impõe aos corpos que envelhecem.</desc>
   <programme start="20261228193000 -0300" stop="20270101000000 -0300" channel="DW-TV">
     <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261228193000 -0300" stop="20261228200000 -0300" channel="ESPN 3">
-    <title lang="pt">Premier League Stories</title>
-    <desc lang="pt">Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês.</desc>
+  <programme start="20261228193000 -0300" stop="20270101000000 -0300" channel="ESPN 3">
+    <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261228193000 -0300" stop="20270101000000 -0300" channel="ESPN 4">
     <title lang="pt">Programação indisponível</title>
@@ -50853,8 +50852,9 @@ que a sociedade impõe aos corpos que envelhecem.</desc>
     <title lang="pt">RedeTV! News</title>
     <desc lang="pt">Apresentado por Amanda Klein e Augusto Xavier, o REDETV! NEWS traz as principais notícias do dia, com análises políticas e econômicas, além de reportagens especiais com repórteres de todo o Brasil e do mundo.</desc>
   </programme>
-  <programme start="20261228193000 -0300" stop="20270101000000 -0300" channel="WOOHOO HD">
-    <title lang="pt">Programação indisponível</title>
+  <programme start="20261228193000 -0300" stop="20261228194500 -0300" channel="WOOHOO HD">
+    <title lang="pt">Woohoo Music</title>
+    <desc lang="pt">Produções independentes, resultados excelentes, adeptos do "faça você mesmo" com acabamento de super produção, a cena alternativa brasileira tem lugar cativo no Woohoo Music.</desc>
   </programme>
   <programme start="20261228193000 -0300" stop="20261228195000 -0300" channel="canal-saude">
     <title lang="pt">Boletim CiÃªncia : Universidade da Maturidade (UMA) Une GeraÃ§Ãµes por Meio da EducaÃ§Ã£o</title>
@@ -51036,6 +51036,9 @@ que a sociedade impõe aos corpos que envelhecem.</desc>
   <programme start="20261228194500 -0300" stop="20270101000000 -0300" channel="UNIVERSAL REALITY">
     <title lang="pt">Programação indisponível</title>
   </programme>
+  <programme start="20261228194500 -0300" stop="20270101000000 -0300" channel="WOOHOO HD">
+    <title lang="pt">Programação indisponível</title>
+  </programme>
   <programme start="20261228194600 -0300" stop="20270101000000 -0300" channel="GNT HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
@@ -51186,9 +51189,6 @@ que a sociedade impõe aos corpos que envelhecem.</desc>
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261228200000 -0300" stop="20270101000000 -0300" channel="ESPN 2">
-    <title lang="pt">Programação indisponível</title>
-  </programme>
-  <programme start="20261228200000 -0300" stop="20270101000000 -0300" channel="ESPN 3">
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261228200000 -0300" stop="20270101000000 -0300" channel="ESPN 6">
