@@ -4057,6 +4057,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Music Drops - Paul Martins</title>
     <desc lang="pt">Entrevista com o locutor Paul Martins da Kiss FM.</desc>
   </programme>
+  <programme start="20270101012300 -0300" stop="20270101015600 -0300" channel="GLOBONEWS">
+    <title lang="pt">GloboNews Especial</title>
+    <desc lang="pt">O 1º episódio de Cenas Sertanejas mostra Goiânia como epicentro dessa cultura que une artistas aspirantes e os maiores players de uma indústria milionária.</desc>
+  </programme>
   <programme start="20270101012500 -0300" stop="20270101013000 -0300" channel="CANAL BRASIL HD">
     <title lang="pt">As Pragas: Fã ou hater - Fã ou hater</title>
     <desc lang="pt">As Pragas de Zé do Caixão.</desc>
@@ -4072,10 +4076,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101012500 -0300" stop="20270101042500 -0300" channel="GE TV HD">
     <title lang="pt">NFL: Dallas Cowboys x Los Angeles Rams</title>
     <desc lang="pt">Dallas Cowboys e Los Angeles Rams jogam pela 15ª rodada da fase Regular da NFL, no SoFi Stadium, em Inglewood, EUA.</desc>
-  </programme>
-  <programme start="20270101012500 -0300" stop="20270101020000 -0300" channel="GLOBONEWS">
-    <title lang="pt">GloboNews Especial</title>
-    <desc lang="pt">O 1º episódio de Cenas Sertanejas mostra Goiânia como epicentro dessa cultura que une artistas aspirantes e os maiores players de uma indústria milionária.</desc>
   </programme>
   <programme start="20270101012500 -0300" stop="20270101014800 -0300" channel="GLOOB HD">
     <title lang="pt">Miraculous - As Aventuras de Ladybug - O Faraó</title>
@@ -4625,6 +4625,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Flash, O Aventureiro - Jabuti</title>
     <desc lang="pt">Uma dupla do barulho que gosta de visitar lugares diferentes. De um lado, uma mulher que entende da rotina animal e desvenda muitos segredos.</desc>
   </programme>
+  <programme start="20270101015600 -0300" stop="20270101022200 -0300" channel="GLOBONEWS">
+    <title lang="pt">Jornal GloboNews - Ao Vivo</title>
+    <desc lang="pt">As principais notícias do Brasil e do mundo.</desc>
+  </programme>
   <programme start="20270101015600 -0300" stop="20270101041500 -0300" channel="HBO Pop">
     <title lang="pt">Coringa: Delírio a Dois</title>
     <desc lang="pt">Arthur Fleck está internado em Arkham, aguardando julgamento por seus crimes como o Coringa. Enquanto lida com sua dupla identidade, ele não só se depara com o amor verdadeiro, mas encontra a música que sempre esteve dentro de si.</desc>
@@ -4768,10 +4772,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101020000 -0300" stop="20270101030000 -0300" channel="GAZETA">
     <title lang="pt">Gazeta Esportiva</title>
     <desc lang="pt">O telejornal acompanha modalidades de esportes no Brasil e no mundo, com destaque para o futebol. A cobertura dos gols da rodada, troca de jogadores, técnicos, treinos e os lances mais polêmicos.</desc>
-  </programme>
-  <programme start="20270101020000 -0300" stop="20270101023000 -0300" channel="GLOBONEWS">
-    <title lang="pt">Jornal GloboNews - Ao Vivo</title>
-    <desc lang="pt">As principais notícias do Brasil e do mundo.</desc>
   </programme>
   <programme start="20270101020000 -0300" stop="20270101021200 -0300" channel="GLOOB HD">
     <title lang="pt">Tara Duncan - Blaliban Dal Salan</title>
@@ -5248,6 +5248,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Performances Do Music - Performances Do Music - Music Box 10 Anos Rs - Serginho Moah - Disco Rock</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
   </programme>
+  <programme start="20270101022200 -0300" stop="20270101025500 -0300" channel="GLOBONEWS">
+    <title lang="pt">GloboNews Especial</title>
+    <desc lang="pt">O segundo episódio acompanha a jornada de artistas sertanejos que enfrentam as estradas do Brasil em busca do sonho de se tornarem ídolos nacionais.</desc>
+  </programme>
   <programme start="20270101022200 -0300" stop="20270101022300 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Cortes Do Music - Cortes Do Music - Music Drops - Paulo Miklos</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
@@ -5382,10 +5386,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101023000 -0300" stop="20270101024000 -0300" channel="FRANCE 24 HD">
     <title lang="pt">Esrpl Noticias</title>
     <desc lang="pt">Notícias de última hora e notícias do mundo da France 24 em Negócios, Esportes, Cultura. Notícias em vídeo. Notícias dos EUA, Europa, Ásia-Pacífico, África, Oriente Médio, América.</desc>
-  </programme>
-  <programme start="20270101023000 -0300" stop="20270101030000 -0300" channel="GLOBONEWS">
-    <title lang="pt">GloboNews Especial</title>
-    <desc lang="pt">O segundo episódio acompanha a jornada de artistas sertanejos que enfrentam as estradas do Brasil em busca do sonho de se tornarem ídolos nacionais.</desc>
   </programme>
   <programme start="20270101023000 -0300" stop="20270101031500 -0300" channel="MARKKET HD">
     <title lang="pt">Somos Curatas - Criatividade E Inovação No Digitalposicionamento Nas Mídias Digitais</title>
@@ -5777,6 +5777,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Por Você</title>
     <desc lang="pt">Vanessa e Aroldo comemoram seus planos para 2027. Aroldo tenta falar com Glorinha e a jovem, magoada, nega a chamada do pai. Todos comemoram o Ano Novo. Junqueira convida Giovana para viajar.</desc>
   </programme>
+  <programme start="20270101025500 -0300" stop="20270101051100 -0300" channel="GLOBONEWS">
+    <title lang="pt">Retrospectiva</title>
+    <desc lang="pt">A Retrospectiva 2026 relembra os principais acontecimentos que marcaram o Brasil e o mundo.</desc>
+  </programme>
   <programme start="20270101025500 -0300" stop="20270101025600 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Performances Do Music - Performances Do Music - Prime Rock Curitiba - Jota Quest - Do Seu Lado</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
@@ -5988,10 +5992,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101030000 -0300" stop="20270101040000 -0300" channel="GAZETA">
     <title lang="pt">Jornal da Gazeta</title>
     <desc lang="pt">O Jornal da Gazeta apresenta as principais notícias do dia, reportagens especiais e entrevistas no estúdio com políticos, economistas e analistas da conjuntura brasileira.</desc>
-  </programme>
-  <programme start="20270101030000 -0300" stop="20270101033000 -0300" channel="GLOBONEWS">
-    <title lang="pt">Jornal GloboNews - Ao Vivo</title>
-    <desc lang="pt">As principais notícias do Brasil e do mundo.</desc>
   </programme>
   <programme start="20270101030000 -0300" stop="20270101031200 -0300" channel="GLOOB HD">
     <title lang="pt">Gormiti - Um Lugar Assombrado</title>
@@ -6665,10 +6665,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101033000 -0300" stop="20270101040000 -0300" channel="FUTURA HD">
     <title lang="pt">Sementes Da Educação - EM Professor Waldir Garcia</title>
     <desc lang="pt">Próxima a um igarapé afluente do Rio Negro, a Escola Municipal Professor Waldir Garcia atende mais de 200 alunos da Manaus, em sua maior parte, moradores das palafitas dos bairros ao redor.</desc>
-  </programme>
-  <programme start="20270101033000 -0300" stop="20270101050000 -0300" channel="GLOBONEWS">
-    <title lang="pt">Retrospectiva</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
   </programme>
   <programme start="20270101033000 -0300" stop="20270101033500 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Mya Go - História de Ninar</title>
@@ -8382,10 +8378,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Behind The Gate - Behind the Gate</title>
     <desc lang="pt">Pilotos, equipas e histórias no coração do paddock de motocross.</desc>
   </programme>
-  <programme start="20270101050000 -0300" stop="20270101054000 -0300" channel="GLOBONEWS">
-    <title lang="pt">GloboNews Especial</title>
-    <desc lang="pt">Na série, Miriam Leitão visita o Parque Nacional Grande Sertão Veredas em busca das histórias dos sertanejos retratados na obra-prima de João Guimarães Rosa.</desc>
-  </programme>
   <programme start="20270101050000 -0300" stop="20270101050500 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Conta Comigo - Sem Manual</title>
     <desc lang="pt">Mobi quer fazer uma festa do pijama em sua nova barraca, mas parece que o tempo vai mudar.</desc>
@@ -8670,6 +8662,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101051000 -0300" stop="20270101053500 -0300" channel="UNIVERSAL REALITY">
     <title lang="pt">Chrisley Knows Best - Herói da Cidade</title>
     <desc lang="pt">Os Chrisleys vão para sua casa no lago na Carolina do Sul, que também fica na cidade onde Todd cresceu.</desc>
+  </programme>
+  <programme start="20270101051100 -0300" stop="20270101054600 -0300" channel="GLOBONEWS">
+    <title lang="pt">Cidades E Soluções</title>
+    <desc lang="pt">O programa mostra exemplos de turismo sustentável pelo Brasil.</desc>
   </programme>
   <programme start="20270101051100 -0300" stop="20270101052700 -0300" channel="PRIME BOX BRAZIL">
     <title lang="pt">Curta In Box: Um Filme De Baixo Orçamento</title>
@@ -9262,10 +9258,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Corresponsales</title>
     <desc lang="pt">Um convite para dar a volta ao mundo com as melhores produções da nossa rede global de correspondentes. Não perca este novo programa France 24 todas as terças-feiras.</desc>
   </programme>
-  <programme start="20270101054000 -0300" stop="20270101061000 -0300" channel="GLOBONEWS">
-    <title lang="pt">Cidades E Soluções</title>
-    <desc lang="pt">O programa mostra exemplos de turismo sustentável pelo Brasil.</desc>
-  </programme>
   <programme start="20270101054000 -0300" stop="20270101055100 -0300" channel="GLOOB HD">
     <title lang="pt">Alvinnn!!! E Os Esquilos - Pais De Primeira Viagem</title>
     <desc lang="pt">Alvin e Brittany aprendem que ser pais não é fácil quando precisam cuidar de um bebê robô para uma tarefa escolar.</desc>
@@ -9353,6 +9345,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101054531 -0300" stop="20270101054812 -0300" channel="LMC+HD">
     <title lang="pt">Os Salmos</title>
     <desc lang="pt">Em meio ao ritmo acelerado da vida, Os Salmos convida você a uma pausa profunda para reconectar corpo, mente e espírito.</desc>
+  </programme>
+  <programme start="20270101054600 -0300" stop="20270101063100 -0300" channel="GLOBONEWS">
+    <title lang="pt">GloboNews Especial</title>
+    <desc lang="pt">Na série, Miriam Leitão visita o Parque Nacional Grande Sertão Veredas em busca das histórias dos sertanejos retratados na obra-prima de João Guimarães Rosa.</desc>
   </programme>
   <programme start="20270101054800 -0300" stop="20270101060000 -0300" channel="CARTOON HD">
     <title lang="pt">Os Jovens Titãs em Ação - O Melhor Robin</title>
@@ -10099,10 +10095,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Así Es Asia</title>
     <desc lang="pt">Reportagens exclusivas, artigos e análises de eventos políticos e sociais em todo o continente asiático. O programa vai ao ar a cada duas quintas-feiras.</desc>
   </programme>
-  <programme start="20270101061000 -0300" stop="20270101063000 -0300" channel="GLOBONEWS">
-    <title lang="pt">Jornal GloboNews (6h) - Ao Vivo</title>
-    <desc lang="pt">Principais notícias da manhã, a agenda política e tudo o que você precisa saber para começar o dia bem-informado.</desc>
-  </programme>
   <programme start="20270101061000 -0300" stop="20270101062000 -0300" channel="GLOOBINHO HD">
     <title lang="pt">S.O.S. Fada Manu - As Mil E Duas Noites</title>
     <desc lang="pt">Na Grande Noite de Contação de Histórias, Manu leva Rapunzel numa aventura para tentar encontrar o sol que foi roubado pela Bruxinha Valquíria.</desc>
@@ -10346,10 +10338,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Mutirão Saúde - Ariel</title>
     <desc lang="pt">Apresentado por Luana Xavier e por uma equipe multidisciplinar, a série busca contribuir na saúde física e mental de seus participantes para alcançar uma melhor qualidade de vida.</desc>
   </programme>
-  <programme start="20270101063000 -0300" stop="20270101082500 -0300" channel="GLOBONEWS">
-    <title lang="pt">GloboNews Em Ponto - Ao Vivo</title>
-    <desc lang="pt">Mônica Waldvogel e Victor Boyadjian antecipam os temas-chave do dia na política e na economia, com entrevistas que revelam todos os lados.</desc>
-  </programme>
   <programme start="20270101063000 -0300" stop="20270101083200 -0300" channel="MEZZO HD">
     <title lang="pt">Bizet: The Pearl Fishers - Vienna Staatsoper</title>
     <desc lang="pt">Georges Bizet (música), Israel Galván (concepção, coreografia e dança), Micol Notarianni (figurinos), Valentin Donaire (iluminação).</desc>
@@ -10445,6 +10433,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101063000 -0300" stop="20270101064500 -0300" channel="WOOHOO HD">
     <title lang="pt">Olho de Peixe</title>
     <desc lang="pt">De São Francisco a São Paulo, Los Angeles a Madri, você viaja com o Olho de Peixe pelos quatro cantos do mundo sob o olhar do skatista Marco Savino e percebe que o skate é muito mais que um esporte, mas um estilo de vida.</desc>
+  </programme>
+  <programme start="20270101063100 -0300" stop="20270101082800 -0300" channel="GLOBONEWS">
+    <title lang="pt">GloboNews Em Ponto - Ao Vivo</title>
+    <desc lang="pt">Mônica Waldvogel e Victor Boyadjian antecipam os temas-chave do dia na política e na economia, com entrevistas que revelam todos os lados.</desc>
   </programme>
   <programme start="20270101063100 -0300" stop="20270101070000 -0300" channel="MULTISHOW HD">
     <title lang="pt">Os Suburbanos</title>
@@ -11352,7 +11344,7 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">As Meninas Superpoderosas: O Filme</title>
     <desc lang="pt">Florzinha, Lindinha e Docinho - mais conhecidas como As Meninas Superpoderosas estão no jardim da infância.</desc>
   </programme>
-  <programme start="20270101071700 -0300" stop="20270101080600 -0300" channel="TNT SERIES HD">
+  <programme start="20270101071700 -0300" stop="20270101080100 -0300" channel="TNT SERIES HD">
     <title lang="pt">Major Crimes - Present Tense</title>
     <desc lang="pt">Divisão de Crimes Complexos investiga o misterioso desaparecimento de uma adolescente que sumiu enquanto trabalhava como voluntária em um abrigo para mendigos.</desc>
   </programme>
@@ -12280,6 +12272,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Experimente</title>
     <desc lang="pt">A 12ª temporada do Experimente traz novos artistas com diferentes origens, estilos e propostas musicais.</desc>
   </programme>
+  <programme start="20270101080100 -0300" stop="20270101084500 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Snitch</title>
+    <desc lang="pt">Quando a Unidade Major Crimes investiga um complicado tiroteio em território de gangues, a Detetive Amy Sykes percebe que precisa proteger e identidade de uma testemunha capaz de identificar o assassino.</desc>
+  </programme>
   <programme start="20270101080200 -0300" stop="20270101081400 -0300" channel="TV BRASIL">
     <title lang="pt">Massinhas</title>
     <desc lang="pt">Massinhas escapam da mochila para explorar a sala. Ao investigar um controle remoto, a curiosidade vira aprendizado e o grupo percebe como pequenas ações podem gerar grandes transformações.</desc>
@@ -12315,10 +12311,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101080600 -0300" stop="20270101081700 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">Hello Kitty Super Style - Confusão no Museu</title>
     <desc lang="pt">Kitty cobre o turno de PI no museu para que ele possa curtir seu novo hobby: levantamento de pesos. Sem querer, ela acaba acordando uma estátua poderosa.</desc>
-  </programme>
-  <programme start="20270101080600 -0300" stop="20270101085100 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Snitch</title>
-    <desc lang="pt">Quando a Unidade Major Crimes investiga um complicado tiroteio em território de gangues, a Detetive Amy Sykes percebe que precisa proteger e identidade de uma testemunha capaz de identificar o assassino.</desc>
   </programme>
   <programme start="20270101081000 -0300" stop="20270101083300 -0300" channel="GLOOB HD">
     <title lang="pt">Madagascar: Pequenos Selvagens - Um Fantástico Halloween</title>
@@ -12524,10 +12516,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Tuca, O Mestre Cuca. - Olha a pizza!</title>
     <desc lang="pt">Tuca está sempre disposto a treinar suas habilidades na cozinha e o novo desafio é girar massa de pizza no ar, como os grandes pizzaiolos.</desc>
   </programme>
-  <programme start="20270101082500 -0300" stop="20270101110000 -0300" channel="GLOBONEWS">
-    <title lang="pt">GloboNews Radar - Ao Vivo</title>
-    <desc lang="pt">GloboNews Radar traz informações em  tempo real sobre o Brasil e o mundo. Análises de política e economia que mostram o que vai ser importante para o seu dia.</desc>
-  </programme>
   <programme start="20270101082500 -0300" stop="20270101083000 -0300" channel="REDE VIDA">
     <title lang="pt">Crônicas Cotidianas Para Vida</title>
     <desc lang="pt">Sinopse não disponível.</desc>
@@ -12559,6 +12547,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101082800 -0300" stop="20270101085100 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">LEGO DREAMZzz: As Provas dos Caçadores de Sonhos - Despertar</title>
     <desc lang="pt">Quando a criação de Mateo, Z-Blob, o segue de um sonho ao Brooklyn, Mateo e sua irmã veem que o Mundo dos Sonhos é real e está em perigo!</desc>
+  </programme>
+  <programme start="20270101082800 -0300" stop="20270101110100 -0300" channel="GLOBONEWS">
+    <title lang="pt">GloboNews Radar - Ao Vivo</title>
+    <desc lang="pt">GloboNews Radar traz informações em  tempo real sobre o Brasil e o mundo. Análises de política e economia que mostram o que vai ser importante para o seu dia.</desc>
   </programme>
   <programme start="20270101082800 -0300" stop="20270101100500 -0300" channel="HBO2">
     <title lang="pt">Hypnotic - Ameaça Invisível</title>
@@ -12994,6 +12986,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Quante Storie</title>
     <desc lang="pt">Sinopse não disponível.</desc>
   </programme>
+  <programme start="20270101084500 -0300" stop="20270101092800 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Personal Effects</title>
+    <desc lang="pt">O esquadrão tenta identificar uma possível vítima de assassinato por seus restos esqueléticos, só para verificar que também tem um passado criminoso. Um novo amigo ajuda a Rusty com o caso de Alice.</desc>
+  </programme>
   <programme start="20270101084500 -0300" stop="20270101085000 -0300" channel="TV APARECIDA HD">
     <title lang="pt">Aparecida Lojas</title>
     <desc lang="pt">Juliana Luz apresenta os principais produtos oficiais do Santuário Nacional para que o telespectador possa adquiri-los do conforto da sua casa.</desc>
@@ -13069,10 +13065,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101085100 -0300" stop="20270101091300 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">Academia Unicórnio - O Templo Escondido</title>
     <desc lang="pt">Na Trilha das Bagas Celestes, Estrela Selvagem se assusta com a magia sombria e a turma vai parar em um templo esquecido, repleto de mistérios e perigos.</desc>
-  </programme>
-  <programme start="20270101085100 -0300" stop="20270101093400 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Personal Effects</title>
-    <desc lang="pt">O esquadrão tenta identificar uma possível vítima de assassinato por seus restos esqueléticos, só para verificar que também tem um passado criminoso. Um novo amigo ajuda a Rusty com o caso de Alice.</desc>
   </programme>
   <programme start="20270101085100 -0300" stop="20270101090400 -0300" channel="TV BRASIL">
     <title lang="pt">Lupita no Planeta de Gente Grande</title>
@@ -13747,6 +13739,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">S.O.S. Espiritual</title>
     <desc lang="pt">Pastores e bispos atendem e orientam as pessoas que ligam aflitas. Conheça histórias de superação.</desc>
   </programme>
+  <programme start="20270101092800 -0300" stop="20270101101300 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Person of Interest - No Good Deed</title>
+    <desc lang="pt">Finch encontra muito em comum com seu mais novo número, que colidiu com o governo. Enquanto isso, Reese descobre o passado de Finch.</desc>
+  </programme>
   <programme start="20270101092900 -0300" stop="20270101093200 -0300" channel="BIS HD">
     <title lang="pt">Setlist</title>
     <desc lang="pt">CLAUS &amp; VANESSA - TE VER DANÇAR (DG MUSIC)</desc>
@@ -14009,10 +14005,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101093400 -0300" stop="20270101095600 -0300" channel="HGTV HD">
     <title lang="pt">Vida No Paraíso: Montanhas - Busca Pelo Lar Perfeito Na Cascade Range Mountain</title>
     <desc lang="pt">Mãe e filho buscam uma casa na montanha com vistas incríveis e privacidade para o seu negócio em expansão.</desc>
-  </programme>
-  <programme start="20270101093400 -0300" stop="20270101102100 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Person of Interest - No Good Deed</title>
-    <desc lang="pt">Finch encontra muito em comum com seu mais novo número, que colidiu com o governo. Enquanto isso, Reese descobre o passado de Finch.</desc>
   </programme>
   <programme start="20270101093500 -0300" stop="20270101094100 -0300" channel="BIS HD">
     <title lang="pt">Setlist</title>
@@ -14779,6 +14771,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Mar E Música - Landon Mcnamara</title>
     <desc lang="pt">No Havaí, o músico, compositor e surfista Landon Mcnamara nos mostra todo teu talento com a música e com o surfe e como essa relação pulsa o seu dia dia na ilha.</desc>
   </programme>
+  <programme start="20270101101300 -0300" stop="20270101105900 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Person of Interest - Pilot</title>
+    <desc lang="pt">Reese e Finch precisam descobrir se um jovem promotor é uma vítima ou um suspeito.</desc>
+  </programme>
   <programme start="20270101101316 -0300" stop="20270101101731 -0300" channel="LMC+HD">
     <title lang="pt">Aventuras Na História</title>
     <desc lang="pt">Aventuras na História revisita o local do histórico incêndio que comoveu o Brasil em 1974 e trilhamos os passos da tragédia que vitimou fatalmente mais de 170 pessoas.</desc>
@@ -14854,10 +14850,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101102100 -0300" stop="20270101114800 -0300" channel="HBO Family">
     <title lang="pt">Pets: A Vida Secreta dos Bichos 2</title>
     <desc lang="pt">Nova York. A vida de Max e Duke muda bastante quando sua dona tem um filho. De início eles não gostam nem um pouco deste pequeno ser que divide a atenção, mas aos poucos ele os conquista.</desc>
-  </programme>
-  <programme start="20270101102100 -0300" stop="20270101110600 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Person of Interest - Pilot</title>
-    <desc lang="pt">Reese e Finch precisam descobrir se um jovem promotor é uma vítima ou um suspeito.</desc>
   </programme>
   <programme start="20270101102200 -0300" stop="20270101103300 -0300" channel="CARTOON HD">
     <title lang="pt">Os Jovens Titãs em Ação - Linha Direta do Mal</title>
@@ -15474,6 +15466,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Uma Breve História De... - Os Mestres da Goma de Mascar</title>
     <desc lang="pt">A goma de mascar Wrigley's, fundada em 1891, é o chiclete mais popular do mundo, com vendas de mais de US$ 1,3 bilhão por ano. Qual foi o seu papel durante a Segunda Guerra Mundial?</desc>
   </programme>
+  <programme start="20270101105900 -0300" stop="20270101114600 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Person of Interest - The Contingency</title>
+    <desc lang="pt">Sem Finch, sequestrado por sua inimiga hacker, Reese pede ajuda aos detetives Carter e Fusco para reencontrar o seu parceiro. Enquanto isso, a máquina nunca dorme, divulgando um novo número para Reese.</desc>
+  </programme>
   <programme start="20270101110000 -0300" stop="20270101113000 -0300" channel="AMC HD">
     <title lang="pt">Planet Action</title>
     <desc lang="pt">Planet Action é uma série de 25 minutos em ritmo acelerado que leva você até a borda do seu assento. De tiroteios com cowboys a carros explodindo e monstros rugindo.</desc>
@@ -15614,10 +15610,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Sou Chorinho - Musicalidade - Parte 1</title>
     <desc lang="pt">Nesse episódio o destaque vai para os instrumentos musicais, nuances, grupos de choro, características específicas do gênero, choro cantado, além de explicações dos especialistas sobre a sonoridade</desc>
   </programme>
-  <programme start="20270101110000 -0300" stop="20270101130000 -0300" channel="GLOBONEWS">
-    <title lang="pt">Conexão GloboNews - Ao Vivo</title>
-    <desc lang="pt">Com Narayanna Borges no Rio de Janeiro, Rafael Colombo em São Paulo e você, em qualquer lugar do mundo, conectados em tudo que acontece.</desc>
-  </programme>
   <programme start="20270101110000 -0300" stop="20270101110700 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Vamos Brincar - Motoristas Atrapalhados</title>
     <desc lang="pt">Quando os carrinhos de plástico quebram, a Turma começa a brincar com carrinhos de papelão. Cebolinha e Milena brincam de um jeito, mas Mônica e Cascão querem brincar de outro.</desc>
@@ -15712,6 +15704,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Muralzinho</title>
     <desc lang="pt">Sinopse não disponível.</desc>
   </programme>
+  <programme start="20270101110100 -0300" stop="20270101130100 -0300" channel="GLOBONEWS">
+    <title lang="pt">Conexão GloboNews - Ao Vivo</title>
+    <desc lang="pt">Com Narayanna Borges no Rio de Janeiro, Rafael Colombo em São Paulo e você, em qualquer lugar do mundo, conectados em tudo que acontece.</desc>
+  </programme>
   <programme start="20270101110200 -0300" stop="20270101131100 -0300" channel="TCM BR">
     <title lang="pt">Detetive Dee: Os Quatro Reis Celestiais</title>
     <desc lang="pt">Sofrendo acusações de uma imperatriz que planeja roubar uma clava domadora de dragões, o magistrado Dee Renjie desvenda uma grande conspiração que ameaça o reino.</desc>
@@ -15739,10 +15735,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101110535 -0300" stop="20270101111430 -0300" channel="DumDum">
     <title lang="pt">Muralzinho</title>
     <desc lang="pt">Sinopse não disponível.</desc>
-  </programme>
-  <programme start="20270101110600 -0300" stop="20270101115200 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Person of Interest - The Contingency</title>
-    <desc lang="pt">Sem Finch, sequestrado por sua inimiga hacker, Reese pede ajuda aos detetives Carter e Fusco para reencontrar o seu parceiro. Enquanto isso, a máquina nunca dorme, divulgando um novo número para Reese.</desc>
   </programme>
   <programme start="20270101110700 -0300" stop="20270101111900 -0300" channel="CARTOON HD">
     <title lang="pt">Hora de Aventura: Missões Secundárias - Irmãos e Flechas</title>
@@ -16407,6 +16399,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">A Cozinha do Chef Luca - Bolinho de Arroz</title>
     <desc lang="pt">Neste episódio, o chef luca e sua mãe vão ensinar a preparar brigadeiro light.</desc>
   </programme>
+  <programme start="20270101114600 -0300" stop="20270101123300 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Person of Interest - Firewall</title>
+    <desc lang="pt">Reese fica preso com a POI em uma parte fortemente vigiada da cidade, e deve contar com a ajuda de Finch, Carter e Fusco.</desc>
+  </programme>
   <programme start="20270101114700 -0300" stop="20270101121100 -0300" channel="TNT HD">
     <title lang="pt">Um Maluco no Pedaço - Nem Tudo Que Parece É</title>
     <desc lang="pt">O Will terá um jogo contra o time de Malibu, e um caça talentos estará no público. O caça talentos fala com um jogador do outro time.</desc>
@@ -16458,10 +16454,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101115054 -0300" stop="20270101115330 -0300" channel="DumDum">
     <title lang="pt">A Cozinha do Chef Luca - Pizza de Frigideira</title>
     <desc lang="pt">Neste episódio, o chef luca e sua mãe vão ensinar a preparar brigadeiro light.</desc>
-  </programme>
-  <programme start="20270101115200 -0300" stop="20270101123800 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Person of Interest - Firewall</title>
-    <desc lang="pt">Reese fica preso com a POI em uma parte fortemente vigiada da cidade, e deve contar com a ajuda de Finch, Carter e Fusco.</desc>
   </programme>
   <programme start="20270101115300 -0300" stop="20270101115600 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Little Angel - O Bebê Vai ao Médico</title>
@@ -17350,6 +17342,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">As Aventuras De Bob Zoom - Bolhas De Sabão</title>
     <desc lang="pt">Bob Zoom é uma formiguinha azul divertida e charmosa, que brinca e vive aventuras com sua turma.</desc>
   </programme>
+  <programme start="20270101123300 -0300" stop="20270101131800 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Reloaded</title>
+    <desc lang="pt">Ainda abalado pela recente partida da subchefe Brenda Lee Johnson, o departamento de polícia não facilita a transição da recém-designada chefe da Divisão de Crimes Graves Sharon Raydor.</desc>
+  </programme>
   <programme start="20270101123400 -0300" stop="20270101132500 -0300" channel="HISTORY 2">
     <title lang="pt">Projetos Incríveis - Superestruturas</title>
     <desc lang="pt">Conheça superestruturas que desafiam o impossível: estruturas de isolamento nuclear, em Chernobyl; o estádio Mercedes Benz, em Atlanta; a ponte Bayonne em Nova York e o arranha-céu Wilshire Grand em Los Angeles.</desc>
@@ -17389,10 +17385,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101123800 -0300" stop="20270101130100 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">Três Espiãs Demais - Twisted Sister</title>
     <desc lang="pt">Três garotas, de Beverly Hills, se transformam em agente secretos.</desc>
-  </programme>
-  <programme start="20270101123800 -0300" stop="20270101132400 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Reloaded</title>
-    <desc lang="pt">Ainda abalado pela recente partida da subchefe Brenda Lee Johnson, o departamento de polícia não facilita a transição da recém-designada chefe da Divisão de Crimes Graves Sharon Raydor.</desc>
   </programme>
   <programme start="20270101123900 -0300" stop="20270101125000 -0300" channel="CARTOON HD">
     <title lang="pt">Os Jovens Titãs em Ação - A Grande Fuga Natalina</title>
@@ -17742,10 +17734,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Globo Esporte</title>
     <desc lang="pt">Um pouquinho de cada Globo Esporte espalhado pelo Brasil. As principais histórias, notícias, num mosaico leve e informativo.</desc>
   </programme>
-  <programme start="20270101130000 -0300" stop="20270101160000 -0300" channel="GLOBONEWS">
-    <title lang="pt">Estúdio i - Ao Vivo</title>
-    <desc lang="pt">Andréia Sadi comanda um time de craques em um programa que é referência de informação com profundidade, sempre pautando os debates mais relevantes do país.</desc>
-  </programme>
   <programme start="20270101130000 -0300" stop="20270101130500 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Conta Comigo - Cada Sacola, Um Tamanho</title>
     <desc lang="pt">As crianças estão animadas com os novos livros, mas eles são de tamanhos diferentes e não cabem nas mochilas.</desc>
@@ -17951,6 +17939,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Winx Club - A Magia Está de Volta - Fadas do Rock</title>
     <desc lang="pt">O show de Musa está chegando, mas algo parece errado. Bloom está distraída, e forças sombrias se preparam para atacar novamente.</desc>
   </programme>
+  <programme start="20270101130100 -0300" stop="20270101160100 -0300" channel="GLOBONEWS">
+    <title lang="pt">Estúdio i - Ao Vivo</title>
+    <desc lang="pt">Andréia Sadi comanda um time de craques em um programa que é referência de informação com profundidade, sempre pautando os debates mais relevantes do país.</desc>
+  </programme>
   <programme start="20270101130100 -0300" stop="20270101134500 -0300" channel="ID HD">
     <title lang="pt">Diabólicos - A Face Oculta do Amor - Minta para Mim</title>
     <desc lang="pt">O veterano da Força Aérea Michael Giles desaparece, junto com suas economias de mais de 200 mil dólares.</desc>
@@ -18138,6 +18130,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Os Sonhos de Tito - Música Do Veterinário</title>
     <desc lang="pt">Em mais uma noite de sono, tito e pingo vão sonhar e aprender o que faz um coletor de lixo.</desc>
   </programme>
+  <programme start="20270101131800 -0300" stop="20270101140300 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Present Tense</title>
+    <desc lang="pt">Divisão de Crimes Complexos investiga o misterioso desaparecimento de uma adolescente que sumiu enquanto trabalhava como voluntária em um abrigo para mendigos.</desc>
+  </programme>
   <programme start="20270101131900 -0300" stop="20270101141900 -0300" channel="MULTISHOW HD">
     <title lang="pt">Simone Mendes - Minhas Memórias: Simone Mendes - Minhas Memórias</title>
     <desc lang="pt">Um projeto afetivo e nostálgico para honrar clássicos e ídolos da música sertaneja dos anos 1990 que marcaram a trajetória da artista.</desc>
@@ -18201,10 +18197,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101132400 -0300" stop="20270101135100 -0300" channel="OFF HD">
     <title lang="pt">Ventos Do Mediterrâneo - O fim da expedição</title>
     <desc lang="pt">Após mais de 1 mês a bordo, os atletas visitam o Lago Bafa, um lugar rico em história e cultura. No dia seguinte, eles se aventuram numa competição com vários veleiros.</desc>
-  </programme>
-  <programme start="20270101132400 -0300" stop="20270101140700 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Present Tense</title>
-    <desc lang="pt">Divisão de Crimes Complexos investiga o misterioso desaparecimento de uma adolescente que sumiu enquanto trabalhava como voluntária em um abrigo para mendigos.</desc>
   </programme>
   <programme start="20270101132500 -0300" stop="20270101133600 -0300" channel="CARTOON HD">
     <title lang="pt">Irmão do Jorel - Em Busca do Edson Perdido</title>
@@ -19050,6 +19042,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">O Admirável Corpo Humano - O Cérebro</title>
     <desc lang="pt">Neste videoclipe, hema vai aprender sobre as funções vitais do intestino.</desc>
   </programme>
+  <programme start="20270101140300 -0300" stop="20270101144900 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Snitch</title>
+    <desc lang="pt">Quando a Unidade Major Crimes investiga um complicado tiroteio em território de gangues, a Detetive Amy Sykes percebe que precisa proteger e identidade de uma testemunha capaz de identificar o assassino.</desc>
+  </programme>
   <programme start="20270101140500 -0300" stop="20270101143000 -0300" channel="CANAL DO BOI">
     <title lang="pt">Genética BR</title>
     <desc lang="pt">Venda de material genético de touros Nelore avaliados, integrantes do programa de gado de corte da Pecuária Br.</desc>
@@ -19073,10 +19069,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101140616 -0300" stop="20270101140916 -0300" channel="DumDum">
     <title lang="pt">O Admirável Corpo Humano - Música Do Cérebro</title>
     <desc lang="pt">Neste videoclipe, hema vai aprender sobre as funções vitais do intestino.</desc>
-  </programme>
-  <programme start="20270101140700 -0300" stop="20270101145200 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Snitch</title>
-    <desc lang="pt">Quando a Unidade Major Crimes investiga um complicado tiroteio em território de gangues, a Detetive Amy Sykes percebe que precisa proteger e identidade de uma testemunha capaz de identificar o assassino.</desc>
   </programme>
   <programme start="20270101140900 -0300" stop="20270101145300 -0300" channel="TLC HD">
     <title lang="pt">Amy e Tammy: Irmãs Contra o Peso - A Revelação</title>
@@ -19789,6 +19781,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Buying Alaska - Isolados</title>
     <desc lang="pt">Dave e Wendy querem um chalé remoto, onde podem curtir o estilo de vida do Alasca. Eles procuram um local tão escondido que o acesso seja feito com um veículo fora de estrada.</desc>
   </programme>
+  <programme start="20270101144900 -0300" stop="20270101153300 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Personal Effects</title>
+    <desc lang="pt">O esquadrão tenta identificar uma possível vítima de assassinato por seus restos esqueléticos, só para verificar que também tem um passado criminoso. Um novo amigo ajuda a Rusty com o caso de Alice.</desc>
+  </programme>
   <programme start="20270101145000 -0300" stop="20270101154100 -0300" channel="DISCOVERY HOME&amp;HEALTH HD">
     <title lang="pt">100 Dias Para Morar: Começando Do Zero - Novo Lar No Litoral</title>
     <desc lang="pt">Brian e Mika tentam controlar o estresse quando um casal da Virgínia decide construir uma casa na Flórida. Como ela prefere uma decoração colorida e ele sonha com um refúgio todo branco, Mika precisa encontrar um meio-termo.</desc>
@@ -19832,10 +19828,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101145100 -0300" stop="20270101150000 -0300" channel="TV5 MONDE">
     <title lang="pt">L'invité</title>
     <desc lang="pt">Entrevista com um convidado que está no centro dos acontecimentos político, econômico, cultural...</desc>
-  </programme>
-  <programme start="20270101145200 -0300" stop="20270101153500 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Personal Effects</title>
-    <desc lang="pt">O esquadrão tenta identificar uma possível vítima de assassinato por seus restos esqueléticos, só para verificar que também tem um passado criminoso. Um novo amigo ajuda a Rusty com o caso de Alice.</desc>
   </programme>
   <programme start="20270101145300 -0300" stop="20270101153700 -0300" channel="TLC HD">
     <title lang="pt">Amy e Tammy: Irmãs Contra o Peso - Não Aguento Mais!</title>
@@ -20677,6 +20669,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Desafio em Dose Dupla - Problemas no Paraíso</title>
     <desc lang="pt">Isolados na selva de uma ilha inabitada do Havaí, Joe e Cody se concentram nas prioridades.</desc>
   </programme>
+  <programme start="20270101153300 -0300" stop="20270101161900 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Cold Case - Lovers Lane</title>
+    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
+  </programme>
   <programme start="20270101153300 -0300" stop="20270101160000 -0300" channel="rede-brasil">
     <title lang="pt">A Feiticeira</title>
     <category lang="pt">Outros</category>
@@ -20700,10 +20696,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101153500 -0300" stop="20270101160100 -0300" channel="Modo Viagem">
     <title lang="pt">Lavando A Alma - Bonito (Parte 03)</title>
     <desc lang="pt">Em Bonito, Antonia faz flutuação no Rio da Prata. Ela conhece cartões-postais como o Buraco das Araras, a Cachoeira da Gruta, a Gruta do Lago Azul e as seis cachoeiras da Fazenda Ceita Corê.</desc>
-  </programme>
-  <programme start="20270101153500 -0300" stop="20270101162300 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Cold Case - Lovers Lane</title>
-    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
   </programme>
   <programme start="20270101153500 -0300" stop="20270101164500 -0300" channel="TV Pai Eterno HD">
     <title lang="pt">Pai Passa na Frente</title>
@@ -21045,10 +21037,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Da Nascente À Foz - Rio Paraguai - Parte 2</title>
     <desc lang="pt">Seja no Paraguai, seja no Brasil, o rio Paraguai enfrenta os mesmos problemas: é usado por navios transatlânticos como corredor para transporte de insumos agrícolas. As consequências são desastrosas.</desc>
   </programme>
-  <programme start="20270101160000 -0300" stop="20270101180000 -0300" channel="GLOBONEWS">
-    <title lang="pt">GloboNews Mais - Ao Vivo</title>
-    <desc lang="pt">Julia Duailibi comanda análises quentes dos bastidores da política e economia, com um olhar a mais sobre as notícias que mexem com o Brasil e o mundo.</desc>
-  </programme>
   <programme start="20270101160000 -0300" stop="20270101161000 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Ursinhos Carinhosos - Retorno Ao Reino do Carinho</title>
     <desc lang="pt">Bluster e seus aliados invadem o Reino do Carinho e estão determinados a interromper a missão dos Ursinhos Carinhosos. A equipe se une a um aliado improvável para combater o mal.</desc>
@@ -21184,6 +21172,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101160100 -0300" stop="20270101163000 -0300" channel="CNT HD">
     <title lang="pt">Prosperidade com Deus</title>
     <desc lang="pt">Programa produzido pela Igreja Universal do Reino de Deus, com notícias e testemunhos de fiéis.</desc>
+  </programme>
+  <programme start="20270101160100 -0300" stop="20270101180100 -0300" channel="GLOBONEWS">
+    <title lang="pt">GloboNews Mais - Ao Vivo</title>
+    <desc lang="pt">Julia Duailibi comanda análises quentes dos bastidores da política e economia, com um olhar a mais sobre as notícias que mexem com o Brasil e o mundo.</desc>
   </programme>
   <programme start="20270101160100 -0300" stop="20270101162500 -0300" channel="Modo Viagem">
     <title lang="pt">Mundo Muyloco - Noruega - Oslo</title>
@@ -21329,6 +21321,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Sociedade da Virtude</title>
     <desc lang="pt">Society of Virtue ou Sociedade da Virtude é uma websérie de animação brasileira no estilo de motion comics lançada em 2017 por Ian SBF e o ilustrador Thobias Daneluz.</desc>
   </programme>
+  <programme start="20270101161900 -0300" stop="20270101170500 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Cold Case - The Badlands</title>
+    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
+  </programme>
   <programme start="20270101161900 -0300" stop="20270101162300 -0300" channel="WOOHOO HD">
     <title lang="pt">Surf Files</title>
     <desc lang="pt">Pílulas com o perfil dos melhores surfista do circuito mundial.</desc>
@@ -21392,10 +21388,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101162300 -0300" stop="20270101170300 -0300" channel="HGTV HD">
     <title lang="pt">A Batalha dos Decoradores - Casa e Jardim</title>
     <desc lang="pt">Onze designers devem transformar cômodos brancos idênticos usando apenas o que encontrarem dentro de uma casa e em uma loja de jardinagem.</desc>
-  </programme>
-  <programme start="20270101162300 -0300" stop="20270101170900 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Cold Case - The Badlands</title>
-    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
   </programme>
   <programme start="20270101162300 -0300" stop="20270101162500 -0300" channel="WOOHOO HD">
     <title lang="pt">Queue Games Staff Picks</title>
@@ -22182,6 +22174,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Os Pequenos Johnstons - Reserve a data Sem pressão</title>
     <desc lang="pt">Liz e Brice finalmente estão noivos! Mas, com o tempo apertado, o plano de Liz de um casamento no quintal de casa deixa Trent e Amber sob pressão.</desc>
   </programme>
+  <programme start="20270101170500 -0300" stop="20270101175300 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Cold Case - Factory Girls</title>
+    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
+  </programme>
   <programme start="20270101170600 -0300" stop="20270101180400 -0300" channel="HBO Signature">
     <title lang="pt">Game of Thrones - Book of the Stranger</title>
     <desc lang="pt">Tyrion faz um acordo, enquanto Jorah e Daario têm uma difícil tarefa. Jaime e Cersei tentam melhorar sua situação.</desc>
@@ -22197,10 +22193,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101170800 -0300" stop="20270101183600 -0300" channel="TCM BR">
     <title lang="pt">Um Lutador Lendário</title>
     <desc lang="pt">Sang-gu', um lutador de rua que é mais forte do que todos os outros, fica cada vez mais frustrado pela falta de um oponente adequado.</desc>
-  </programme>
-  <programme start="20270101170900 -0300" stop="20270101175700 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Cold Case - Factory Girls</title>
-    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
   </programme>
   <programme start="20270101171000 -0300" stop="20270101180000 -0300" channel="AXN">
     <title lang="pt">S.W.A.T. - Albatross</title>
@@ -22860,6 +22852,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Crescendo Com A Galinha Pintadinha - Uma Nova Amizade</title>
     <desc lang="pt">A Galinha Pintadinha e sua família vão até o parque onde o Pintinho Amarelinho faz uma nova amiga! Descubra também como as Naftalinas formaram sua famosa banda de rock, e aprenda tudo sobre a mágica letra M.</desc>
   </programme>
+  <programme start="20270101175300 -0300" stop="20270101184000 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Cold Case - Daniela</title>
+    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
+  </programme>
   <programme start="20270101175405 -0300" stop="20270101175741 -0300" channel="DumDum">
     <title lang="pt">Ninão, O Monstro do Não</title>
     <desc lang="pt">Sinopse não disponível.</desc>
@@ -22879,10 +22875,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101175500 -0300" stop="20270101180000 -0300" channel="TV APARECIDA HD">
     <title lang="pt">Mensagem de Fé</title>
     <desc lang="pt">Dom Orlando Brandes, Arcebispo de Aparecida, faz um momento de reflexão da Palavra de Deus junto da imagem de Nossa Senhora Aparecida.</desc>
-  </programme>
-  <programme start="20270101175700 -0300" stop="20270101184300 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Cold Case - Daniela</title>
-    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
   </programme>
   <programme start="20270101175741 -0300" stop="20270101180106 -0300" channel="DumDum">
     <title lang="pt">Ninão, O Monstro do Não</title>
@@ -23023,10 +23015,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101180000 -0300" stop="20270101190000 -0300" channel="GAZETA">
     <title lang="pt">Gazeta Esportiva</title>
     <desc lang="pt">O telejornal acompanha modalidades de esportes no Brasil e no mundo, com destaque para o futebol. A cobertura dos gols da rodada, troca de jogadores, técnicos, treinos e os lances mais polêmicos.</desc>
-  </programme>
-  <programme start="20270101180000 -0300" stop="20270101200000 -0300" channel="GLOBONEWS">
-    <title lang="pt">Jornal GloboNews - Edição Das 18h - Ao Vivo</title>
-    <desc lang="pt">Natuza Nery abre o horário nobre da GloboNews com análises sobre bastidores do poder e decisões que impactam a vida dos brasileiros.</desc>
   </programme>
   <programme start="20270101180000 -0300" stop="20270101182300 -0300" channel="GLOOB HD">
     <title lang="pt">Miraculous - As Aventuras de Ladybug - Marionetista 2</title>
@@ -23295,6 +23283,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   </programme>
   <programme start="20270101180000 -0300" stop="20270101190000 -0300" channel="univesp">
     <title lang="pt">Programação Univesp TV</title>
+  </programme>
+  <programme start="20270101180100 -0300" stop="20270101200000 -0300" channel="GLOBONEWS">
+    <title lang="pt">Jornal GloboNews - Edição Das 18h - Ao Vivo</title>
+    <desc lang="pt">Natuza Nery abre o horário nobre da GloboNews com análises sobre bastidores do poder e decisões que impactam a vida dos brasileiros.</desc>
   </programme>
   <programme start="20270101180106 -0300" stop="20270101180954 -0300" channel="DumDum">
     <title lang="pt">O Diário de Mika</title>
@@ -23896,6 +23888,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Ano Novo Com Minions: Meu Malvado Favorito 2</title>
     <desc lang="pt">Gru deixou sua vida de vilão e agora se dedica às filhas, porém a liga Antivilões tem outros planos: fazer com que ele combata um poderoso criminoso ao lado de Lucy.</desc>
   </programme>
+  <programme start="20270101184000 -0300" stop="20270101192600 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Cold Case - The House</title>
+    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
+  </programme>
   <programme start="20270101184000 -0300" stop="20270101193500 -0300" channel="Travel &amp; Food and Drinks HD">
     <title lang="pt">Me Encontre Além da Cozinha</title>
     <desc lang="pt">Chefe Luo Lang, um americano em Pequim - as pradarias da Magólia em pratos de encher os olhos.</desc>
@@ -23923,10 +23919,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101184300 -0300" stop="20270101191000 -0300" channel="OFF HD">
     <title lang="pt">7 Cumes - Ataque Ao Cume</title>
     <desc lang="pt">Depois 45 dias de expedição na montanha, Gustavo Ziller e equipe seguem para o último trecho de escalada rumo a conquista do cume do Everest com 8.848 metros de altitude.</desc>
-  </programme>
-  <programme start="20270101184300 -0300" stop="20270101192800 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Cold Case - The House</title>
-    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
   </programme>
   <programme start="20270101184500 -0300" stop="20270101192000 -0300" channel="BAND Alagoas">
     <title lang="pt">Band Cidade</title>
@@ -24662,13 +24654,13 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Perninha em Obras - O Acúmulo Do Esquilo</title>
     <desc lang="pt">Os Looney Builders constroem um armário para o Esquilo Tibs, mas o espaço é pequeno e Tibs não está nem um pouco a fim de se livrar de algumas coisinhas.</desc>
   </programme>
+  <programme start="20270101192600 -0300" stop="20270101201200 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Cold Case - Who's Your Daddy?</title>
+    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
+  </programme>
   <programme start="20270101192609 -0300" stop="20270101192856 -0300" channel="DumDum">
     <title lang="pt">Tina Curiosa - Por Que Bocejamos Quando Estamos Com Sono?</title>
     <desc lang="pt">Professor Caco Vai Explicar Para Tina Porque Piscamos.</desc>
-  </programme>
-  <programme start="20270101192800 -0300" stop="20270101201400 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Cold Case - Who's Your Daddy?</title>
-    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
   </programme>
   <programme start="20270101192856 -0300" stop="20270101193129 -0300" channel="DumDum">
     <title lang="pt">Tina Curiosa - Porque Temos Meleca?</title>
@@ -25589,6 +25581,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Batwheels - Arkham</title>
     <desc lang="pt">Bam, Redbird, Bibi, Batwing e Buff aprendem lições importantes sobre trabalho em equipe e amizade, enquanto ajudam Batman, Robin e Batgirl a defenderem Gotham.</desc>
   </programme>
+  <programme start="20270101201200 -0300" stop="20270101205800 -0300" channel="TNT SERIES HD">
+    <title lang="pt">The Mentalist - Red Gold</title>
+    <desc lang="pt">Pela primeira vez, o agente Hightower e Patrick Jane trabalham juntos desde que Lisbon foi feriada durante a investigação da morte de um mineiro.</desc>
+  </programme>
   <programme start="20270101201300 -0300" stop="20270101203700 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">Peppa Pig - Shake Rattle Bangchampion Daddy Pigchatterboxmr F</title>
     <desc lang="pt">A Gazela traz vários instrumentos musicais para as crianças, que chacoalham e fazem barulho. / O pai de Peppa perde o título de pulador de poça, e todos o ajudam a treinar para voltar a ser campeão.</desc>
@@ -25600,10 +25596,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101201300 -0300" stop="20270101230000 -0300" channel="SPACE HD">
     <title lang="pt">John Wick 4: Baba Yaga</title>
     <desc lang="pt">John Wick descobre uma maneira de derrotar a Alta Cúpula, mas, para conquistar sua liberdade, precisará enfrentar um novo inimigo muito poderoso. Por sorte, encontrará velhos aliados que o ajudarão.</desc>
-  </programme>
-  <programme start="20270101201400 -0300" stop="20270101205800 -0300" channel="TNT SERIES HD">
-    <title lang="pt">The Mentalist - Red Gold</title>
-    <desc lang="pt">Pela primeira vez, o agente Hightower e Patrick Jane trabalham juntos desde que Lisbon foi feriada durante a investigação da morte de um mineiro.</desc>
   </programme>
   <programme start="20270101201500 -0300" stop="20270101210000 -0300" channel="DISCOVERY TURBO HD">
     <title lang="pt">Custom Club Argentina</title>
@@ -28140,7 +28132,7 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Radar - Edição da Noite</title>
     <desc lang="pt">Noticiário ágil que repassa os principais acontecimentos do dia com precisão. O Radar oferece análises e giros ao vivo, trazendo as repercussões mais importantes do Brasil e do mundo após o fechamento do mercado.</desc>
   </programme>
-  <programme start="20270101223000 -0300" stop="20270101231400 -0300" channel="TNT SERIES HD">
+  <programme start="20270101223000 -0300" stop="20270101231500 -0300" channel="TNT SERIES HD">
     <title lang="pt">The Mentalist - Red Gold</title>
     <desc lang="pt">Pela primeira vez, o agente Hightower e Patrick Jane trabalham juntos desde que Lisbon foi feriada durante a investigação da morte de um mineiro.</desc>
   </programme>
@@ -28800,10 +28792,6 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
     <title lang="pt">Beyoncé &amp; Solange - The Queen Of Pop And Her Soul Sister</title>
     <desc lang="pt">Enquanto uma é preparada para ser uma megastar por seus pais, a outra tem que lutar pela aprovação da família. Um retrato duplo de duas artistas excepcionais e desiguais.</desc>
   </programme>
-  <programme start="20270101231400 -0300" stop="20270102000100 -0300" channel="TNT SERIES HD">
-    <title lang="pt">The Mentalist - Pilot</title>
-    <desc lang="pt">Quando um homem e uma mulher são encontrados mortos em sua casa, muitos acreditam que eles são vítimas de um assassino serial. Mas Patrick sabe mais coisas e pode provar que isso não foi uma obra do Red John.</desc>
-  </programme>
   <programme start="20270101231400 -0300" stop="20270102000000 -0300" channel="rede-brasil">
     <title lang="pt">ARQUIVO X</title>
     <category lang="pt">Series</category>
@@ -28822,6 +28810,10 @@ Feito por gente que mora na favela, o TVT na Quebrada, existe para isso, descont
   <programme start="20270101231500 -0300" stop="20270101233000 -0300" channel="MARKKET HD">
     <title lang="pt">Markket News</title>
     <desc lang="pt">Aborda temas que se relacionam com a evolução da tecnologia no nosso cotidiano, especialmente como isso influencia o mercado de trabalho.</desc>
+  </programme>
+  <programme start="20270101231500 -0300" stop="20270102000100 -0300" channel="TNT SERIES HD">
+    <title lang="pt">The Mentalist - Pilot</title>
+    <desc lang="pt">Quando um homem e uma mulher são encontrados mortos em sua casa, muitos acreditam que eles são vítimas de um assassino serial. Mas Patrick sabe mais coisas e pode provar que isso não foi uma obra do Red John.</desc>
   </programme>
   <programme start="20270101231500 -0300" stop="20270101232500 -0300" channel="TRAVEL BOX">
     <title lang="pt">Travel Shots - Central Park</title>
@@ -30369,7 +30361,7 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Ursos Sem Curso - Nossas Coisas</title>
     <desc lang="pt">Após uma partida (horrorosa) de basquete, os ursos vão pegar seus pertences ao lado da quadra. Mas tudo foi roubado! Os três saem pela cidade à procura de suas coisas e acabam desvendando um mistério gigante pelo caminho</desc>
   </programme>
-  <programme start="20270102004400 -0300" stop="20270102012600 -0300" channel="TNT SERIES HD">
+  <programme start="20270102004400 -0300" stop="20270102012700 -0300" channel="TNT SERIES HD">
     <title lang="pt">The Mentalist - Red Gold</title>
     <desc lang="pt">Pela primeira vez, o agente Hightower e Patrick Jane trabalham juntos desde que Lisbon foi feriada durante a investigação da morte de um mineiro.</desc>
   </programme>
@@ -31203,10 +31195,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Curta In Box: Roda de Fiar a Luz</title>
     <desc lang="pt">Um "docuficção" em sete minicapítulos que criam uma correlação poética com os sete principais chakras humanos, habitados por alguns grupos de pessoas em São Paulo.</desc>
   </programme>
-  <programme start="20270102012600 -0300" stop="20270102021000 -0300" channel="TNT SERIES HD">
-    <title lang="pt">The Mentalist - Pilot</title>
-    <desc lang="pt">Quando um homem e uma mulher são encontrados mortos em sua casa, muitos acreditam que eles são vítimas de um assassino serial. Mas Patrick sabe mais coisas e pode provar que isso não foi uma obra do Red John.</desc>
-  </programme>
   <programme start="20270102012626 -0300" stop="20270102013238 -0300" channel="LMC+HD">
     <title lang="pt">Anamaria Cozinha</title>
     <desc lang="pt">Nós podemos ter várias versões e a Revista AnaMaria une tudo isso em um só lugar! Aprenda aqui no AnaMaria Cozinha as melhores receitas (mas daquelas que você mesma pode fazer, tá?)</desc>
@@ -31214,6 +31202,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102012700 -0300" stop="20270102012800 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Cortes Do Music - Cortes Do Music - Fnm 2014 - Rodrigo Santos</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
+  </programme>
+  <programme start="20270102012700 -0300" stop="20270102021100 -0300" channel="TNT SERIES HD">
+    <title lang="pt">The Mentalist - Pilot</title>
+    <desc lang="pt">Quando um homem e uma mulher são encontrados mortos em sua casa, muitos acreditam que eles são vítimas de um assassino serial. Mas Patrick sabe mais coisas e pode provar que isso não foi uma obra do Red John.</desc>
   </programme>
   <programme start="20270102012800 -0300" stop="20270102013400 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Music Drops - Stay Rock</title>
@@ -32199,10 +32191,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Relatos de um Assassino</title>
     <desc lang="pt">Uma jornalista veterana confronta o medo e seu lado sombrio ao entrevistar um psiquiatra que afirma ter assassinado várias pessoas.</desc>
   </programme>
-  <programme start="20270102021000 -0300" stop="20270102025200 -0300" channel="TNT SERIES HD">
-    <title lang="pt">The Mentalist - Red Queen</title>
-    <desc lang="pt">A equipe do CBI fica sob suspeita quando um negociante de antiguidades é assassinado. As evidências parecem apontar que um membro da equipe é o responsável pela morte.</desc>
-  </programme>
   <programme start="20270102021000 -0300" stop="20270102022000 -0300" channel="TV RA TIM BUM">
     <title lang="pt">Viola e Tambor</title>
     <desc lang="pt">Viola e Tambor são melhores amigos e moram em uma cidade pequena com outros instrumentos musicais, onde vivem aventuras simples e cotidianas.</desc>
@@ -32214,6 +32202,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102021100 -0300" stop="20270102022200 -0300" channel="CARTOONITO">
     <title lang="pt">Batwheels - Bingo na Pista de Esqui</title>
     <desc lang="pt">Quando o Senhor Frio tenta transformar a praia de Gotham Point em sua própria estação de esqui particular, Redbird e Buff precisam encontrar uma maneira de impedi-lo e salvar o verão.</desc>
+  </programme>
+  <programme start="20270102021100 -0300" stop="20270102025300 -0300" channel="TNT SERIES HD">
+    <title lang="pt">The Mentalist - Red Queen</title>
+    <desc lang="pt">A equipe do CBI fica sob suspeita quando um negociante de antiguidades é assassinado. As evidências parecem apontar que um membro da equipe é o responsável pela morte.</desc>
   </programme>
   <programme start="20270102021300 -0300" stop="20270102022500 -0300" channel="GLOOB HD">
     <title lang="pt">Tara Duncan - Magister e a Fera</title>
@@ -32621,7 +32613,7 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   </programme>
   <programme start="20270102023000 -0300" stop="20270102035000 -0300" channel="GLOBONEWS">
     <title lang="pt">Retrospectiva</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
+    <desc lang="pt">A Retrospectiva 2026 relembra os principais acontecimentos que marcaram o Brasil e o mundo.</desc>
   </programme>
   <programme start="20270102023000 -0300" stop="20270102024500 -0300" channel="JOVEM PAN NEWS">
     <title lang="pt">Jornal Jovem Pan</title>
@@ -32927,10 +32919,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Família do Bagulho</title>
     <desc lang="pt">David é um traficante que deve dinheiro a seu chefe, Brad. Ele é enviado para buscar uma carga de drogas no México, em troca de quitar sua dívida. David acredita que uma família falsa fica fora de suspeitas: os Millers.</desc>
   </programme>
-  <programme start="20270102025200 -0300" stop="20270102033200 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Person of Interest - No Good Deed</title>
-    <desc lang="pt">Finch encontra muito em comum com seu mais novo número, que colidiu com o governo. Enquanto isso, Reese descobre o passado de Finch.</desc>
-  </programme>
   <programme start="20270102025300 -0300" stop="20270102030500 -0300" channel="CARTOON HD">
     <title lang="pt">Steven Universo: Futuro - Fragmentos</title>
     <desc lang="pt">Steven vai à floresta para treinar com um mentor poderoso.</desc>
@@ -32938,6 +32926,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102025300 -0300" stop="20270102025400 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Performances Do Music - Performances Do Music - Irmão Carlos - Armas De Videogame</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
+  </programme>
+  <programme start="20270102025300 -0300" stop="20270102033700 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Person of Interest - No Good Deed</title>
+    <desc lang="pt">Finch encontra muito em comum com seu mais novo número, que colidiu com o governo. Enquanto isso, Reese descobre o passado de Finch.</desc>
   </programme>
   <programme start="20270102025400 -0300" stop="20270102030500 -0300" channel="Adult Swim HD">
     <title lang="pt">Robot Chicken</title>
@@ -33982,10 +33974,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Performances Do Music - Performances Do Music - Sunflower Jam - Não Vou Mentir</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
   </programme>
-  <programme start="20270102033200 -0300" stop="20270102041200 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Person of Interest - Pilot</title>
-    <desc lang="pt">Reese e Finch precisam descobrir se um jovem promotor é uma vítima ou um suspeito.</desc>
-  </programme>
   <programme start="20270102033300 -0300" stop="20270102034400 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">Super Wish - Confusão com as Pinhatas</title>
     <desc lang="pt">Neste episódio, as crianças fantasiam Jesse como uma pinhata para capturar um de seus inimigos.</desc>
@@ -34037,6 +34025,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102033635 -0300" stop="20270102045236 -0300" channel="DumDum">
     <title lang="pt">Boa Noite, Dumdum</title>
     <desc lang="pt">Encerre o dia com histórias e músicas suaves, cultivando valores como respeito, amizade, companheirismo, vida saudável e consciência ecológica. Um momento de calma e aprendizado para sonhar com um mundo melhor.</desc>
+  </programme>
+  <programme start="20270102033700 -0300" stop="20270102042100 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Person of Interest - Pilot</title>
+    <desc lang="pt">Reese e Finch precisam descobrir se um jovem promotor é uma vítima ou um suspeito.</desc>
   </programme>
   <programme start="20270102033758 -0300" stop="20270102034109 -0300" channel="LMC+HD">
     <title lang="pt">Canta Canta</title>
@@ -34760,10 +34752,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Performances Do Music - Performances Do Music - Porão Do Rock 2023 - Ypu - Transformação</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
   </programme>
-  <programme start="20270102041200 -0300" stop="20270102045600 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Reloaded</title>
-    <desc lang="pt">Ainda abalado pela recente partida da subchefe Brenda Lee Johnson, o departamento de polícia não facilita a transição da recém-designada chefe da Divisão de Crimes Graves Sharon Raydor.</desc>
-  </programme>
   <programme start="20270102041300 -0300" stop="20270102041400 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Cortes Do Music - Cortes Do Music - Making Of Capital Inicial 4.0 - Dinho Ouro Preto</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
@@ -34879,6 +34867,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102042100 -0300" stop="20270102042200 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Performances Do Music - Performances Do Music - Choice - Vendetta</title>
     <desc lang="pt">Confira os melhores cortes da programação do Music Box Brazil.</desc>
+  </programme>
+  <programme start="20270102042100 -0300" stop="20270102050400 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Reloaded</title>
+    <desc lang="pt">Ainda abalado pela recente partida da subchefe Brenda Lee Johnson, o departamento de polícia não facilita a transição da recém-designada chefe da Divisão de Crimes Graves Sharon Raydor.</desc>
   </programme>
   <programme start="20270102042200 -0300" stop="20270102042300 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Cortes Do Music - Cortes Do Music - Música Mov 2021 - Heliãorzo</title>
@@ -35488,10 +35480,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Anamaria Cozinha</title>
     <desc lang="pt">Nós podemos ter várias versões e a Revista AnaMaria une tudo isso em um só lugar! Aprenda aqui no AnaMaria Cozinha as melhores receitas (mas daquelas que você mesma pode fazer, tá?)</desc>
   </programme>
-  <programme start="20270102045600 -0300" stop="20270102053900 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Before and After</title>
-    <desc lang="pt">A Capitã Raydor toma as rédeas da divisão de Crimes Graves para o desprazer de Provenza ao investigar um tiroteio em um estacionamento.</desc>
-  </programme>
   <programme start="20270102045700 -0300" stop="20270102051700 -0300" channel="GLOOB HD">
     <title lang="pt">Dragões - Pilotos De Berk - Somos Uma Família - Parte 2</title>
     <desc lang="pt">Capturados por Alvin e separados de seus aliados, Soluço e Banguela precisam sobreviver. Enquanto isso, seus amigos organizam uma missão de resgate.</desc>
@@ -35788,6 +35776,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102050400 -0300" stop="20270102051100 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Music Drops - Malvada</title>
     <desc lang="pt">Entrevista com a Malvada, uma banda só de mulheres, a vocalista e líder da banda é a Angel Sberze que foi até a semifinal do The Voice cantando rock.</desc>
+  </programme>
+  <programme start="20270102050400 -0300" stop="20270102054600 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Before and After</title>
+    <desc lang="pt">A Capitã Raydor toma as rédeas da divisão de Crimes Graves para o desprazer de Provenza ao investigar um tiroteio em um estacionamento.</desc>
   </programme>
   <programme start="20270102050500 -0300" stop="20270102051000 -0300" channel="FASHION TV">
     <title lang="pt">BB Play News</title>
@@ -36333,10 +36325,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Mundo Bita Imagine-se - Festa No Escuro</title>
     <desc lang="pt">No Mundo Bita, Pipa procura objetos no porão escuro e Pepe resiste em entrar no local. No Planeta Terra, Dan precisa entrar na garagem escura para pegar a sua bola. No Mundo da Imaginação, o Bita guia as crianças em uma aventura.</desc>
   </programme>
-  <programme start="20270102053900 -0300" stop="20270102060000 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Hollywood One on One</title>
-    <desc lang="pt">Entrevistas com grandes astros, além de curiosidades e tudo mais o que acontece por trás das cenas dos campeões de bilheteria e dos filmes mais comentados da atualidade.</desc>
-  </programme>
   <programme start="20270102053928 -0300" stop="20270102054301 -0300" channel="LMC+HD">
     <title lang="pt">Os Salmos</title>
     <desc lang="pt">Em meio ao ritmo acelerado da vida, Os Salmos convida você a uma pausa profunda para reconectar corpo, mente e espírito.</desc>
@@ -36444,6 +36432,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102054512 -0300" stop="20270102054909 -0300" channel="LMC+HD">
     <title lang="pt">Os Salmos</title>
     <desc lang="pt">Em meio ao ritmo acelerado da vida, Os Salmos convida você a uma pausa profunda para reconectar corpo, mente e espírito.</desc>
+  </programme>
+  <programme start="20270102054600 -0300" stop="20270102060000 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com personalidades de Hollywood sobre seus novos projetos.</desc>
   </programme>
   <programme start="20270102054600 -0300" stop="20270102055400 -0300" channel="rede-brasil">
     <title lang="pt">GATO FÉLIX</title>
@@ -37037,9 +37029,9 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">O Canto do Pássaro</title>
     <desc lang="pt">Seyran descobre o passado de Ferit e fica furiosa. Por outro lado, o plano de Ifakat avança, lento e implacável como uma bomba-relógio.</desc>
   </programme>
-  <programme start="20270102060000 -0300" stop="20270102072100 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Cold Case - The Sleepover</title>
-    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
+  <programme start="20270102060000 -0300" stop="20270102061600 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com personalidades de Hollywood sobre seus novos projetos.</desc>
   </programme>
   <programme start="20270102060000 -0300" stop="20270102090000 -0300" channel="TRACE BRASIL HD">
     <title lang="pt">Hits Non Stop</title>
@@ -37360,6 +37352,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Minibods - Muito Tímidas Para o Show</title>
     <desc lang="pt">Bubbles e Lulu fazem uma apresentação. Bubbles vai conseguir superar seu medo de palco e se apresentar para seus amigos?</desc>
   </programme>
+  <programme start="20270102061600 -0300" stop="20270102062800 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Hollywood One on One</title>
+    <desc lang="pt">Entrevistas com personalidades de Hollywood sobre seus novos projetos.</desc>
+  </programme>
   <programme start="20270102062000 -0300" stop="20270102072000 -0300" channel="CURTA">
     <title lang="pt">Semana Sem Fim</title>
     <desc lang="pt">O documentário "Semana Sem Fim" faz um apanhado histórico do que foi a Semana de 22 e de seu entendimento ao longo do tempo.</desc>
@@ -37454,6 +37450,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102062700 -0300" stop="20270102073300 -0300" channel="TV5 MONDE">
     <title lang="pt">Télématin</title>
     <desc lang="pt">William Leymergie e seus comentaristas estão a postos para dar uma panorâmica da vida cotidiana: moda, saúde, emprego, consumo, gastronomia, cultura... Bom humor garantido!</desc>
+  </programme>
+  <programme start="20270102062800 -0300" stop="20270102071600 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Person of Interest - The Contingency</title>
+    <desc lang="pt">Sem Finch, sequestrado por sua inimiga hacker, Reese pede ajuda aos detetives Carter e Fusco para reencontrar o seu parceiro. Enquanto isso, a máquina nunca dorme, divulgando um novo número para Reese.</desc>
   </programme>
   <programme start="20270102062900 -0300" stop="20270102063500 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">Mini Beat Power Rockers - Baby Dolores</title>
@@ -38482,6 +38482,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102071500 -0300" stop="20270102073000 -0300" channel="canal-saude">
     <title lang="pt">CiÃªncia no SemiÃ¡rido : Gesso</title>
   </programme>
+  <programme start="20270102071600 -0300" stop="20270102080400 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Person of Interest - Bad Code</title>
+    <desc lang="pt">A máquina apresenta o número de um caso antigo que leva Reese cada vez mais perto de alcançar Finch e sua sequestradora Root.</desc>
+  </programme>
   <programme start="20270102071602 -0300" stop="20270102071932 -0300" channel="LMC+HD">
     <title lang="pt">+Séries</title>
     <desc lang="pt">Quem vai fisgar o grande peixe neste episódio?</desc>
@@ -38517,10 +38521,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102072000 -0300" stop="20270102073000 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Meu Amigãozão - Dormindo Fora de Casa</title>
     <desc lang="pt">Yuri vai dormir fora de casa pela primeira vez! Ele treina com Golias para saber se está pronto para essa aventura…</desc>
-  </programme>
-  <programme start="20270102072100 -0300" stop="20270102080700 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Cold Case - It's Raining Men</title>
-    <desc lang="pt">A única integrante mulher da equipe de homicídios da polícia da Filadélfia tem a sua vez, quando é chamada para resolver os "Cold Cases", os casos de crimes antigos que nunca foram resolvidos.</desc>
   </programme>
   <programme start="20270102072200 -0300" stop="20270102073300 -0300" channel="CARTOON HD">
     <title lang="pt">Irmão do Jorel - Ataque dos Piolhos Mutantes</title>
@@ -39635,6 +39635,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">VT - RB Leipzig x Borussia Dortmund</title>
     <desc lang="pt">RB Leipzig e Borussia Dortmund - Ao Vivo jogam pela 14ª rodada do Primeiro Turno da Campeonato Bundesliga, na Red Bull Arena Leipzig, em Leipzig, Alemanha.</desc>
   </programme>
+  <programme start="20270102080400 -0300" stop="20270102085400 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Person of Interest - Masquerade</title>
+    <desc lang="pt">Com Finch de volta, Reese retorna ao trabalho de campo para enfrentar o seu caso mais difícil até agora - proteger a filha de um diplomata brasileiro.</desc>
+  </programme>
   <programme start="20270102080500 -0300" stop="20270102081000 -0300" channel="FUTURA HD">
     <title lang="pt">Mytikah - Toussaint Louverture</title>
     <desc lang="pt">Leco desiste de jogar xadrez porque o jogo possui muitas regras.</desc>
@@ -39665,10 +39669,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102080700 -0300" stop="20270102081400 -0300" channel="CARTOONITO">
     <title lang="pt">Oi, Duggee! - Duggee e o Distintivo da Caça Ao Tesouro</title>
     <desc lang="pt">Duggee é um enorme cachorro que comanda um clube para animais bebês e crianças. Em cada episódio, as crianças aprendem novos ensimamentos e lições junto com os pequenos animais.</desc>
-  </programme>
-  <programme start="20270102080700 -0300" stop="20270102085400 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Person of Interest - The Contingency</title>
-    <desc lang="pt">Sem Finch, sequestrado por sua inimiga hacker, Reese pede ajuda aos detetives Carter e Fusco para reencontrar o seu parceiro. Enquanto isso, a máquina nunca dorme, divulgando um novo número para Reese.</desc>
   </programme>
   <programme start="20270102080800 -0300" stop="20270102094300 -0300" channel="MEZZO HD">
     <title lang="pt">Yannick Nézet-Séguin, Wiener Philharmoniker, Yefim Bronfman - Beethoven, Strauss</title>
@@ -40381,9 +40381,9 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Chopped: O Desafio - Levando um Caldo</title>
     <desc lang="pt">Quatro chefs unem sabores em perfeitos e badalados bowls sob o olhar atento da jurada Martha Stewart. No Primeiro Round, Martha traz uma surpresa de sua horta.</desc>
   </programme>
-  <programme start="20270102085400 -0300" stop="20270102094000 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Person of Interest - Bad Code</title>
-    <desc lang="pt">A máquina apresenta o número de um caso antigo que leva Reese cada vez mais perto de alcançar Finch e sua sequestradora Root.</desc>
+  <programme start="20270102085400 -0300" stop="20270102094400 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Person of Interest - Triggerman</title>
+    <desc lang="pt">Quando a máquina dá a eles o número de um capanga da máfia, cuja vida corre perigo, Reese e Finch devem decidir se vão intervir ou permitir que a balança da justiça seja equilibrada.</desc>
   </programme>
   <programme start="20270102085500 -0300" stop="20270102090700 -0300" channel="CARTOON HD">
     <title lang="pt">O Incrível Mundo de Gumball - Os Manos</title>
@@ -41409,10 +41409,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">As Aventuras De Sunny Bunnies - Hocus-Pocus</title>
     <desc lang="pt">Sunny Bunnies adoram magia e Big Boo decide fazer uma performance mágica para seus amigos. Ele ainda está estudando, acaba misturando algo com o kit e seus amigos desaparecem. E agora?</desc>
   </programme>
-  <programme start="20270102094000 -0300" stop="20270102102700 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Person of Interest - Masquerade</title>
-    <desc lang="pt">Com Finch de volta, Reese retorna ao trabalho de campo para enfrentar o seu caso mais difícil até agora - proteger a filha de um diplomata brasileiro.</desc>
-  </programme>
   <programme start="20270102094000 -0300" stop="20270102105500 -0300" channel="TVE INTERNATIONAL">
     <title lang="pt">Tenderete Especiales Navidad</title>
     <desc lang="pt">O legendário Programa de cultura popular Canária. Com mais de 40 anos de idade. É considerado como patrimônio coletivo dos Islenhos.</desc>
@@ -41432,6 +41428,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102094300 -0300" stop="20270102100000 -0300" channel="MEZZO HD">
     <title lang="pt">Intermezzo</title>
     <desc lang="pt">Clips</desc>
+  </programme>
+  <programme start="20270102094400 -0300" stop="20270102103400 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Person of Interest - Bury The Lede</title>
+    <desc lang="pt">Reese deve proteger uma jornalista investigativa através de meios sub-reptícios para evitar tornar-se parte de sua história.</desc>
   </programme>
   <programme start="20270102094417 -0300" stop="20270102100105 -0300" channel="DumDum">
     <title lang="pt">Tv Pi-Ki-Pin - Cookies + Mágica Fita No Dedo</title>
@@ -42191,10 +42191,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Deha - Entre O Bem E O Mal - Capítulo 23</title>
     <desc lang="pt">Após perder uma pista sobre a morte de Boran, Devran decide usar Karga contra os responsáveis pelo crime. Enquanto isso, Yaman é preso em uma operação policial.</desc>
   </programme>
-  <programme start="20270102102700 -0300" stop="20270102111200 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Person of Interest - Triggerman</title>
-    <desc lang="pt">Quando a máquina dá a eles o número de um capanga da máfia, cuja vida corre perigo, Reese e Finch devem decidir se vão intervir ou permitir que a balança da justiça seja equilibrada.</desc>
-  </programme>
   <programme start="20270102102719 -0300" stop="20270102103005 -0300" channel="DumDum">
     <title lang="pt">Amizade Sem Diferença - Meu Amigo</title>
     <desc lang="pt">O quarto de gabu está uma bagunça, e vovô panda tem sugere uma brincadeira para arrumá-lo: basquete de brinquedos.</desc>
@@ -42425,6 +42421,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102103300 -0300" stop="20270102103600 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Little Angel - Parabéns para Você</title>
     <desc lang="pt">Joãozinho comemora o aniversário do Dino com seus amigos em um mundo imaginário prehistórico.</desc>
+  </programme>
+  <programme start="20270102103400 -0300" stop="20270102112300 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Targets Of Opportunity</title>
+    <desc lang="pt">Logo após um tiroteio onde morrem dois oficiais da policia de LA, Major Crimes precisa trabalhar junto ao Deputado em Chefe Fritz Howard do Departamento de Operações Especiais para poder fechar o caso.</desc>
   </programme>
   <programme start="20270102103500 -0300" stop="20270102103900 -0300" channel="CARTOONITO">
     <title lang="pt">Maravilhas do Blippi - Frutas e Vegetais</title>
@@ -43191,10 +43191,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Casa de Praia - Praia Radical</title>
     <desc lang="pt">Bill e Shelley Harold pretendem se estabelecer e constituir família na região de Outer Banks, na Carolina do Norte. Mas eles têm uma exigência: querem dirigir até a praia em seu 4x4.</desc>
   </programme>
-  <programme start="20270102111200 -0300" stop="20270102115900 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Person of Interest - Bury The Lede</title>
-    <desc lang="pt">Reese deve proteger uma jornalista investigativa através de meios sub-reptícios para evitar tornar-se parte de sua história.</desc>
-  </programme>
   <programme start="20270102111200 -0300" stop="20270102112400 -0300" channel="TV5 MONDE">
     <title lang="pt">Les Gardes Chimères</title>
     <desc lang="pt">Sinopse não disponível.</desc>
@@ -43306,6 +43302,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102112300 -0300" stop="20270102115000 -0300" channel="OFF HD">
     <title lang="pt">Peixe Frito - Arte</title>
     <desc lang="pt">O processo criativo de artistas dos mais variados meios que compartilham o amor pela vida e por se expressar - dentro do mar e fora dele. Afinal, surfe também é arte?</desc>
+  </programme>
+  <programme start="20270102112300 -0300" stop="20270102121100 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Hostage Of Fortune</title>
+    <desc lang="pt">Nova informação leva a abrir novamente uma velha investigação, forçando ao Capitão Raydor e a divisão Major Crimes a fazer uma parceria com um agente do FBI potencialmente corrupto.</desc>
   </programme>
   <programme start="20270102112400 -0300" stop="20270102113600 -0300" channel="CARTOON HD">
     <title lang="pt">O Mundo (Sem Filtro) de Any Malu - Malu vs. Malu</title>
@@ -43825,10 +43825,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102115900 -0300" stop="20270102132700 -0300" channel="TLC HD">
     <title lang="pt">4 Mulheres e 1 Marido - Revelações</title>
     <desc lang="pt">Após uma fase de tantas mudanças, a família Brown decide discutir a relação. Da gravidez de Robyn ao relacionamento virtual de Meri, nada ficará de fora neste emocionante episódio.</desc>
-  </programme>
-  <programme start="20270102115900 -0300" stop="20270102124200 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Targets Of Opportunity</title>
-    <desc lang="pt">Logo após um tiroteio onde morrem dois oficiais da policia de LA, Major Crimes precisa trabalhar junto ao Deputado em Chefe Fritz Howard do Departamento de Operações Especiais para poder fechar o caso.</desc>
   </programme>
   <programme start="20270102120000 -0300" stop="20270102135500 -0300" channel="AMC HD">
     <title lang="pt">A Queda</title>
@@ -44379,6 +44375,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">A Chegada do Apocalipse - Estrela Azul dos Índios Hopi</title>
     <desc lang="pt">O povo Hopi nos advertiu que o mundo se encaminha para a extinção. Suas profecias vêm sendo transmitidas de geração em geração e avisam sobre uma estrela azul que vai se erguer no céu.</desc>
   </programme>
+  <programme start="20270102121100 -0300" stop="20270102125900 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Wish You Were Here</title>
+    <desc lang="pt">Major Crimes precisa decidir se uma vítima foi assassinada ou foi um suicídio. Rusty pede ajuda a Sharon quando ela encontra finalmente o irmão de Alice Herrera.</desc>
+  </programme>
   <programme start="20270102121200 -0300" stop="20270102123800 -0300" channel="rede-brasil">
     <title lang="pt">GIDGET</title>
     <category lang="pt">Series</category>
@@ -44750,10 +44750,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Resident Evil</title>
     <desc lang="pt">Sinopse Não Disponível</desc>
   </programme>
-  <programme start="20270102124200 -0300" stop="20270102132600 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Hostage Of Fortune</title>
-    <desc lang="pt">Nova informação leva a abrir novamente uma velha investigação, forçando ao Capitão Raydor e a divisão Major Crimes a fazer uma parceria com um agente do FBI potencialmente corrupto.</desc>
-  </programme>
   <programme start="20270102124300 -0300" stop="20270102125400 -0300" channel="CARTOON HD">
     <title lang="pt">Ursos Sem Curso - Comida de Rua</title>
     <desc lang="pt">Os ursos resolvem inaugurar um food truck, porque estão insatisfeitos com as opções gastronômicas disponíveis. Numa tentativa de alavancar o negócio, os três começam a vender comida para os animais...</desc>
@@ -44952,6 +44948,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102125900 -0300" stop="20270102130000 -0300" channel="FRANCE 24 HD">
     <title lang="pt">Tiempo Mundo</title>
     <desc lang="pt">Acompanhe a previsão do tempo pelo mundo.</desc>
+  </programme>
+  <programme start="20270102125900 -0300" stop="20270102134700 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Fifth Dynasty</title>
+    <desc lang="pt">O filho de um juiz durão é assassinado, o que leva a equipe a vasculhar os casos atuais do juiz em busca de pistas que levem ao culpado.</desc>
   </programme>
   <programme start="20270102130000 -0300" stop="20270102133000 -0300" channel="ARTE 1 HD">
     <title lang="pt">Histórias da Bienal: O Começo de Tudo</title>
@@ -45658,10 +45658,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Euceano - A grande família Peixe-boi</title>
     <desc lang="pt">Thomé e Cebrian visitam o Projeto Peixe-boi, em Alagoas, e descobrem como a iniciativa conectou a comunidade buscando gerar conhecimento e atuando na preservação da espécie.</desc>
   </programme>
-  <programme start="20270102132600 -0300" stop="20270102141000 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Wish You Were Here</title>
-    <desc lang="pt">Major Crimes precisa decidir se uma vítima foi assassinada ou foi um suicídio. Rusty pede ajuda a Sharon quando ela encontra finalmente o irmão de Alice Herrera.</desc>
-  </programme>
   <programme start="20270102132700 -0300" stop="20270102134800 -0300" channel="FOOD NETWORK HD">
     <title lang="pt">Duelo Com Bobby Flay - Torta Divina</title>
     <desc lang="pt">Maria Menounos e Scott Conant trarão brilho e glamour à competição de Bobby Flay, enquanto os chefs Branden Levine e Damon Gordon se enfrentam pelo objetivo principal: derrotar Bobby Flay.</desc>
@@ -46012,6 +46008,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102134700 -0300" stop="20270102143100 -0300" channel="ID HD">
     <title lang="pt">Vivendo com o Inimigo - Ele Parece o Assassino da TV</title>
     <desc lang="pt">Margie Bult acha que seu segundo marido é bom demais para ser verdade, mas quando uma amiga a manda ligar a TV, ela vê um fugitivo, Paul Steven Mack, que se parece muito com seu marido, então ela decide descobrir a verdade.</desc>
+  </programme>
+  <programme start="20270102134700 -0300" stop="20270102143500 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Major Crimes - Four Of A Kind</title>
+    <desc lang="pt">Quatro pessoas ricas são deixadas à beira da morte na porta da emergência de um hospital.</desc>
   </programme>
   <programme start="20270102134800 -0300" stop="20270102140000 -0300" channel="DISCOVERY KIDS HD">
     <title lang="pt">Pinóquio E Seus Amigos - O Concurso de Música</title>
@@ -46610,10 +46610,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Times Brasil | CNBC - Semana Prime</title>
     <desc lang="pt">Uma seleção de entrevistas exclusivas da CNBC Internacional e do jornalismo do Times no Brasil, trazendo análises e temas relevantes do Brasil e do mundo.</desc>
   </programme>
-  <programme start="20270102141000 -0300" stop="20270102145500 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Fifth Dynasty</title>
-    <desc lang="pt">O filho de um juiz durão é assassinado, o que leva a equipe a vasculhar os casos atuais do juiz em busca de pistas que levem ao culpado.</desc>
-  </programme>
   <programme start="20270102141000 -0300" stop="20270102144000 -0300" channel="TV ASA BRANCA">
     <title lang="pt">Roque Santeiro</title>
     <desc lang="pt">Ambientada na fictícia Asa Branca, a trama gira em torno de Roque Santeiro, artesão de santos que teria morrido ao defender a cidade do temido bandido Navalhada.</desc>
@@ -47032,6 +47028,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Risco Total</title>
     <desc lang="pt">Gabe é um alpinista atormentado pelo passado. Ao retornar à montanha onde tudo aconteceu se vê intimado a resgatar um grupo perdido.</desc>
   </programme>
+  <programme start="20270102143500 -0300" stop="20270102152400 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Pagan Peak - Escuridão</title>
+    <desc lang="pt">Um cadáver congelado aparece nos Alpes, na fronteira entra a Alemanha e a Áustria e os complexos elementos do crime levam dois investigadores a suspeitar que o assassinato é apenas o começo de um plano mais ambicioso.</desc>
+  </programme>
   <programme start="20270102143600 -0300" stop="20270102150100 -0300" channel="Adult Swim HD">
     <title lang="pt">Rick &amp; Morty</title>
     <desc lang="pt">Um cientista sociopata arrasta seu neto inocente para perigosas aventuras interdimensionais.</desc>
@@ -47227,10 +47227,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102145500 -0300" stop="20270102153900 -0300" channel="TLC HD">
     <title lang="pt">Meu Grande Casamento Cigano - Surpresa! Você Vai Se Casar</title>
     <desc lang="pt">O retorno de uma ex-namorada pode colocar em risco o casamento de Nukkie com Jonas. Jett tem uma discussão feia com sua mãe sobre a festa de aniversário das filhas pequenas.</desc>
-  </programme>
-  <programme start="20270102145500 -0300" stop="20270102153800 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Major Crimes - Four Of A Kind</title>
-    <desc lang="pt">Quatro pessoas ricas são deixadas à beira da morte na porta da emergência de um hospital.</desc>
   </programme>
   <programme start="20270102145633 -0300" stop="20270102150020 -0300" channel="DumDum">
     <title lang="pt">Vamos Incluir - Videoclipe "o Amigo Com Deficiência Visual"</title>
@@ -47769,6 +47765,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Common Side Effects - Cliffs Edge</title>
     <desc lang="pt">Acompanha os ex-colegas de laboratório do ensino médio Marshall e Frances enquanto eles desvendam uma conspiração envolvendo grandes empresas farmacêuticas e o governo para suprimir o conhecimento de um fungo raro secreto.</desc>
   </programme>
+  <programme start="20270102152400 -0300" stop="20270102161900 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Pagan Peak - A Época Vermelha</title>
+    <desc lang="pt">Novas vítimas são encontradas no alto da montanha e os investigadores percebem que estão lidando com um assassino inteligente e sanguinário.</desc>
+  </programme>
   <programme start="20270102152437 -0300" stop="20270102152813 -0300" channel="DumDum">
     <title lang="pt">Amizade Sem Diferença - NATAL</title>
     <desc lang="pt">O quarto de gabu está uma bagunça, e vovô panda tem sugere uma brincadeira para arrumá-lo: basquete de brinquedos.</desc>
@@ -48048,10 +48048,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102153700 -0300" stop="20270102164000 -0300" channel="HBO Family">
     <title lang="pt">Harry Potter e a Pedra Filosofal - O Menino Que Sobreviveu</title>
     <desc lang="pt">Dez anos depois de ser deixado aos cuidados de seus parentes ainda bebê, Harry recebe uma carta misteriosa com uma revelação surpreendente.</desc>
-  </programme>
-  <programme start="20270102153800 -0300" stop="20270102162400 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Pagan Peak - Escuridão</title>
-    <desc lang="pt">Um cadáver congelado aparece nos Alpes, na fronteira entra a Alemanha e a Áustria e os complexos elementos do crime levam dois investigadores a suspeitar que o assassinato é apenas o começo de um plano mais ambicioso.</desc>
   </programme>
   <programme start="20270102153900 -0300" stop="20270102162300 -0300" channel="TLC HD">
     <title lang="pt">Meu Grande Casamento Cigano - Proteção Materna</title>
@@ -48659,6 +48655,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">O Peregrino - Palestina: Vida E Morte</title>
     <desc lang="pt">No meio do conflito político e religioso israelo-palestino, vamos visitar os campos de refugiados de Jenin e Balata, na Cisjordânia. Experimentaremos o dia a dia desse povo submerso na pobreza extrema e na violência.</desc>
   </programme>
+  <programme start="20270102161900 -0300" stop="20270102171700 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Pagan Peak - O Homem da Floresta</title>
+    <desc lang="pt">Com o retrato falado do suspeito a investigação encontra seu rumo, mas todo o progresso não impede que haja outra vítima.</desc>
+  </programme>
   <programme start="20270102161955 -0300" stop="20270102163005 -0300" channel="DumDum">
     <title lang="pt">Ciranda de Histórias</title>
     <desc lang="pt">Em ciranda de histórias, cada episódio é uma nova aventura literária! Contos mágicos e personagens encantados despertam a curiosidade, a imaginação e o amor pelos livros. Aqui, ler é brincar e sonhar!</desc>
@@ -48730,10 +48730,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102162400 -0300" stop="20270102164800 -0300" channel="DISCOVERY WORLD HD">
     <title lang="pt">Buying Alaska</title>
     <desc lang="pt">Na vila de pescadores de Haines, Harry e Genny querem distância de seu vizinho: a fábrica de peixe em conserva de Harry. Para fugir do mau cheiro, eles procuram uma casa de madeira numa ilha remota.</desc>
-  </programme>
-  <programme start="20270102162400 -0300" stop="20270102170900 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Pagan Peak - A Época Vermelha</title>
-    <desc lang="pt">Novas vítimas são encontradas no alto da montanha e os investigadores percebem que estão lidando com um assassino inteligente e sanguinário.</desc>
   </programme>
   <programme start="20270102162500 -0300" stop="20270102180000 -0300" channel="FUEL TV HD">
     <title lang="pt">The Monday M.a.s.s.</title>
@@ -49421,10 +49417,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Grizzy e os Lemmings - Esconde-esconde</title>
     <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal.</desc>
   </programme>
-  <programme start="20270102170900 -0300" stop="20270102175600 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Pagan Peak - O Homem da Floresta</title>
-    <desc lang="pt">Com o retrato falado do suspeito a investigação encontra seu rumo, mas todo o progresso não impede que haja outra vítima.</desc>
-  </programme>
   <programme start="20270102171000 -0300" stop="20270102180000 -0300" channel="AXN">
     <title lang="pt">S.W.A.T. - Gut Punch</title>
     <desc lang="pt">A equipe S.W.A.T. se une ao time da Major Crimes numa missão de alto risco para resgatar um policial disfarçado de uma perigosa rede de crimes.</desc>
@@ -49516,6 +49508,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
   <programme start="20270102171700 -0300" stop="20270102172400 -0300" channel="GLOOBINHO HD">
     <title lang="pt">Oi, Duggee! - Duggee E O Distintivo De Resgate</title>
     <desc lang="pt">Enid o gato vê um rato dentro do clube, e persegue-o. Ela persegue até uma árvore e fica presa! Para a sorte de Enid, Duggee sabe o que fazer. Os escoterios ajudam Duggee a resgatá-la.</desc>
+  </programme>
+  <programme start="20270102171700 -0300" stop="20270102182000 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Pagan Peak - O Mau e o Travesso</title>
+    <desc lang="pt">Ellie e Gedeon tentam preparar uma armadilha para o assassino, mas para que o plano funcione eles têm que extrapolar os limites da lei.</desc>
   </programme>
   <programme start="20270102171800 -0300" stop="20270102180000 -0300" channel="FOOD NETWORK HD">
     <title lang="pt">Chopped: O Desafio - As Maravilhas do Guioza</title>
@@ -50040,10 +50036,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Acelera, Letícia! - A Corrida Final</title>
     <desc lang="pt">Leticia Bufoni acelera nas etapas finais da Porsche Cup, concilia sua faceta de empresária e celebra o retorno às origens ao lado da família no Guarujá.</desc>
   </programme>
-  <programme start="20270102175600 -0300" stop="20270102184000 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Pagan Peak - O Mau e o Travesso</title>
-    <desc lang="pt">Ellie e Gedeon tentam preparar uma armadilha para o assassino, mas para que o plano funcione eles têm que extrapolar os limites da lei.</desc>
-  </programme>
   <programme start="20270102175900 -0300" stop="20270102180700 -0300" channel="CARTOONITO">
     <title lang="pt">Minibods - O Pingo Saltitante da Bubbles</title>
     <desc lang="pt">Bubbles inventa um pingo saltitante que deixa o Bodpod caótico!</desc>
@@ -50474,6 +50466,10 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Reinventando Clô</title>
     <desc lang="pt">As influências da moda de ontem e hoje se encontram quando Cíntia Felix aceita o desafio de Ana Hickmann para recriar um vestido de Clô que venceu um dos maiores concursos de moda do país, o Agulha de Platina.</desc>
   </programme>
+  <programme start="20270102182000 -0300" stop="20270102191800 -0300" channel="TNT SERIES HD">
+    <title lang="pt">Pagan Peak - Máscaras</title>
+    <desc lang="pt">A indiferença inicial de Gedeon se transforma em obsessão e, junto com Ellie, eles mergulham em arquivos de casos antigos na esperança de encontrar um rastro do assassino.</desc>
+  </programme>
   <programme start="20270102182000 -0300" stop="20270102192000 -0300" channel="TV Arapuan">
     <title lang="pt">Frente A Frente</title>
     <desc lang="pt">Tudo sobre a politica na Paraiba e no mundo com entrevistas e reportagens.</desc>
@@ -50841,10 +50837,6 @@ Precursora do axé music, Sarajane foi a primeira mulher a gravar e popularizar 
     <title lang="pt">Plantão Times Brasil | Exclusivo CNBC</title>
     <desc lang="pt">As principais notícias do Brasil e do mundo, ao vivo da redação do Times Brasil, licenciado exclusivo CNBC.</desc>
   </programme>
-  <programme start="20270102184000 -0300" stop="20270102192700 -0300" channel="TNT SERIES HD">
-    <title lang="pt">Pagan Peak - Máscaras</title>
-    <desc lang="pt">A indiferença inicial de Gedeon se transforma em obsessão e, junto com Ellie, eles mergulham em arquivos de casos antigos na esperança de encontrar um rastro do assassino.</desc>
-  </programme>
   <programme start="20270102184000 -0300" stop="20270102192500 -0300" channel="TV ASA BRANCA">
     <title lang="pt">Lá na Minha Terra</title>
     <desc lang="pt">Lourdes enfrenta Almerindo por causa de seu relacionamento com Daniel e defende Ismália. Rosenda reúne Brícia, Damaso e Dodô e revela que Severino está vivo, mudou de nome e constituiu outra família em São Paulo.</desc>
@@ -51167,22 +51159,25 @@ Hoje, os mais de dez mil satélites em órbita formam uma constelação que nós
     <title lang="pt">Conexão - EJA e Violência Urbana, Favela compassiva</title>
     <desc lang="pt">O Conexão debate os impactos da violência urbana na modalidade de Educação de Jovens e Adultos.</desc>
   </programme>
-  <programme start="20270102190000 -0300" stop="20270106000000 -0300" channel="GAZETA">
-    <title lang="pt">Programação indisponível</title>
+  <programme start="20270102190000 -0300" stop="20270102200000 -0300" channel="GAZETA">
+    <title lang="pt">Gazeta Shopping</title>
+    <desc lang="pt">O objetivo principal do programa é estabelecer a comunicação direta entre empreendedor e consumidor.</desc>
   </programme>
   <programme start="20270102190000 -0300" stop="20270102193000 -0300" channel="GLOBONEWS">
     <title lang="pt">Liderança S/A GloboNews</title>
     <desc lang="pt">CEO da Nestlé Brasil, Marcelo Melchior, fala do equilíbrio entre tradição e inovação no comando de uma empresa centenária rumo ao futuro.</desc>
   </programme>
-  <programme start="20270102190000 -0300" stop="20270106000000 -0300" channel="GLOOBINHO HD">
-    <title lang="pt">Programação indisponível</title>
+  <programme start="20270102190000 -0300" stop="20270102191000 -0300" channel="GLOOBINHO HD">
+    <title lang="pt">Senninha Na Pista Maluca - A Figurinha Premiada</title>
+    <desc lang="pt">Senninha e seus amigos entram na pista maluca atrás de uma figurinha, a única que falta para JJ completar o álbum Corrida Insana. O problema é que Braço Duro tem o mesmo objetivo.</desc>
   </programme>
   <programme start="20270102190000 -0300" stop="20270102220000 -0300" channel="JOVEM PAN NEWS">
     <title lang="pt">Jornal Jovem Pan</title>
     <desc lang="pt">Resumo do dia e antecipação das notícias da manhã seguinte, com análises e um panorama amplo dos fatos.</desc>
   </programme>
-  <programme start="20270102190000 -0300" stop="20270106000000 -0300" channel="LBV">
-    <title lang="pt">Programação indisponível</title>
+  <programme start="20270102190000 -0300" stop="20270102191000 -0300" channel="LBV">
+    <title lang="pt">Momento Ecumênico de Oração</title>
+    <desc lang="pt">De hora em hora, na Boa Vontade TV, Momento Ecumênico de Oração para fortalecer a Alma na busca de soluções para os embates diários.</desc>
   </programme>
   <programme start="20270102190000 -0300" stop="20270102193000 -0300" channel="MUSIC BOX BRAZIL">
     <title lang="pt">Dosol Sessions - Camarones Osquestra Guitarrística / Ouse</title>
@@ -51204,9 +51199,8 @@ Hoje, os mais de dez mil satélites em órbita formam uma constelação que nós
     <title lang="pt">Culto Especial</title>
     <desc lang="pt">Sinopse não disponível.</desc>
   </programme>
-  <programme start="20270102190000 -0300" stop="20270102195500 -0300" channel="REDE VIDA">
-    <title lang="pt">Missa do Santuário da Vida</title>
-    <desc lang="pt">O santuário é um espaço que a REDEVIDA abriu para receber não só os fiéis que acompanham a Missa pela televisão, mas também caravanas, equipes de celebração e ministérios de todo o Brasil.</desc>
+  <programme start="20270102190000 -0300" stop="20270106000000 -0300" channel="REDE VIDA">
+    <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20270102190000 -0300" stop="20270102210000 -0300" channel="SBT NEWS HD">
     <title lang="pt">Jornal do SBT News</title>
@@ -51236,9 +51230,8 @@ Hoje, os mais de dez mil satélites em órbita formam uma constelação que nós
     <title lang="pt">Terço de Aparecida - Pe. Antônio Maria</title>
     <desc lang="pt">Oração Mariana que apresenta a Vida de Jesus em cada mistério meditado e contemplado.</desc>
   </programme>
-  <programme start="20270102190000 -0300" stop="20270102200000 -0300" channel="TV BRASIL">
-    <title lang="pt">Repórter Brasil</title>
-    <desc lang="pt">Telejornal apresentado do Rio de Janeiro com o apoio de emissoras públicas de todo o país. Noticiário isento que mostra o que foi notícia no Brasil e no mundo. O destaque são reportagens com foco no cidadão.</desc>
+  <programme start="20270102190000 -0300" stop="20270106000000 -0300" channel="TV BRASIL">
+    <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20270102190000 -0300" stop="20270102200000 -0300" channel="TV Camara">
     <title lang="pt">Encontro com o Autor - Leonardo Piana</title>
@@ -51272,8 +51265,9 @@ Hoje, os mais de dez mil satélites em órbita formam uma constelação que nós
     <title lang="pt">Garota Da Moto</title>
     <desc lang="pt">Joana, uma jovem mãe que trabalha como motogirl, descobre uma fábrica onde refugiadas são escravizadas.</desc>
   </programme>
-  <programme start="20270102190000 -0300" stop="20270106000000 -0300" channel="WOOHOO HD">
-    <title lang="pt">Programação indisponível</title>
+  <programme start="20270102190000 -0300" stop="20270102191500 -0300" channel="WOOHOO HD">
+    <title lang="pt">Pop Up - Pop Up</title>
+    <desc lang="pt">Pílulas de programação que abordam temas variados, desde curiosidades do mundo do entretenimento, moda, gastronomia, estilo de vida e bem-estar.</desc>
   </programme>
   <programme start="20270102190000 -0300" stop="20270102204500 -0300" channel="Xsports HD">
     <title lang="pt">VT - Brest x Olympique de Marseille</title>
@@ -51332,6 +51326,12 @@ Hoje, os mais de dez mil satélites em órbita formam uma constelação que nós
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20270102190900 -0300" stop="20270106000000 -0300" channel="ANIMAL PLANET HD">
+    <title lang="pt">Programação indisponível</title>
+  </programme>
+  <programme start="20270102191000 -0300" stop="20270106000000 -0300" channel="GLOOBINHO HD">
+    <title lang="pt">Programação indisponível</title>
+  </programme>
+  <programme start="20270102191000 -0300" stop="20270106000000 -0300" channel="LBV">
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20270102191000 -0300" stop="20270102192000 -0300" channel="TV JANGADEIRO">
@@ -51396,6 +51396,9 @@ Hoje, os mais de dez mil satélites em órbita formam uma constelação que nós
     <title lang="pt">Sabadão de Todos</title>
     <desc lang="pt">A atração será comandada pelo apresentador aos sábados e terá como proposta reunir entretenimento, informação, histórias de vida, entrevistas e momentos de descontração para toda a família.</desc>
   </programme>
+  <programme start="20270102191500 -0300" stop="20270106000000 -0300" channel="WOOHOO HD">
+    <title lang="pt">Programação indisponível</title>
+  </programme>
   <programme start="20270102191500 -0300" stop="20270102193000 -0300" channel="canal-saude">
     <title lang="pt">Fala Cientista : Programa de Computador Treina TetraplÃ©gicos para o Uso da Cadeira de Rodas</title>
   </programme>
@@ -51403,6 +51406,9 @@ Hoje, os mais de dez mil satélites em órbita formam uma constelação que nós
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20270102191700 -0300" stop="20270106000000 -0300" channel="TNT NOVELAS">
+    <title lang="pt">Programação indisponível</title>
+  </programme>
+  <programme start="20270102191800 -0300" stop="20270106000000 -0300" channel="TNT SERIES HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20270102191900 -0300" stop="20270106000000 -0300" channel="TLC HD">
@@ -51562,9 +51568,6 @@ Hoje, os mais de dez mil satélites em órbita formam uma constelação que nós
     <desc lang="pt">Telejornal apresentado por Nádia Barros, que traz o resumo do dia no estado do Ceará.</desc>
   </programme>
   <programme start="20270102192500 -0300" stop="20270106000000 -0300" channel="TVE INTERNATIONAL">
-    <title lang="pt">Programação indisponível</title>
-  </programme>
-  <programme start="20270102192700 -0300" stop="20270106000000 -0300" channel="TNT SERIES HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20270102193000 -0300" stop="20270106000000 -0300" channel="A&amp;E">
@@ -51874,9 +51877,6 @@ Hoje, os mais de dez mil satélites em órbita formam uma constelação que nós
   <programme start="20270102195000 -0300" stop="20270106000000 -0300" channel="UNIVERSAL TV HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20270102195500 -0300" stop="20270106000000 -0300" channel="REDE VIDA">
-    <title lang="pt">Programação indisponível</title>
-  </programme>
   <programme start="20270102195500 -0300" stop="20270106000000 -0300" channel="SPORTV 2">
     <title lang="pt">Programação indisponível</title>
   </programme>
@@ -51911,6 +51911,9 @@ Hoje, os mais de dez mil satélites em órbita formam uma constelação que nós
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20270102200000 -0300" stop="20270106000000 -0300" channel="Claro TV+ Transmissão Acessível">
+    <title lang="pt">Programação indisponível</title>
+  </programme>
+  <programme start="20270102200000 -0300" stop="20270106000000 -0300" channel="GAZETA">
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20270102200000 -0300" stop="20270106000000 -0300" channel="HBO Family">
@@ -51957,9 +51960,6 @@ Hoje, os mais de dez mil satélites em órbita formam uma constelação que nós
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20270102200000 -0300" stop="20270106000000 -0300" channel="TRACE BRASIL HD">
-    <title lang="pt">Programação indisponível</title>
-  </programme>
-  <programme start="20270102200000 -0300" stop="20270106000000 -0300" channel="TV BRASIL">
     <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20270102200000 -0300" stop="20270106000000 -0300" channel="TV Camara">
